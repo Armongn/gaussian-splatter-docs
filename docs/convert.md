@@ -44,6 +44,14 @@ stays in the list.
 
 If the menu says **(from the start)**, this splat did not keep its shots: the whole conversion is done again.
 
+### Stay inside what you kept
+
+If you deleted part of the splat, the window offers **Stay inside what I kept**, ticked beforehand. Every point then goes into what is
+left, and the background does not come back. Two ways to limit it:
+
+- **The exact shape**: nothing grows back where you deleted.
+- **A straight box**: set it in the 3D view, with **Move**, **Rotate** and **Scale**, then press **Add the detail**.
+
 ## Priority to the conversion
 
 Tick it to give the whole graphics card to the conversion: no picture and no 3D while it computes.

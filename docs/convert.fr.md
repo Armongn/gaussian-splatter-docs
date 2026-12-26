@@ -44,6 +44,14 @@ premier splat reste dans la liste.
 
 Si le menu dit **(depuis le début)**, ce splat n'a pas gardé ses prises de vue : toute la conversion est refaite.
 
+### Rester dans ce que vous avez gardé
+
+Si vous avez effacé une partie du splat, la fenêtre propose **Rester dans ce que j'ai gardé**, coché d'avance. Tous les points vont alors
+dans ce qui reste, et le fond ne revient pas. Deux façons de limiter :
+
+- **La forme exacte** : rien ne repousse là où vous avez effacé.
+- **Une boîte droite** : réglez-la dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**, puis appuyez sur **Ajouter le détail**.
+
 ## Priorité à la conversion
 
 Cochez-la pour donner toute la carte graphique à la conversion : ni image ni 3D pendant le calcul.

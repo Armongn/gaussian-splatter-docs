@@ -14,7 +14,7 @@ A video does not say how large things are. Give one real length, and the whole s
 2. Click two points whose distance you know, such as the bottom and the top of a door.
 3. Type the real distance, in metres, in **Distance (m)**.
 
-The grid now shows metres.
+The grid now shows metres. A click lands on the most visible point, right beside the pointer.
 
 !!! tip
     With a film made by [Splatter Camera](phone.md), the size is found from the phone's sensors.
