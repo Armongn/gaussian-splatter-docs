@@ -11,10 +11,10 @@
         var file = release && (release.assets || []).filter(function (a) { return /windows\.zip$/i.test(a.name); })[0];
         if (!file) return;
         var french = document.documentElement.lang === "fr";
-        var size = (file.size / 1e9).toFixed(1), day = new Date(release.published_at).toLocaleDateString(french ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+        var size = (file.size / 1e9).toFixed(1), day = new Date(file.updated_at).toLocaleDateString(french ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
         boxes.forEach(function (box) {
           box.querySelector(".app-dl-win").href = file.browser_download_url;
-          box.querySelector(".app-dl-version").textContent = "V" + release.tag_name.replace(/^v/i, "");
+          box.querySelector(".app-dl-version").textContent = "v" + release.tag_name.replace(/^v/i, "");
           box.querySelector(".app-dl-size").textContent = french ? size.replace(".", ",") + " Go, le " + day : size + " GB, " + day;
         });
       });
