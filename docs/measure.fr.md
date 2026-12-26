@@ -22,4 +22,10 @@ La grille montre maintenant des mètres.
 ## La redresser et la placer
 
 - **Aligner le sol ou un mur** : cliquez trois points du sol, ou d'un mur, et la scène se tourne en conséquence.
-- **Orienter** : déplacez, tournez ou agrandissez les points sélectionnés, ou toute la scène si rien n'est sélectionné.
+- **Orienter** : des flèches et des cercles pour déplacer, tourner ou agrandir. Choisissez d'abord ce qui bouge : **Toute la scène**, **Sélection**,
+  ou **Pivot seul**, le point autour duquel tout tourne.
+
+La barre d'**Orienter** a deux boutons de plus :
+
+- **Remettre droit** : trouve le sol et le met à plat.
+- **Centrer** : amène le milieu de la scène au zéro de la grille.

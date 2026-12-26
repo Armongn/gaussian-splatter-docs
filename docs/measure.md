@@ -22,4 +22,10 @@ The grid now shows metres.
 ## Put it upright and in place
 
 - **Align the ground or a wall**: click three points of the ground, or of a wall, and the scene turns to match.
-- **Orient**: move, rotate or scale the selected points, or the whole scene when nothing is selected.
+- **Orient**: arrows and circles to move, rotate or scale. Choose first what they act on: **Whole scene**, **Selection**, or **Pivot only**, the
+  point it all turns around.
+
+The bar of **Orient** has two more buttons:
+
+- **Put upright**: finds the ground and lays it flat.
+- **Centre**: brings the middle of the scene to the zero of the grid.

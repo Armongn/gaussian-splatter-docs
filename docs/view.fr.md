@@ -21,12 +21,17 @@ sélection, placement, nettoyage. À gauche, la liste montre une petite image de
 
 **Orthographique** retire la perspective, pour comparer les longueurs. Elle reste quand vous tournez.
 
+Un splat s'ouvre sur la partie la plus filmée de la scène. ++shift+f++ revient à cette vue.
+
+**Taille** change seulement l'affichage des points, pas le fichier exporté. Le curseur s'arrête sur la taille normale, et le bouton à sa
+droite y revient.
+
 ## Quatre vues { #quatre-vues }
 
 ![Dessus, perspective, face et côté en même temps](images/four.png)
 
-**4 vues**, ou ++q++, montre la scène de dessus, en perspective, de face et de côté. Tous les outils marchent dans la vue sous la
-souris : pratique pour sélectionner ce qui flotte sans toucher au sujet.
+**4 vues**, ou ++q++, montre la scène de dessus, en perspective, de face et de côté. Les quatre bougent ensemble, chacune avec sa
+grille. Tous les outils marchent dans la vue sous la souris : pratique pour sélectionner ce qui flotte sans toucher au sujet.
 
 ## Sélectionner et effacer
 

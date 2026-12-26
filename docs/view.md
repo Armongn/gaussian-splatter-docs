@@ -21,12 +21,17 @@ placement, cleaning. On the left, the list shows a small picture of each splat.
 
 **Orthographic** removes the perspective, so that lengths can be compared. It stays on when you turn.
 
+A splat opens on the part that was filmed the most. ++shift+f++ comes back to that view.
+
+**Size** only changes how the points are drawn, not the exported file. The slider stops at the normal size, and the button on its right goes
+back to it.
+
 ## Four views
 
 ![Top, perspective, front and side at once](images/four.png)
 
-**4 views**, or ++q++, shows the scene from the top, in perspective, from the front and from the side. Every tool works in the
-view under the pointer: handy to select what floats without touching the subject.
+**4 views**, or ++q++, shows the scene from the top, in perspective, from the front and from the side. The four move together,
+each with its own grid. Every tool works in the view under the pointer: handy to select what floats without touching the subject.
 
 ## Select and delete
 

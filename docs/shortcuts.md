@@ -4,7 +4,7 @@ icon: material/keyboard-outline
 
 # Keyboard and mouse shortcuts
 
-++f1++ shows this list in the application.
+++f1++ shows this list in the application, and **Help > Online documentation** opens this site.
 
 ## Moving
 

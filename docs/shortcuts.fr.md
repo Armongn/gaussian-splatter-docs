@@ -4,7 +4,7 @@ icon: material/keyboard-outline
 
 # Raccourcis clavier et souris
 
-++f1++ affiche cette liste dans l'application.
+++f1++ affiche cette liste dans l'application, et **Aide > Documentation en ligne** ouvre ce site.
 
 ## Se déplacer
 
