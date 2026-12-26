@@ -1,3 +1,7 @@
+---
+icon: material/video-outline
+---
+
 # Film well
 
 The quality of the splat is decided here.

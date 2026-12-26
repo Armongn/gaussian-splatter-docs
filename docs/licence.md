@@ -1,12 +1,22 @@
+---
+icon: material/scale-balance
+---
+
 # Licence
 
 © 2026 Vincent Le Moigne.
 
-The application is not distributed for now. Its licence will be written here when it is.
+Gaussian Splat easy Converter is free. You get the right to use it: the software itself remains the property of Vincent Le Moigne.
+
+You may install it and use it on your computers, professional use included. The splats you make with it are yours. You may not copy,
+resell, distribute, modify or decompile it, except where the law allows. It is provided "as is", without warranty.
+
+All rights reserved. These limits do not apply to the free software below.
 
 ## Free software used
 
-Gaussian Splatter stands on the work of others. Each part keeps its own licence.
+Gaussian Splat easy Converter stands on the work of others. Each part is a separate program or library and keeps its own licence. The full texts are in the
+application's folder.
 
 | Software | Used for | Licence |
 |---|---|---|

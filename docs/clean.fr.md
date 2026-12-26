@@ -1,16 +1,20 @@
+---
+icon: material/broom
+---
+
 # Nettoyer
 
-Un splat tout neuf flotte souvent dans une brume de points perdus.
+![Avant le nettoyage](images/before.png){ .pc-shot }
 
-![Avant le nettoyage](images/before.png)
+Un splat tout neuf flotte souvent dans une brume de points perdus. **Nettoyer** les retire sous vos yeux.
 
-1. Appuyez sur **Nettoyer**, le balai de la barre du bas.
-2. Cochez ce qui doit partir, et réglez le curseur de chaque case. La vue montre aussitôt le résultat.
+1. Appuyez sur **Nettoyer**, le balai du groupe **Nettoyage** de la barre du bas.
+2. Montez le curseur de ce qui doit partir. À 0, il ne retire rien. La vue montre aussitôt le résultat.
 3. Appuyez sur **Appliquer**.
 
 ![La bande Nettoyer](images/clean.png)
 
-| Case | Retire |
+| Curseur | Retire |
 |---|---|
 | **Isolés** | Les points qui n'ont presque rien autour d'eux |
 | **Overdraw faible** | Ce qui flotte dans le vide |
@@ -21,7 +25,7 @@ Un splat tout neuf flotte souvent dans une brume de points perdus.
 **Hors contexte** n'est là que pour les splats qui ont gardé leurs prises de vue.
 
 !!! tip "Regardez avant d'appliquer"
-    Si des trous apparaissent dans le sol ou dans un mur, baissez le curseur ou décochez la case. ++ctrl+z++ remet tout.
+    Si des trous apparaissent dans le sol ou dans un mur, baissez le curseur, jusqu'à 0 s'il le faut. ++ctrl+z++ remet tout.
 
 Le reste se sélectionne à la main : les [quatre vues](view.md#quatre-vues) aident beaucoup.
 

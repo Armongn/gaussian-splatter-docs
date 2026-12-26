@@ -1,10 +1,12 @@
-site_name: Gaussian Splatter documentation
+site_name: Gaussian Splat easy Converter
 site_url: https://armongn.github.io/gaussian-splatter-docs/
 site_description: How to turn a video or photos into a gaussian splat, clean it, set its size and export it.
 copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Freelance video mapping: France, Europe, worldwide · <a href="/gaussian-splatter-docs/licence/">Licence</a>'
 
 theme:
   name: material
+  # The author's logo at the right of the header, the tabs' icons, the languages: the same frame as easyOSC's documentation.
+  custom_dir: overrides
   logo: assets/logo.png
   favicon: assets/favicon.png
   font: false
@@ -24,15 +26,20 @@ theme:
         icon: material/weather-night
         name: Dark
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - search.suggest
     - search.highlight
+    - content.code.copy
 
 extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - assets/zoom.js
+  - assets/app-download.js
 
 plugins:
   - search
@@ -49,11 +56,18 @@ plugins:
         - locale: fr
           name: Français
           build: true
-          site_name: Documentation Gaussian Splatter
+          site_name: Gaussian Splat easy Converter
           site_description: Transformer une vidéo ou des photos en gaussian splat, le nettoyer, régler sa taille et l'exporter.
           copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Vidéo mapping en freelance : France, Europe, monde entier · <a href="/gaussian-splatter-docs/fr/licence/">Licence</a>'
           nav_translations:
+            Documentation: Documentation
+            Tutorials: Tutoriels
+            Downloads: Téléchargements
             Home: Accueil
+            Getting started: Pour commencer
+            Your first splat: Votre premier splat
+            Tidy with the four views: Ranger avec les quatre vues
+            A splat on a web page: Un splat dans une page web
             Install: Installer
             Film well: Bien filmer
             Convert: Convertir
@@ -69,21 +83,36 @@ plugins:
 markdown_extensions:
   - admonition
   - attr_list
+  - md_in_html
   - tables
   - toc:
       permalink: true
   - pymdownx.keys
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 nav:
-  - Home: index.md
-  - Install: install.md
-  - Film well: film.md
-  - Convert: convert.md
-  - View and edit: view.md
-  - Clean: clean.md
-  - Size and position: measure.md
-  - Export: export.md
-  - Phone application: phone.md
-  - Shortcuts: shortcuts.md
-  - Licence: licence.md
-  - About: about.md
+  - Documentation:
+      - Home: index.md
+      - Getting started:
+          - getting-started/index.md
+          - Install: install.md
+          - Film well: film.md
+      - Convert: convert.md
+      - View and edit: view.md
+      - Clean: clean.md
+      - Size and position: measure.md
+      - Export: export.md
+      - Phone application: phone.md
+      - Shortcuts: shortcuts.md
+      - Licence: licence.md
+      - About: about.md
+  - Tutorials:
+      - tutorials/index.md
+      - Your first splat: tutorials/first-splat.md
+      - Tidy with the four views: tutorials/tidy.md
+      - A splat on a web page: tutorials/web-page.md
+  - Downloads:
+      - downloads/index.md

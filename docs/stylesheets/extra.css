@@ -1,4 +1,91 @@
+/* The same layout as easyOSC's documentation, in the blue of the application. */
+:root { --gs: #4CC2FF; --gs-ink: #003350; }
+[data-md-color-scheme="default"] { --gs-title: #0067A3; --gs-row: rgba(0, 0, 0, 0.035); }
+[data-md-color-scheme="slate"] { --gs-title: var(--gs); --gs-row: rgba(255, 255, 255, 0.045); }
+
+/* The two logos: the application's at the left, the author's at the right end. */
+.md-header__button.md-logo img { height: 1.9rem; width: auto; }
+.md-header__button.vlm-logo { margin-left: 0.4rem; padding: 0.2rem; }
+.md-header__button.vlm-logo img { display: block; height: 1.9rem; width: 1.9rem; }
+
+/* The tabs, as buttons: a border, an icon and a word; the open one filled. */
+.md-tabs { overflow: visible; }
+.md-tabs .md-grid { display: flex; align-items: center; }
+.md-tabs__list { flex: 1; display: flex; align-items: center; margin: 0; padding: 0.35rem 0; contain: none; }
+.md-tabs__item { height: auto; padding: 0 0.18rem; }
+.md-tabs__link {
+  display: flex; align-items: center; gap: 0.4em; margin: 0; padding: 0.28rem 0.6rem;
+  font-size: 0.68rem; font-weight: 500; line-height: 1.2; white-space: nowrap;
+  color: rgba(255, 255, 255, 0.85); opacity: 1;
+  border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 0.4rem; background: rgba(255, 255, 255, 0.07);
+  transition: background 150ms, border-color 150ms, color 150ms;
+}
+.md-tabs__link svg { flex: 0 0 auto; width: 1.45em; height: 1.45em; margin: 0; fill: currentColor; }
+.md-tabs__link:hover, .md-tabs__link:focus { color: #fff; background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.6); }
+.md-tabs__item--active .md-tabs__link, .md-tabs__item--active .md-tabs__link:hover { color: var(--gs-ink); background: var(--gs); border-color: var(--gs); }
+
+/* The languages: a flag, a name, a list opened by a click. */
+.vlm-lang { position: relative; margin-left: auto; font-size: 0.7rem; font-weight: 700; }
+.vlm-lang summary { list-style: none; cursor: pointer; padding: 0.4rem 0.6rem; display: flex; align-items: center; gap: 0.4em; }
+.vlm-lang summary::-webkit-details-marker { display: none; }
+.vlm-lang ul { position: absolute; right: 0; top: 100%; z-index: 10; margin: 0; padding: 0.3rem 0; list-style: none; min-width: 8rem;
+  background: var(--md-default-bg-color); border-radius: 4px; box-shadow: var(--md-shadow-z2); }
+.vlm-lang li a { display: flex; align-items: center; gap: 0.5em; padding: 0.35rem 0.8rem; color: var(--md-default-fg-color); }
+.vlm-lang li a:hover { color: var(--gs-title); }
+.vlm-lang img.vlm-flag { width: 24px; height: 16px; max-width: none; border-radius: 2px; flex: none; }
+.vlm-lang--header { display: none; margin-left: 0; }
+@media screen and (max-width: 76.234375em) {
+  .vlm-lang--header { display: block; }
+  .vlm-lang--header summary > span { display: none; }
+}
+
+/* The menu: sections in blue capitals, one row in two a little lighter, the open page on a ground of its own. */
+.md-nav--primary .md-nav__item--nested > .md-nav__link, .md-nav--primary .md-nav__item--section > .md-nav__link {
+  font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gs-title);
+}
+.md-nav--primary > .md-nav__list > .md-nav__item--nested { border-top: 1px solid var(--md-default-fg-color--lightest); margin-top: 0.5em; padding-top: 0.35em; }
+.md-nav--primary .md-nav__title { font-weight: 800; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item > .md-nav__link { padding: 0.2em 0.35em; }
+.md-nav--primary .md-nav .md-nav__list > .md-nav__item:nth-child(even) > .md-nav__link { background: var(--gs-row); border-radius: 4px; }
+.md-nav--primary .md-nav__link--active, .md-nav--primary .md-nav .md-nav__list > .md-nav__item > .md-nav__link.md-nav__link--active {
+  background: rgba(76, 194, 255, 0.2) !important; color: var(--md-default-fg-color) !important; font-weight: 700; border-radius: 4px;
+}
+.md-nav__link svg { fill: var(--gs-title); }
+@media screen and (min-width: 76.25em) {
+  .md-nav--integrated .md-nav__item--section > .md-nav > .md-nav__list > .md-nav__item--active > .md-nav__link { display: none; }
+}
+
+/* A table's header reads as its title. */
+.md-typeset table:not([class]) th { background-color: var(--gs); color: var(--gs-ink); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+
+/* A page's head: its picture at the left, its words at the right. Every table and every section starts under it. */
 .md-typeset img { border-radius: 6px; cursor: zoom-in; }
-.vlm-zoom { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center;
-  background: rgba(0, 0, 0, 0.85); cursor: zoom-out; }
+.md-typeset img.pc-shot { float: right; clear: right; width: 460px; max-width: 55%; margin: 0 0 1em 1.4em; }
+.md-typeset img.pc-shot.below { float: none; display: block; width: 640px; max-width: 100%; margin: 0.4em 0 1.2em; }
+.md-typeset .md-typeset__scrollwrap, .md-typeset table, .md-typeset h2 { clear: both; }
+@media screen and (min-width: 45em) {
+  .md-typeset h1 + p > img.pc-shot:first-child:not(.below) { float: left; clear: left; margin: 0.2em 1.6em 1em 0; }
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset img.pc-shot { float: none; display: block; width: 100%; max-width: 100%; margin: 0.6em auto; }
+}
+.md-typeset .headerlink { display: none; }
+
+/* The download button. */
+.md-typeset .app-dl { margin: 1.2em 0 1.6em; }
+.md-typeset .md-button--primary { background: var(--gs); border-color: var(--gs); color: var(--gs-ink); }
+.md-typeset .md-button--primary:hover, .md-typeset .md-button--primary:focus { background: #8AD8FF; border-color: #8AD8FF; color: var(--gs-ink); }
+.md-typeset .md-button .twemoji { height: 1.4em; vertical-align: -0.35em; margin-right: 0.35em; }
+.md-typeset .app-dl .app-dl-win { font-size: 1.15em; padding: 0.8em 1.8em; }
+.md-typeset .app-dl-version { margin-left: 0.4em; opacity: 0.85; }
+.md-typeset .app-dl p:last-child { font-size: 0.85em; opacity: 0.85; margin-top: 0.4em; }
+
+/* The zoom: the picture big over a dimmed page, a click closes it. */
+.vlm-zoom { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.85); cursor: zoom-out; }
 .vlm-zoom img { max-width: 95vw; max-height: 95vh; object-fit: contain; border-radius: 8px; box-shadow: 0 0 2rem #000; }
+
+/* The search: a title, two lines at most. */
+.md-search-result__article > p:not(.md-search-result__terms) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; margin: 0.2em 0 0; }
+
+/* The icon of another application, beside its name. */
+.md-typeset img.app-icon { width: 2.4rem; height: 2.4rem; margin-right: 0.5rem; vertical-align: middle; border-radius: 0.4rem; }

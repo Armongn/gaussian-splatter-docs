@@ -1,3 +1,7 @@
+---
+icon: material/video-outline
+---
+
 # Bien filmer
 
 La qualité du splat se décide ici.

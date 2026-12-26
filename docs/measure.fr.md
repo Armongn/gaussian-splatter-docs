@@ -1,12 +1,16 @@
+---
+icon: material/ruler
+---
+
 # Taille et position
+
+![Mesurer une porte](images/measure.png){ .pc-shot }
 
 Une vidéo ne dit pas la taille des choses. Donnez une seule longueur réelle, et toute la scène est à l'échelle.
 
-![Mesurer une porte](images/measure.png)
-
 ## Donner la vraie taille
 
-1. Appuyez sur **Mesurer**, la règle de la barre du bas.
+1. Appuyez sur **Mesurer**, la règle du groupe **Placement** de la barre du bas.
 2. Cliquez deux points dont vous connaissez la distance, comme le bas et le haut d'une porte.
 3. Écrivez la vraie distance, en mètres, dans **Distance (m)**.
 

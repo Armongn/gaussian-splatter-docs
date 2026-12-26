@@ -1,16 +1,20 @@
+---
+icon: material/broom
+---
+
 # Clean
 
-A fresh splat often floats in a haze of stray points.
+![Before cleaning](images/before.png){ .pc-shot }
 
-![Before cleaning](images/before.png)
+A fresh splat often floats in a haze of stray points. **Clean** removes them while you watch.
 
-1. Press **Clean**, the brush in the bar at the bottom.
-2. Tick what must go, and move the slider of each box. The view shows the result at once.
+1. Press **Clean**, the brush in the **Cleaning** group of the bar at the bottom.
+2. Move the slider of what must go. At 0, it removes nothing. The view shows the result at once.
 3. Press **Apply**.
 
 ![The Clean strip](images/clean.png)
 
-| Box | Removes |
+| Slider | Removes |
 |---|---|
 | **Alone** | Points with almost nothing around them |
 | **Low overdraw** | What hangs in the void |
@@ -21,7 +25,7 @@ A fresh splat often floats in a haze of stray points.
 **Out of context** is there only for splats that kept their shots.
 
 !!! tip "Look before you apply"
-    If holes appear in the ground or in a wall, move the slider down or untick the box. ++ctrl+z++ brings everything back.
+    If holes appear in the ground or in a wall, move the slider down, to 0 if need be. ++ctrl+z++ brings everything back.
 
 What is left can be selected by hand: the [four views](view.md#four-views) help a lot.
 

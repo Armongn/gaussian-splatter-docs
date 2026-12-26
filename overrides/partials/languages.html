@@ -1,0 +1,13 @@
+{#- The languages: at the end of the tabs' bar, and in the header on a narrow screen, where that bar is hidden. -#}
+    {% if config.extra.alternate %}
+      <details class="vlm-lang {{ where }}">
+        <summary aria-label="{{ lang.t('select.language') }}">
+          {%- for alt in config.extra.alternate %}{% if alt.lang == config.theme.language %}<img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt=""><span>{{ alt.name }}</span>{% endif %}{% endfor %} ▾
+        </summary>
+        <ul>
+          {% for alt in config.extra.alternate %}
+            <li><a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}"><img class="vlm-flag" width="24" height="16" src="{{ ('assets/flags/' ~ alt.lang ~ '.png') | url }}" alt="">{{ alt.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}

@@ -1,3 +1,7 @@
+---
+icon: material/keyboard-outline
+---
+
 # Raccourcis clavier et souris
 
 ++f1++ affiche cette liste dans l'application.
@@ -10,7 +14,7 @@
 | Molette, ou Alt + clic droit | Zoomer |
 | Alt + clic gauche | Tourner |
 | Double-clic | Tourner autour de ce point |
-| ++period++ ou ++f++ | Centrer la vue sur la sélection |
+| ++period++ ou ++f++ | S'approcher de la sélection et tourner autour |
 | ++shift+f++ | Vue de départ |
 | ++g++ | Afficher ou cacher la grille |
 | 5 du pavé numérique | Avec ou sans perspective |
@@ -23,6 +27,7 @@
 
 | Raccourci | Effet |
 |---|---|
+| Clic gauche | Le premier point devant vous, sous la souris |
 | Clic gauche, glisser | Rectangle |
 | Ctrl + clic droit, glisser | Lasso qui ajoute |
 | Maj + Ctrl + clic droit, glisser | Lasso qui retire |
@@ -56,3 +61,4 @@
 | ++ctrl+s++ | Enregistrer le projet |
 | ++ctrl+shift+s++ | Enregistrer une copie du projet |
 | ++ctrl+shift+e++ | Exporter |
+| ++f8++ | Afficher la corbeille |

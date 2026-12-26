@@ -1,3 +1,7 @@
+---
+icon: material/keyboard-outline
+---
+
 # Keyboard and mouse shortcuts
 
 ++f1++ shows this list in the application.
@@ -10,7 +14,7 @@
 | Wheel, or Alt + right button | Zoom |
 | Alt + left button | Orbit |
 | Double-click | Orbit around this point |
-| ++period++ or ++f++ | Centre the view on the selection |
+| ++period++ or ++f++ | Get close to the selection and orbit around it |
 | ++shift+f++ | Reset the view |
 | ++g++ | Show or hide the grid |
 | Numpad 5 | With or without perspective |
@@ -23,6 +27,7 @@
 
 | Shortcut | Does |
 |---|---|
+| Left click | The first point in front of you, under the pointer |
 | Left button, drag | Rectangle |
 | Ctrl + right button, drag | Lasso that adds |
 | Shift + Ctrl + right button, drag | Lasso that removes |
@@ -56,3 +61,4 @@
 | ++ctrl+s++ | Save the project |
 | ++ctrl+shift+s++ | Save a copy of the project |
 | ++ctrl+shift+e++ | Export |
+| ++f8++ | Show the recycle bin |

@@ -1,14 +1,19 @@
+---
+icon: material/cube-scan
+---
+
 # Convert
 
-![The Convert tab](images/convert.png)
+![The Convert tab](images/convert.png){ .pc-shot }
 
-1. Drop videos, photos or a folder into the frame on the left. One video gives one splat; one folder of photos gives one splat.
+One video gives one splat. One folder of photos gives one splat.
+
+1. Drop videos, photos or a folder into the frame on the left.
 2. Tick what you want to convert.
 3. Choose **Low**, **Medium** or **High**. The expected time is written under each.
 4. Press **Convert**.
 
-The picture on the right becomes sharper as the scene is computed. **Explore in 3D** opens the latest version without stopping
-the conversion.
+The picture on the right, which the wheel enlarges, becomes sharper as the scene is computed.
 
 | Quality | For |
 |---|---|
@@ -22,6 +27,12 @@ Start with **Low**: if the scene is good, you can then [add detail](#add-detail)
 
 **Pause** frees the graphics card and keeps everything already computed. **Resume** starts again from there, even
 after the application was closed.
+
+## Change the order { #queue }
+
+- **Convert**, on the line of a source, puts it before all the others.
+- **See the queue** shows what is waiting: move up, move down, put first or remove.
+- **Cancel the queue** removes everything that waits. Nothing already computed is lost.
 
 ## Add detail
 
