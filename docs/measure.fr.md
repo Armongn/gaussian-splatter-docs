@@ -1,0 +1,21 @@
+# Taille et position
+
+Une vidéo ne dit pas la taille des choses. Donnez une seule longueur réelle, et toute la scène est à l'échelle.
+
+![Mesurer une porte](images/measure.png)
+
+## Donner la vraie taille
+
+1. Appuyez sur **Mesurer**, la règle de la barre du bas.
+2. Cliquez deux points dont vous connaissez la distance, comme le bas et le haut d'une porte.
+3. Écrivez la vraie distance, en mètres, dans **Distance (m)**.
+
+La grille montre maintenant des mètres.
+
+!!! tip
+    Avec un film de [Splatter Camera](phone.md), la taille est trouvée grâce aux capteurs du téléphone.
+
+## La redresser et la placer
+
+- **Aligner le sol ou un mur** : cliquez trois points du sol, ou d'un mur, et la scène se tourne en conséquence.
+- **Orienter** : déplacez, tournez ou agrandissez les points sélectionnés, ou toute la scène si rien n'est sélectionné.

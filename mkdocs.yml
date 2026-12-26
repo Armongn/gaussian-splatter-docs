@@ -1,0 +1,89 @@
+site_name: Gaussian Splatter documentation
+site_url: https://armongn.github.io/gaussian-splatter-docs/
+site_description: How to turn a video or photos into a gaussian splat, clean it, set its size and export it.
+copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Freelance video mapping: France, Europe, worldwide · <a href="/gaussian-splatter-docs/licence/">Licence</a>'
+
+theme:
+  name: material
+  logo: assets/logo.png
+  favicon: assets/favicon.png
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Light
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Dark
+  features:
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - assets/zoom.js
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: fr
+          name: Français
+          build: true
+          site_name: Documentation Gaussian Splatter
+          site_description: Transformer une vidéo ou des photos en gaussian splat, le nettoyer, régler sa taille et l'exporter.
+          copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Vidéo mapping en freelance : France, Europe, monde entier · <a href="/gaussian-splatter-docs/fr/licence/">Licence</a>'
+          nav_translations:
+            Home: Accueil
+            Install: Installer
+            Film well: Bien filmer
+            Convert: Convertir
+            View and edit: Voir et modifier
+            Clean: Nettoyer
+            Size and position: Taille et position
+            Export: Exporter
+            Phone application: Application téléphone
+            Shortcuts: Raccourcis
+            Licence: Licence
+            About: À propos
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.keys
+
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Film well: film.md
+  - Convert: convert.md
+  - View and edit: view.md
+  - Clean: clean.md
+  - Size and position: measure.md
+  - Export: export.md
+  - Phone application: phone.md
+  - Shortcuts: shortcuts.md
+  - Licence: licence.md
+  - About: about.md
