@@ -85,6 +85,48 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/view/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/downloads/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/downloads/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/downloads/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/getting-started/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/tutorials/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/tutorials/first-splat/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/first-splat/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/first-splat/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/tutorials/tidy/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/tidy/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/tidy/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/tutorials/web-page/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/web-page/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/web-page/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/fr/</loc>
         <lastmod>2026-12-26</lastmod>
         <changefreq>daily</changefreq>
@@ -167,5 +209,47 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/view/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/view/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/downloads/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/downloads/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/downloads/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/getting-started/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/first-splat/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/first-splat/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/first-splat/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/tidy/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/tidy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/tidy/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/web-page/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/tutorials/web-page/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/tutorials/web-page/"/>
     </url>
 </urlset>
