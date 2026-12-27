@@ -17,7 +17,7 @@ There is no installer: the application is a folder that you unpack.
 
 1. [Download](downloads/index.md) the `.zip`.
 2. Right-click it, **Extract all**, on a fast drive if you can.
-3. In the `GaussianSplatter` folder, open `GaussianSplatter.exe`.
+3. In the `easySplat` folder, open `easySplat.exe`.
 
 The menus follow the language of Windows. **View > English** or **View > Français** changes it.
 

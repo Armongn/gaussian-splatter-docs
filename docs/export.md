@@ -12,7 +12,22 @@ icon: material/export-variant
 | `.ply` | Every splat program. The largest file |
 | `.sog` | The web: a much smaller file |
 | `.spz` | A small file, for programs that read it |
-| `.html` | [One page to open in a browser](tutorials/web-page.md), with its own 3D view |
-| `.fbx` | Only the movement of the camera that filmed, for a 3D program |
+| `.html` | [One page to open in a browser](tutorials/web-page.md), with its own 3D view: a single file to send |
+| Folder for a website | [Show the splat in a page of your site](tutorials/web-page.md#site) |
+| `.obj` or `.fbx`, mesh | [A 3D object with its texture](#mesh), for Blender, Unreal and others |
+| `.fbx`, camera | Only the movement of the camera that filmed, for a 3D program |
 
-Deleted points are not exported. The size and position you set are.
+Deleted points are not exported. The size and position you set are. The [Queue](convert.md#queue) tab keeps the list of the exports, with their
+folder.
+
+## A mesh with its texture { #mesh }
+
+The splat becomes a surface made of four-sided faces, with a single texture picture. It takes one to three minutes, and you can go on meanwhile.
+
+| Setting | Does |
+|---|---|
+| **Faces** | From 5,000, very light, to 500,000, very heavy |
+| **Texture** | From 1k to 8k, square |
+| **Colours** | **From the pictures**, sharper, or **From the splat** |
+
+The object is in metres, Y up. The sky and what the camera did not see are left out.

@@ -1,4 +1,4 @@
-site_name: Gaussian Splat easy Converter
+site_name: easySplat
 site_url: https://armongn.github.io/gaussian-splatter-docs/
 site_description: How to turn a video or photos into a gaussian splat, clean it, set its size and export it.
 copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Freelance video mapping: France, Europe, worldwide · <a href="/gaussian-splatter-docs/licence/">Licence</a>'
@@ -56,7 +56,7 @@ plugins:
         - locale: fr
           name: Français
           build: true
-          site_name: Gaussian Splat easy Converter
+          site_name: easySplat
           site_description: Transformer une vidéo ou des photos en gaussian splat, le nettoyer, régler sa taille et l'exporter.
           copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Vidéo mapping en freelance : France, Europe, monde entier · <a href="/gaussian-splatter-docs/fr/licence/">Licence</a>'
           nav_translations:

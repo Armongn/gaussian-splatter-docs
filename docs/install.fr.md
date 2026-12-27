@@ -17,7 +17,7 @@ Il n'y a pas d'installateur : l'application est un dossier à décompresser.
 
 1. [Téléchargez](downloads/index.md) le `.zip`.
 2. Clic droit dessus, **Extraire tout**, sur un disque rapide si possible.
-3. Dans le dossier `GaussianSplatter`, ouvrez `GaussianSplatter.exe`.
+3. Dans le dossier `easySplat`, ouvrez `easySplat.exe`.
 
 Les menus suivent la langue de Windows. **Affichage > English** ou **Affichage > Français** la change.
 

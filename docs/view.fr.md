@@ -21,10 +21,24 @@ sélection, placement, nettoyage. À gauche, la liste montre une petite image de
 
 **Orthographique** retire la perspective, pour comparer les longueurs. Elle reste quand vous tournez.
 
-Un splat s'ouvre sur la partie la plus filmée de la scène. ++shift+f++ revient à cette vue.
+Le pavé numérique marche comme dans Blender : 1 de face, 3 de côté, 7 de dessus, 5 pour la perspective. [La liste complète](shortcuts.md).
 
-**Taille** change seulement l'affichage des points, pas le fichier exporté. Le curseur s'arrête sur la taille normale, et le bouton à sa
-droite y revient.
+Un splat s'ouvre sur la partie la plus filmée de la scène. ++shift+f++ revient à cette vue. Tant que l'application reste ouverte, chaque scène
+se retrouve comme vous l'avez laissée.
+
+## Changer l'affichage { #affichage }
+
+![Les quatre affichages d'une même scène](images/display.png)
+
+| Affichage | Montre |
+|---|---|
+| **Splats** | L'image finale |
+| **Points** | Le milieu de chaque gaussienne |
+| **Traits** | Sa plus grande longueur |
+| **Contours** | Son bord |
+
+**Taille** grossit ou affine ce qui est dessiné. Le curseur s'arrête sur la taille normale, et le bouton à sa droite y revient. **Harmoniques** va
+de 0, la couleur seule, à 3, tous les reflets. Rien de cela ne change le fichier exporté.
 
 ## Quatre vues { #quatre-vues }
 
@@ -32,6 +46,14 @@ droite y revient.
 
 **4 vues**, ou ++q++, montre la scène de dessus, en perspective, de face et de côté. Les quatre bougent ensemble, chacune avec sa
 grille. Tous les outils marchent dans la vue sous la souris : pratique pour sélectionner ce qui flotte sans toucher au sujet.
+
+## Revoir le film { #film }
+
+**Caméra**, ou 0 du pavé numérique, montre la scène comme la caméra l'a filmée. ++space++ lance et arrête la lecture.
+
+- La molette, sur la ligne de temps, l'agrandit là où est la souris. Un double-clic montre de nouveau tout le film.
+- **−1** et **+1**, ou les flèches ++left++ et ++right++, changent d'une image.
+- **Ajouter du détail d'ici** rend plus net [un passage du film](convert.md#passage).
 
 ## Sélectionner et effacer
 

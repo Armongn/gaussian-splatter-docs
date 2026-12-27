@@ -8,12 +8,12 @@ hide:
 
 # Téléchargements
 
-## Gaussian Splat easy Converter pour Windows
+## easySplat pour Windows
 
 De la vidéo ou des photos au splat, sur votre propre PC. Gratuit, usage professionnel compris : voir la [licence](../licence.md).
 
 <div class="app-dl" markdown>
-[:fontawesome-brands-windows: Télécharger pour Windows <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/GaussianSplatEasyConverter-windows.zip){ .md-button .md-button--primary .app-dl-win }
+[:fontawesome-brands-windows: Télécharger pour Windows <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .md-button--primary .app-dl-win }
 <p><span class="app-dl-size"></span></p>
 </div>
 
@@ -23,7 +23,7 @@ De la vidéo ou des photos au splat, sur votre propre PC. Gratuit, usage profess
 ## L'ouvrir la première fois
 
 1. Clic droit sur le `.zip`, **Extraire tout**.
-2. Dans le dossier `GaussianSplatter`, ouvrez `GaussianSplatter.exe`.
+2. Dans le dossier `easySplat`, ouvrez `easySplat.exe`.
 3. Windows dit « Windows a protégé votre ordinateur » ? L'application n'est pas encore signée : cliquez sur **Informations complémentaires**,
    puis **Exécuter quand même**.
 

@@ -21,10 +21,24 @@ placement, cleaning. On the left, the list shows a small picture of each splat.
 
 **Orthographic** removes the perspective, so that lengths can be compared. It stays on when you turn.
 
-A splat opens on the part that was filmed the most. ++shift+f++ comes back to that view.
+The numeric keypad works as in Blender: 1 from the front, 3 from the side, 7 from above, 5 for the perspective. [The whole list](shortcuts.md).
 
-**Size** only changes how the points are drawn, not the exported file. The slider stops at the normal size, and the button on its right goes
-back to it.
+A splat opens on the part that was filmed the most. ++shift+f++ comes back to that view. As long as the application stays open, each scene comes
+back as you left it.
+
+## Change the display { #display }
+
+![The four displays of one scene](images/display.png)
+
+| Display | Shows |
+|---|---|
+| **Splats** | The final picture |
+| **Points** | The middle of each gaussian |
+| **Strokes** | Its greatest length |
+| **Outlines** | Its edge |
+
+**Size** makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it. **Harmonics** goes
+from 0, the plain colour, to 3, every reflection. None of this changes the exported file.
 
 ## Four views
 
@@ -32,6 +46,14 @@ back to it.
 
 **4 views**, or ++q++, shows the scene from the top, in perspective, from the front and from the side. The four move together,
 each with its own grid. Every tool works in the view under the pointer: handy to select what floats without touching the subject.
+
+## See the film again { #film }
+
+**Camera**, or numpad 0, shows the scene as the camera filmed it. ++space++ plays and pauses.
+
+- The wheel, on the timeline, enlarges it where the pointer is. A double-click shows the whole film again.
+- **−1** and **+1**, or the ++left++ and ++right++ arrows, move by one picture.
+- **Add detail from here** makes [one part of the film](convert.md#part) sharper.
 
 ## Select and delete
 

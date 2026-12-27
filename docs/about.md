@@ -4,7 +4,7 @@ icon: material/information-outline
 
 # About
 
-Gaussian Splat easy Converter is made by **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
+easySplat is made by **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
 
 Vincent Le Moigne is available as a freelancer for **video mapping** throughout France, Europe and the whole world.
 

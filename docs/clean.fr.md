@@ -9,7 +9,7 @@ icon: material/broom
 Un splat tout neuf flotte souvent dans une brume de points perdus. **Nettoyer** les retire sous vos yeux.
 
 1. Appuyez sur **Nettoyer**, le balai du groupe **Nettoyage** de la barre du bas.
-2. Montez le curseur de ce qui doit partir. À 0, il ne retire rien. La vue montre aussitôt le résultat.
+2. Appuyez sur **Automatique**, ou montez vous-même le curseur de ce qui doit partir. À 0, il ne retire rien. La vue montre aussitôt le résultat.
 3. Appuyez sur **Appliquer**.
 
 ![La bande Nettoyer](images/clean.png)
@@ -24,6 +24,9 @@ Un splat tout neuf flotte souvent dans une brume de points perdus. **Nettoyer** 
 
 **Hors contexte** n'est là que pour les splats qui ont gardé leurs prises de vue.
 
+**Automatique** cherche, pour chaque curseur, le réglage le plus fort qui laisse la scène telle qu'elle a été filmée. Quelques secondes, et rien
+n'est retiré avant **Appliquer**.
+
 !!! tip "Regardez avant d'appliquer"
     Si des trous apparaissent dans le sol ou dans un mur, baissez le curseur, jusqu'à 0 s'il le faut. ++ctrl+z++ remet tout.
 
@@ -31,4 +34,5 @@ Le reste se sélectionne à la main : les [quatre vues](view.md#quatre-vues) aid
 
 ## Alléger
 
-**Alléger**, à côté de **Nettoyer**, garde moins de points, pour un fichier plus petit.
+**Alléger**, à côté de **Nettoyer**, garde moins de points, pour un fichier plus petit. La vue suit le curseur, et la bande dit combien pèsera le
+fichier.

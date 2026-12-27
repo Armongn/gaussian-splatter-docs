@@ -3,7 +3,7 @@ icon: material/home-outline
 ---
 
 
-# Gaussian Splat easy Converter
+# easySplat
 
 ![Un phare et une maison affichés en splat](images/view.png){ .pc-shot }
 
@@ -22,8 +22,8 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 
 ## Pour aller plus loin
 
-- [Convertir](convert.md) : les qualités, la pause, l'ajout de détail.
-- [Voir et modifier](view.md) : se déplacer, les quatre vues, sélectionner.
+- [Convertir](convert.md) : les qualités, la file d'attente, l'ajout de détail.
+- [Voir et modifier](view.md) : se déplacer, revoir le film, les quatre vues, sélectionner.
 - [Nettoyer](clean.md) : retirer la brume et les points perdus.
 - [Taille et position](measure.md) : une longueur réelle, et la scène est en mètres.
-- [Exporter](export.md) : `.ply`, `.sog`, `.spz`, `.html`, et le trajet de la caméra en `.fbx`.
+- [Exporter](export.md) : `.ply`, `.sog`, `.spz`, `.html`, un maillage avec sa texture en `.obj` ou `.fbx`.

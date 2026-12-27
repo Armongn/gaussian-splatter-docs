@@ -6,7 +6,7 @@ icon: material/cube-scan
 
 ![The Convert tab](images/convert.png){ .pc-shot }
 
-One video gives one splat. One folder of photos gives one splat.
+One video gives one splat. So does a folder of photos, and even a single photo.
 
 1. Drop videos, photos or a folder into the frame on the left.
 2. Tick what you want to convert.
@@ -28,10 +28,21 @@ Start with **Low**: if the scene is good, you can then [add detail](#add-detail)
 **Pause** frees the graphics card and keeps everything already computed. **Resume** starts again from there, even
 after the application was closed.
 
-## Change the order { #queue }
+## While it computes { #while }
 
+Two ways, chosen under the qualities, and changed whenever you like:
+
+- **Watch the splat being built**: a picture every few seconds, and the 3D view stays open.
+- **Finish as fast as possible**: the whole graphics card for the computing, no picture and no 3D view before the end.
+
+## The queue { #queue }
+
+![The Queue tab](images/queue.png)
+
+The **Queue** tab shows everything being computed: conversions, detail being added, exports, then what has just finished.
+
+- The arrows change the order, the cross removes a line.
 - **Convert**, on the line of a source, puts it before all the others.
-- **See the queue** shows what is waiting: move up, move down, put first or remove.
 - **Cancel the queue** removes everything that waits. Nothing already computed is lost.
 
 ## Add detail
@@ -44,6 +55,21 @@ stays in the list.
 
 If the menu says **(from the start)**, this splat did not keep its shots: the whole conversion is done again.
 
+Under the 3D view, a strip follows the computing. **Stop** frees the graphics card and keeps what is done. At the end, the new splat is shown by
+itself, seen from where you were.
+
+### On one part of the film { #part }
+
+![A part of the film chosen on the timeline](images/part.png)
+
+1. In **View and edit**, press **Camera**: the scene is seen by the camera that filmed.
+2. Go through the film to what is not sharp enough, then press **Add detail from here**.
+3. Set the length of the part on the timeline. A right click adds another one.
+4. Press **Apply**.
+
+Only what this part shows gets more detail: a few minutes are enough. The stripes mark the moments of the film that did not find their place
+in the scene, choose next to them. If it fails, **Change…** opens its settings again.
+
 ### Stay inside what you kept
 
 If you deleted part of the splat, the window offers **Stay inside what I kept**, ticked beforehand. Every point then goes into what is
@@ -52,9 +78,24 @@ left, and the background does not come back. Two ways to limit it:
 - **The exact shape**: nothing grows back where you deleted.
 - **A straight box**: set it in the 3D view, with **Move**, **Rotate** and **Scale**, then press **Add the detail**.
 
-## Priority to the conversion
+## One photo, or a few { #photos }
 
-Tick it to give the whole graphics card to the conversion: no picture and no 3D while it computes.
+A single photo gives a scene with depth, right in front of you: you can lean into it, not walk around it. Two to nine photos taken one step apart
+give more. It takes less than a minute.
+
+A right-click on a set of photos lets you **add pictures**, even from another folder, and **take some out**. The files stay where they are. Then
+convert again.
+
+To go around a subject, film it.
+
+## The sky { #sky }
+
+In a scene filmed outside, the sky is laid far behind, instead of floating as a haze around the subject. **Advanced settings > Lay the sky far
+behind the scene** turns this off.
+
+## Remove from the list { #remove }
+
+Right-click a splat, **Remove from the list**: it is no longer shown, but its files stay. **File > Put back in the list** brings it back.
 
 ## Files accepted
 

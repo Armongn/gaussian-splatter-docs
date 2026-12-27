@@ -24,7 +24,7 @@ started. More advice: [film well](../film.md).
 ## 3. Clean
 
 1. Press **Clean**, the brush at the bottom of the view.
-2. Move the sliders until the haze is gone, then press **Apply**. See [Clean](../clean.md).
+2. Press **Automatic**, look, then press **Apply**. See [Clean](../clean.md).
 
 ## 4. Export
 

@@ -24,7 +24,7 @@ finissez là où vous avez commencé. Plus de conseils : [bien filmer](../film.m
 ## 3. Nettoyer
 
 1. Appuyez sur **Nettoyer**, le balai en bas de la vue.
-2. Montez les curseurs jusqu'à ce que la brume disparaisse, puis **Appliquer**. Voir [Nettoyer](../clean.md).
+2. Appuyez sur **Automatique**, regardez, puis sur **Appliquer**. Voir [Nettoyer](../clean.md).
 
 ## 4. Exporter
 

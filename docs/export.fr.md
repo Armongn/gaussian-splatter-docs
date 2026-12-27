@@ -12,7 +12,23 @@ icon: material/export-variant
 | `.ply` | Tous les logiciels de splats. Le plus gros fichier |
 | `.sog` | Le web : un fichier bien plus petit |
 | `.spz` | Un petit fichier, pour les logiciels qui le lisent |
-| `.html` | [Une page à ouvrir dans un navigateur](tutorials/web-page.md), avec sa propre vue 3D |
-| `.fbx` | Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D |
+| `.html` | [Une page à ouvrir dans un navigateur](tutorials/web-page.md), avec sa propre vue 3D : un seul fichier à envoyer |
+| Dossier pour un site web | [Montrer le splat dans une page de votre site](tutorials/web-page.md#site) |
+| `.obj` ou `.fbx`, maillage | [Un objet 3D avec sa texture](#maillage), pour Blender, Unreal et les autres |
+| `.fbx`, caméra | Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D |
 
-Les points effacés ne sont pas exportés. La taille et la position réglées le sont.
+Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
+exports, avec leur dossier.
+
+## Un maillage avec sa texture { #maillage }
+
+Le splat devient une surface faite de facettes à quatre côtés, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez
+continuer pendant ce temps.
+
+| Réglage | Effet |
+|---|---|
+| **Facettes** | De 5 000, très léger, à 500 000, très lourd |
+| **Texture** | De 1k à 8k, carrée |
+| **Couleurs** | **Des photos**, plus net, ou **Du splat** |
+
+L'objet est en mètres, Y vers le haut. Le ciel et ce que la caméra n'a pas vu n'y sont pas.

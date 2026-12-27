@@ -5,19 +5,29 @@ icon: material/web
 
 # A splat on a web page
 
-One `.html` file holds the scene and its 3D view: nothing to install for whoever opens it.
+First [clean](../clean.md) the scene, then **Lighten** it: your visitors download it. Keep it under a few tens of megabytes.
 
-1. [Clean](../clean.md) the scene. **Lighten** makes the file smaller.
-2. Press **Export…** and choose **.html, a page to open in a browser**.
-3. In **Reflections**, **None, the smallest file** is often enough.
-4. Choose the folder, then **Export**.
-5. Double-click the file to try it.
+## In a page of your site { #site }
 
-To put it online, upload the file to your site like any other page. To show it inside a page of yours:
+1. Press **Export…** and choose **Folder for a website**.
+2. In **Reflections**, **None, the smallest file** is often enough.
+3. Choose the folder and the name, then **Export**.
+4. Press **Copy the line**, at the bottom of the window.
+5. Put the whole folder on your site, next to your page.
+6. Paste the line in the page, where the splat must appear:
 
 ```html
-<iframe src="my-splat.html" style="width: 100%; height: 600px; border: 0" allowfullscreen></iframe>
+<iframe src="my-splat/index.html" title="my-splat" style="width: 100%; aspect-ratio: 16 / 9; border: 0" allow="fullscreen; xr-spatial-tracking" loading="lazy"></iframe>
 ```
 
-!!! tip "The size of the file"
-    Visitors download the whole scene before they see it. Keep it under a few tens of megabytes.
+The folder holds everything: the 3D view, the splat and `example.html`, a page that shows it. Nothing is loaded from another site.
+
+!!! note "On your disk, the page stays empty"
+    A browser only loads this folder from a website. To try without a site, use the other format, below.
+
+## A single file to send { #file }
+
+1. Press **Export…** and choose **.html, a page to open in a browser**.
+2. Double-click the file to try it.
+
+This file holds the scene and its 3D view: nothing to install for whoever opens it. It is a third larger than the folder.

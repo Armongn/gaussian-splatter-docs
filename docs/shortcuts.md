@@ -17,11 +17,32 @@ icon: material/keyboard-outline
 | ++period++ or ++f++ | Get close to the selection and orbit around it |
 | ++shift+f++ | Reset the view |
 | ++g++ | Show or hide the grid |
-| Numpad 5 | With or without perspective |
 | ++q++ | Four views, or only the one under the pointer |
-| Numpad 0 | The scene seen by the camera that filmed, or back |
-| ++space++ | Replay the path of the camera |
 | ++tab++ | Show or fold the list of splats |
+
+## Numeric keypad { #numpad }
+
+As in Blender.
+
+| Shortcut | Does |
+|---|---|
+| 1 / Ctrl + 1 | From the front / from behind |
+| 3 / Ctrl + 3 | From the right side / from the left side |
+| 7 / Ctrl + 7 | From above / from below |
+| 9 | The opposite view |
+| 4, 6, 8, 2 | Turn by 15°: left, right, up, down |
+| 5 | With or without perspective |
+| 0 | The scene seen by the camera that filmed, or back |
+
+## Timeline { #timeline }
+
+| Shortcut | Does |
+|---|---|
+| ++space++ | Play the film, or pause |
+| ++left++ / ++right++ | One picture back / forward |
+| Wheel | Enlarge where the pointer is |
+| Middle button, or Shift + wheel | Slide |
+| Double-click | Show the whole film |
 
 ## Selecting
 

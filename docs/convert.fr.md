@@ -6,7 +6,7 @@ icon: material/cube-scan
 
 ![L'onglet Convertir](images/convert.png){ .pc-shot }
 
-Une vidéo donne un splat. Un dossier de photos donne un splat.
+Une vidéo donne un splat. Un dossier de photos aussi, et même une seule photo.
 
 1. Déposez des vidéos, des photos ou un dossier dans le cadre de gauche.
 2. Cochez ce que vous voulez convertir.
@@ -28,10 +28,21 @@ Commencez par **Basse** : si la scène est bonne, vous pourrez lui [ajouter du d
 **Mettre en pause** libère la carte graphique et garde tout ce qui est déjà calculé. **Reprendre** repart de là, même après avoir
 fermé l'application.
 
-## Changer l'ordre { #file }
+## Pendant le calcul { #pendant }
 
+Deux façons de faire, à choisir sous les qualités, et à changer quand vous voulez :
+
+- **Voir le splat se construire** : une image toutes les quelques secondes, et la vue 3D reste ouverte.
+- **Finir au plus vite** : toute la carte graphique pour le calcul, ni image ni vue 3D avant la fin.
+
+## La file d'attente { #file }
+
+![L'onglet File d'attente](images/queue.png)
+
+L'onglet **File d'attente** montre tout ce qui se calcule : les conversions, le détail qui s'ajoute, les exports, puis ce qui vient de finir.
+
+- Les flèches changent l'ordre, la croix retire une ligne.
 - **Convertir**, sur la ligne d'une source, la fait passer devant toutes les autres.
-- **Voir la file** montre ce qui attend : monter, descendre, mettre en premier ou retirer.
 - **Annuler la file** retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu.
 
 ## Ajouter du détail { #ajouter-du-detail }
@@ -44,6 +55,21 @@ premier splat reste dans la liste.
 
 Si le menu dit **(depuis le début)**, ce splat n'a pas gardé ses prises de vue : toute la conversion est refaite.
 
+Sous la vue 3D, une bande suit le calcul. **Arrêter** libère la carte graphique et garde ce qui est fait. À la fin, le nouveau splat s'affiche
+tout seul, vu de l'endroit où vous étiez.
+
+### Sur un passage du film { #passage }
+
+![Un passage du film choisi sur la ligne de temps](images/part.png)
+
+1. Dans **Voir et modifier**, appuyez sur **Caméra** : la scène est vue par la caméra qui a filmé.
+2. Avancez dans le film jusqu'à ce qui manque de netteté, puis appuyez sur **Ajouter du détail d'ici**.
+3. Réglez la longueur du passage sur la ligne de temps. Un clic droit en ajoute un autre.
+4. Appuyez sur **Appliquer**.
+
+Seul ce que ce passage montre gagne du détail : quelques minutes suffisent. Les rayures marquent les moments du film qui n'ont pas trouvé leur
+place dans la scène, choisissez à côté. Si un ajout échoue, **Modifier…** rouvre ses réglages.
+
 ### Rester dans ce que vous avez gardé
 
 Si vous avez effacé une partie du splat, la fenêtre propose **Rester dans ce que j'ai gardé**, coché d'avance. Tous les points vont alors
@@ -52,9 +78,25 @@ dans ce qui reste, et le fond ne revient pas. Deux façons de limiter :
 - **La forme exacte** : rien ne repousse là où vous avez effacé.
 - **Une boîte droite** : réglez-la dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**, puis appuyez sur **Ajouter le détail**.
 
-## Priorité à la conversion
+## Une photo, ou quelques-unes { #photos }
 
-Cochez-la pour donner toute la carte graphique à la conversion : ni image ni 3D pendant le calcul.
+Une seule photo donne une scène en relief, juste devant vous : on peut s'y pencher, pas en faire le tour. De deux à neuf photos prises à un pas
+l'une de l'autre donnent davantage. Moins d'une minute de calcul.
+
+Un clic droit sur une suite de photos permet d'en **ajouter**, même d'un autre dossier, et d'en **retirer**. Les fichiers restent où ils sont.
+Convertissez ensuite à nouveau.
+
+Pour faire le tour d'un sujet, filmez-le.
+
+## Le ciel { #ciel }
+
+Dans une scène filmée dehors, le ciel est posé très loin derrière, au lieu de flotter en brume autour du sujet. **Réglages avancés > Poser le ciel
+très loin derrière la scène** l'évite.
+
+## Retirer de la liste { #retirer }
+
+Clic droit sur un splat, **Retirer de la liste** : il n'est plus montré, mais ses fichiers restent. **Fichier > Remettre dans la liste** le
+ramène.
 
 ## Fichiers acceptés
 
