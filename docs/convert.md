@@ -81,7 +81,7 @@ left, and the background does not come back. Two ways to limit it:
 ## One photo, or a few { #photos }
 
 A single photo gives a scene with depth, right in front of you: you can lean into it, not walk around it. Two to nine photos taken one step apart
-give more. It takes less than a minute.
+give more. It takes about a minute.
 
 A right-click on a set of photos lets you **add pictures**, even from another folder, and **take some out**. The files stay where they are. Then
 convert again.

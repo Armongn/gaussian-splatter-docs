@@ -81,7 +81,7 @@ dans ce qui reste, et le fond ne revient pas. Deux façons de limiter :
 ## Une photo, ou quelques-unes { #photos }
 
 Une seule photo donne une scène en relief, juste devant vous : on peut s'y pencher, pas en faire le tour. De deux à neuf photos prises à un pas
-l'une de l'autre donnent davantage. Moins d'une minute de calcul.
+l'une de l'autre donnent davantage. Environ une minute de calcul.
 
 Un clic droit sur une suite de photos permet d'en **ajouter**, même d'un autre dossier, et d'en **retirer**. Les fichiers restent où ils sont.
 Convertissez ensuite à nouveau.
