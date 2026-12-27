@@ -3,6 +3,7 @@
   {% set at = "/" ~ url %}
   {% if "/tutorials/" in at %}{% include ".icons/material/school-outline.svg" %}
   {% elif "/downloads/" in at %}{% include ".icons/material/tray-arrow-down.svg" %}
+  {% elif "/phone/" in at %}{% include ".icons/material/cellphone.svg" %}
   {% elif url | length <= 3 %}{% include ".icons/material/book-open-variant-outline.svg" %}
   {% endif %}
 {% endmacro %}

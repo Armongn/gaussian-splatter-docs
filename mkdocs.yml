@@ -115,9 +115,6 @@ nav:
       - Size and position: measure.md
       - Export: export.md
       - Façade: facade.md
-      - Phone application:
-          - phone.md
-          - Privacy policy: privacy.md
       - Shortcuts: shortcuts.md
       - Licence: licence.md
       - About: about.md
@@ -128,3 +125,6 @@ nav:
       - A splat on a web page: tutorials/web-page.md
   - Downloads:
       - downloads/index.md
+  - Phone application:
+      - phone.md
+      - Privacy policy: privacy.md
