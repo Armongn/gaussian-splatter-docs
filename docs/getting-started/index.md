@@ -11,4 +11,4 @@ Three steps from nothing to a splat.
 2. [Film well](../film.md): most of the quality is decided here.
 3. [Your first splat](../tutorials/first-splat.md): the whole way once, in low quality.
 
-Any phone or camera will do. On Android, [Splatter Camera](../phone.md) also records the sensors, for the real size.
+Any phone or camera will do. On Android, [easySplatCamera](../phone.md) also records the sensors, for the real size.

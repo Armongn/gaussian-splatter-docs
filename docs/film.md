@@ -16,4 +16,4 @@ The quality of the splat is decided here.
     - Glass, mirrors and plain walls.
     - Photos taken here and there: each photo must show a good part of what the next one shows.
 
-On Android, [Splatter Camera](phone.md) films with the phone's sensors, so that the scene comes out at its real size.
+On Android, [easySplatCamera](phone.md) films with the phone's sensors, so that the scene comes out at its real size.

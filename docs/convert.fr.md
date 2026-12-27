@@ -108,4 +108,4 @@ ramène.
 
 - Vidéos : `.mp4`, `.mov`, `.m4v`, `.mkv`, `.avi`, `.webm`, `.mts`, `.m2ts`, `.insv`, `.wmv`, `.3gp`.
 - Photos : `.jpg`, `.png`, `.heic`, `.webp`, `.tif`, `.bmp`, `.avif`.
-- Les paquets `.zip` de [Splatter Camera](phone.md).
+- Les paquets `.zip` de [easySplatCamera](phone.md).

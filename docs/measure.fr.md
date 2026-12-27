@@ -17,7 +17,7 @@ Une vidéo ne dit pas la taille des choses. Donnez une seule longueur réelle, e
 La grille montre maintenant des mètres. Le clic se pose sur le point le plus visible, tout près de la souris.
 
 !!! tip
-    Avec un film de [Splatter Camera](phone.md), la taille est trouvée grâce aux capteurs du téléphone.
+    Avec un film de [easySplatCamera](phone.md), la taille est trouvée grâce aux capteurs du téléphone.
 
 ## La redresser et la placer
 

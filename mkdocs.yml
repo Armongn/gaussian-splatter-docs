@@ -76,6 +76,7 @@ plugins:
             Size and position: Taille et position
             Export: Exporter
             Phone application: Application téléphone
+            Privacy policy: Politique de confidentialité
             Shortcuts: Raccourcis
             Licence: Licence
             About: À propos
@@ -105,7 +106,9 @@ nav:
       - Clean: clean.md
       - Size and position: measure.md
       - Export: export.md
-      - Phone application: phone.md
+      - Phone application:
+          - phone.md
+          - Privacy policy: privacy.md
       - Shortcuts: shortcuts.md
       - Licence: licence.md
       - About: about.md

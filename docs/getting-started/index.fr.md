@@ -11,4 +11,4 @@ Trois étapes, de rien à un splat.
 2. [Bien filmer](../film.md) : l'essentiel de la qualité se décide ici.
 3. [Votre premier splat](../tutorials/first-splat.md) : tout le chemin une fois, en qualité basse.
 
-N'importe quel téléphone ou appareil convient. Sur Android, [Splatter Camera](../phone.md) enregistre aussi les capteurs, pour la vraie taille.
+N'importe quel téléphone ou appareil convient. Sur Android, [easySplatCamera](../phone.md) enregistre aussi les capteurs, pour la vraie taille.

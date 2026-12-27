@@ -16,4 +16,4 @@ La qualité du splat se décide ici.
     - Les vitres, les miroirs et les murs unis.
     - Les photos prises çà et là : chaque photo doit montrer une bonne partie de ce que montre la suivante.
 
-Sur Android, [Splatter Camera](phone.md) filme avec les capteurs du téléphone : la scène sort à sa vraie taille.
+Sur Android, [easySplatCamera](phone.md) filme avec les capteurs du téléphone : la scène sort à sa vraie taille.

@@ -106,4 +106,4 @@ Right-click a splat, **Remove from the list**: it is no longer shown, but its fi
 
 - Videos: `.mp4`, `.mov`, `.m4v`, `.mkv`, `.avi`, `.webm`, `.mts`, `.m2ts`, `.insv`, `.wmv`, `.3gp`.
 - Photos: `.jpg`, `.png`, `.heic`, `.webp`, `.tif`, `.bmp`, `.avif`.
-- The `.zip` packets of [Splatter Camera](phone.md).
+- The `.zip` packets of [easySplatCamera](phone.md).

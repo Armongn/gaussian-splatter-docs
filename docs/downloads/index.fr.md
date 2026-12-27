@@ -37,10 +37,13 @@ Les détails, la mise à jour et la désinstallation : [Installer](../install.md
 
 Première visite ? [Votre premier splat](../tutorials/first-splat.md).
 
-## Splatter Camera pour Android
+## easySplatCamera pour Android
 
-[Splatter Camera](../phone.md) filme avec les capteurs du téléphone. Elle n'est pas encore téléchargeable : en attendant, n'importe quel
-téléphone ou appareil convient.
+[easySplatCamera](../phone.md) filme avec les capteurs du téléphone : la scène sort à sa vraie taille.
+
+**Bientôt sur Google Play.** [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs.
+
+En attendant, n'importe quel téléphone ou appareil convient. Sa [politique de confidentialité](../privacy.md).
 
 ## Les logiciels libres qu'elle contient
 

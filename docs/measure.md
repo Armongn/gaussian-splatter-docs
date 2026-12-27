@@ -17,7 +17,7 @@ A video does not say how large things are. Give one real length, and the whole s
 The grid now shows metres. A click lands on the most visible point, right beside the pointer.
 
 !!! tip
-    With a film made by [Splatter Camera](phone.md), the size is found from the phone's sensors.
+    With a film made by [easySplatCamera](phone.md), the size is found from the phone's sensors.
 
 ## Put it upright and in place
 
