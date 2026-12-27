@@ -27,3 +27,9 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 - [Nettoyer](clean.md) : retirer la brume et les points perdus.
 - [Taille et position](measure.md) : une longueur réelle, et la scène est en mètres.
 - [Exporter](export.md) : `.ply`, `.sog`, `.spz`, `.html`, un maillage avec sa texture en `.obj` ou `.fbx`.
+
+<a class="other-app" href="https://armongn.github.io/easyosc-docs/fr/">
+<span class="other-app-icon"></span>
+<span class="other-app-words"><small>Du même auteur</small><strong>easyOSC</strong><span>La télécommande sur téléphone et tablette, qui envoie de l'OSC, du DMX et plus.</span></span>
+<span class="other-app-go">Ouvrir sa documentation</span>
+</a>

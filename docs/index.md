@@ -27,3 +27,9 @@ Everything is computed on your own Windows PC. Nothing is sent to the internet.
 - [Clean](clean.md): remove the haze and the stray points.
 - [Size and position](measure.md): one real length, and the scene is in metres.
 - [Export](export.md): `.ply`, `.sog`, `.spz`, `.html`, a mesh with its texture in `.obj` or `.fbx`.
+
+<a class="other-app" href="https://armongn.github.io/easyosc-docs/">
+<span class="other-app-icon"></span>
+<span class="other-app-words"><small>By the same author</small><strong>easyOSC</strong><span>The remote on a phone or tablet, which sends OSC, DMX and more.</span></span>
+<span class="other-app-go">Open its documentation</span>
+</a>
