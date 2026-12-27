@@ -69,8 +69,21 @@ Comme dans Blender.
 | ++p++ | Polygone, ++enter++ pour le fermer |
 | ++o++ | Zone voisine de même couleur |
 | ++shift+b++ | Sphère peinte dans l'espace |
-| ++t++ / ++r++ / ++3++ | Déplacer / tourner / agrandir |
+| ++t++ / ++r++ / ++s++ | Déplacer / tourner / agrandir |
 | ++esc++ | Revenir au rectangle |
+
+## Les nombres { #nombres }
+
+Sur chaque nombre que l'application laisse changer.
+
+| Geste | Effet |
+|---|---|
+| Clic | Taper la valeur, ++enter++ pour valider |
+| Tenir et tirer vers le haut ou la droite | Augmenter |
+| Tenir et tirer vers le bas ou la gauche | Diminuer |
+| Molette, sur le nombre | Augmenter ou diminuer |
+| Avec ++ctrl++ | Dix fois plus vite |
+| Avec ++shift++ | Dix fois plus lentement |
 
 ## Modifier et fichiers
 

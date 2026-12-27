@@ -69,8 +69,21 @@ As in Blender.
 | ++p++ | Polygon, ++enter++ to close it |
 | ++o++ | Connected area of similar colour |
 | ++shift+b++ | Sphere painted in space |
-| ++t++ / ++r++ / ++3++ | Move / rotate / scale |
+| ++t++ / ++r++ / ++s++ | Move / rotate / scale: the scene, or the box and the sphere of the selection |
 | ++esc++ | Back to the rectangle |
+
+## Numbers { #numbers }
+
+On every number the application lets you change.
+
+| Gesture | Does |
+|---|---|
+| Click | Type the value, ++enter++ to confirm |
+| Hold and drag up or right | Increase |
+| Hold and drag down or left | Decrease |
+| Wheel, over the number | Increase or decrease |
+| With ++ctrl++ | Ten times faster |
+| With ++shift++ | Ten times slower |
 
 ## Editing and files
 

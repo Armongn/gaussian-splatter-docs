@@ -5,7 +5,7 @@ icon: material/home-outline
 
 # easySplat
 
-![A lighthouse and a house shown as a splat](images/view.png){ .pc-shot }
+![A house and its garden, filmed with a phone and shown as a splat](images/view.png){ .pc-shot }
 
 Turns a video or a folder of photos into a 3D scene you can fly through: a **gaussian splat**. You can then clean it, set its real
 size and export it.

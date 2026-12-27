@@ -20,6 +20,9 @@ icon: material/export-variant
 Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
 exports, avec leur dossier.
 
+Si un fichier de l'export est déjà dans le dossier, texture comprise, **Exporter** devient **Remplacer** : rien n'est remplacé sans que vous le
+sachiez. Si un export échoue ou est arrêté, les fichiers qui étaient là restent comme ils étaient.
+
 ## Un maillage avec sa texture { #maillage }
 
 Le splat devient une surface faite de facettes à quatre côtés, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez

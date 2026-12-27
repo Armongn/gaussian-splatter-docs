@@ -5,7 +5,7 @@ icon: material/home-outline
 
 # easySplat
 
-![Un phare et une maison affichés en splat](images/view.png){ .pc-shot }
+![Une maison et son jardin, filmés au téléphone et affichés en splat](images/view.png){ .pc-shot }
 
 Transforme une vidéo ou un dossier de photos en une scène 3D dans laquelle on se déplace : un **gaussian splat**. Il permet ensuite de
 la nettoyer, de lui donner sa vraie taille et de l'exporter.

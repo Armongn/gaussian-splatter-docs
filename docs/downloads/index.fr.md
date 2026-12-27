@@ -13,19 +13,27 @@ hide:
 De la vidéo ou des photos au splat, sur votre propre PC. Gratuit, usage professionnel compris : voir la [licence](../licence.md).
 
 <div class="app-dl" markdown>
-[:fontawesome-brands-windows: Télécharger pour Windows <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .md-button--primary .app-dl-win }
-<p><span class="app-dl-size"></span></p>
+[:fontawesome-brands-windows: Télécharger l'installateur <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-setup.exe){ .md-button .md-button--primary .app-dl-win }
+<p><code>easySplat-setup.exe</code> <span class="app-dl-size"></span></p>
+</div>
+
+<div class="app-dl" markdown>
+[:material-folder-zip-outline: Télécharger la version portable](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .app-dl-win }
+<p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
 - Windows 11, 64 bits, avec une carte graphique **NVIDIA** : 8 Go de mémoire ou plus conseillés.
-- Un `.zip` à décompresser : pas d'installateur, et rien n'est écrit ailleurs sur le PC.
+- **L'installateur** met easySplat dans le menu Démarrer, et sur le Bureau si vous voulez. Un plus récent le remplace et garde vos fichiers.
+- **La version portable** est un dossier à décompresser où vous voulez : rien n'est écrit ailleurs sur le PC.
 
 ## L'ouvrir la première fois
 
-1. Clic droit sur le `.zip`, **Extraire tout**.
-2. Dans le dossier `easySplat`, ouvrez `easySplat.exe`.
-3. Windows dit « Windows a protégé votre ordinateur » ? L'application n'est pas encore signée : cliquez sur **Informations complémentaires**,
-   puis **Exécuter quand même**.
+1. Ouvrez `easySplat-setup.exe` et appuyez sur **Installer**. Avec la version portable : clic droit sur le `.zip`, **Extraire tout**, puis ouvrez
+   `easySplat.exe`.
+2. Windows dit « Windows a protégé votre ordinateur » ? easySplat n'est pas encore signé, donc Windows ne connaît pas son éditeur : cliquez sur
+   **Informations complémentaires**, puis **Exécuter quand même**.
+
+Les détails, la mise à jour et la désinstallation : [Installer](../install.md).
 
 Première visite ? [Votre premier splat](../tutorials/first-splat.md).
 

@@ -22,6 +22,7 @@ mégaoctets.
 ```
 
 Le dossier contient tout : la vue 3D, le splat et `exemple.html`, une page qui le montre. Rien n'est chargé d'un autre site.
+Pour exporter de nouveau la même scène, choisissez le même dossier : seuls ses propres fichiers sont remplacés. Un dossier qui contient autre chose est refusé.
 
 !!! note "Sur le disque, la page reste vide"
     Un navigateur ne charge ce dossier que depuis un site. Pour essayer sans site, prenez l'autre format, ci-dessous.

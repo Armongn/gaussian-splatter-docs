@@ -20,6 +20,9 @@ icon: material/export-variant
 Deleted points are not exported. The size and position you set are. The [Queue](convert.md#queue) tab keeps the list of the exports, with their
 folder.
 
+If a file of the export is already in the folder, its texture included, **Export** becomes **Replace**: nothing is replaced without you knowing.
+If an export fails or is stopped, the files that were there stay as they were.
+
 ## A mesh with its texture { #mesh }
 
 The splat becomes a surface made of four-sided faces, with a single texture picture. It takes one to three minutes, and you can go on meanwhile.

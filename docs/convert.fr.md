@@ -86,6 +86,8 @@ l'une de l'autre donnent davantage. Moins d'une minute de calcul.
 Un clic droit sur une suite de photos permet d'en **ajouter**, même d'un autre dossier, et d'en **retirer**. Les fichiers restent où ils sont.
 Convertissez ensuite à nouveau.
 
+Une photo illisible, vide ou abîmée, est laissée de côté, et son nom est affiché. Les autres sont converties.
+
 Pour faire le tour d'un sujet, filmez-le.
 
 ## Le ciel { #ciel }

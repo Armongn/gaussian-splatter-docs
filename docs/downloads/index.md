@@ -13,18 +13,26 @@ hide:
 Video or photos to splat, on your own PC. Free, professional use included: see the [licence](../licence.md).
 
 <div class="app-dl" markdown>
-[:fontawesome-brands-windows: Download for Windows <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .md-button--primary .app-dl-win }
-<p><span class="app-dl-size"></span></p>
+[:fontawesome-brands-windows: Download the installer <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-setup.exe){ .md-button .md-button--primary .app-dl-win }
+<p><code>easySplat-setup.exe</code> <span class="app-dl-size"></span></p>
+</div>
+
+<div class="app-dl" markdown>
+[:material-folder-zip-outline: Download the portable version](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .app-dl-win }
+<p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
 - Windows 11, 64-bit, with an **NVIDIA** graphics card: 8 GB of memory or more advised.
-- A `.zip` to unpack: there is no installer, and nothing is written elsewhere on the PC.
+- **The installer** puts easySplat in the Start menu, and on the desktop if you like. A newer one replaces it and keeps your files.
+- **The portable version** is a folder to unpack where you like: nothing is written elsewhere on the PC.
 
 ## Open it the first time
 
-1. Right-click the `.zip`, **Extract all**.
-2. In the `easySplat` folder, open `easySplat.exe`.
-3. Windows says “Windows protected your PC”? The application is not signed yet: click **More info**, then **Run anyway**.
+1. Open `easySplat-setup.exe` and press **Install**. With the portable version: right-click the `.zip`, **Extract all**, then open `easySplat.exe`.
+2. Windows says “Windows protected your PC”? easySplat is not signed yet, so Windows does not know its publisher: click **More info**, then
+   **Run anyway**.
+
+The details, updating and uninstalling: [Install](../install.md).
 
 New here? [Your first splat](../tutorials/first-splat.md).
 

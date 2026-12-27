@@ -64,6 +64,18 @@ each with its own grid. Every tool works in the view under the pointer: handy to
 
 ++ctrl+z++ brings the points back. **Edit > Bring back every deleted point** brings them all back, even much later.
 
+### With a box or a sphere { #inside }
+
+![A box around the subject, with the outside chosen](images/inside.png)
+
+Best to keep a subject and remove everything around it.
+
+1. Choose **Box** or **Sphere** in the bar at the bottom.
+2. Place it with ++t++ to move, ++r++ to rotate the box, ++s++ to change its size. The numbers can be [typed or dragged](shortcuts.md#numbers).
+3. Choose **inside** or **outside**: the other side goes dim.
+4. Press the first button of the strip to select. The next two add to the selection or remove from it.
+5. Press ++del++.
+
 ## The picture in the list
 
 Each splat gets a small picture the first time it is opened. To choose it: **Thumbnail**, frame the view in the square, then

@@ -30,7 +30,8 @@ n'est retiré avant **Appliquer**.
 !!! tip "Regardez avant d'appliquer"
     Si des trous apparaissent dans le sol ou dans un mur, baissez le curseur, jusqu'à 0 s'il le faut. ++ctrl+z++ remet tout.
 
-Le reste se sélectionne à la main : les [quatre vues](view.md#quatre-vues) aident beaucoup.
+Pour ne garder que le sujet, retirez tout ce qui est [hors d'une boîte ou d'une sphère](view.md#interieur). Le reste se sélectionne à la main :
+les [quatre vues](view.md#quatre-vues) aident beaucoup.
 
 ## Alléger
 

@@ -4,14 +4,14 @@ icon: material/ruler
 
 # Size and position
 
-![Measuring a door](images/measure.png){ .pc-shot }
+![Measuring a shutter](images/measure.png){ .pc-shot }
 
 A video does not say how large things are. Give one real length, and the whole scene is to scale.
 
 ## Set the real size
 
 1. Press **Measure**, the ruler in the **Placement** group of the bar at the bottom.
-2. Click two points whose distance you know, such as the bottom and the top of a door.
+2. Click two points whose distance you know, such as the bottom and the top of a shutter or a door.
 3. Type the real distance, in metres, in **Distance (m)**.
 
 The grid now shows metres. A click lands on the most visible point, right beside the pointer.

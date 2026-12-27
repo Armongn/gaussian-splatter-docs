@@ -21,6 +21,7 @@ First [clean](../clean.md) the scene, then **Lighten** it: your visitors downloa
 ```
 
 The folder holds everything: the 3D view, the splat and `example.html`, a page that shows it. Nothing is loaded from another site.
+To export the same scene again, choose the same folder: only its own files are replaced. A folder that holds something else is refused.
 
 !!! note "On your disk, the page stays empty"
     A browser only loads this folder from a website. To try without a site, use the other format, below.

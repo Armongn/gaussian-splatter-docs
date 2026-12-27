@@ -86,6 +86,8 @@ give more. It takes less than a minute.
 A right-click on a set of photos lets you **add pictures**, even from another folder, and **take some out**. The files stay where they are. Then
 convert again.
 
+A photo that cannot be read, empty or damaged, is left out, and its name is shown. The others are converted.
+
 To go around a subject, film it.
 
 ## The sky { #sky }

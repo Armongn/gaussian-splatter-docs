@@ -30,7 +30,8 @@ removed before **Apply**.
 !!! tip "Look before you apply"
     If holes appear in the ground or in a wall, move the slider down, to 0 if need be. ++ctrl+z++ brings everything back.
 
-What is left can be selected by hand: the [four views](view.md#four-views) help a lot.
+To keep only the subject, remove everything [outside a box or a sphere](view.md#inside). What is left can be selected by hand: the
+[four views](view.md#four-views) help a lot.
 
 ## Lighten
 
