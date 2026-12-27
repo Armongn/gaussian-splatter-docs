@@ -71,6 +71,11 @@ The **Selection mode** group, beside the tools, says what the next selection doe
 
 A selection can become a [group](groups.md): ++ctrl+g++.
 
+**Right-click in the view**, without moving the mouse:
+
+- **Export the selection…** writes [a file](export.md) with these points only. The splat does not change.
+- **Import a splat…** adds [another splat](groups.md#import) to this one.
+
 ++ctrl+z++ brings the points back. **Edit > Bring back every deleted point** brings them all back, even much later.
 
 ### With a box or a sphere { #inside }

@@ -40,7 +40,7 @@ Everything stays in that folder, your splats included.
 
 easySplat opens at the full size of your screen.
 
-The menus follow the language of Windows. **View > English** or **View > Français** changes it.
+The menus follow the language of Windows: English, French, Spanish, Brazilian Portuguese or Japanese. **View > Language** chooses another one.
 
 !!! note "Windows says “Windows protected your PC”?"
     easySplat is not signed yet, so Windows does not know its publisher. Click **More info**, then **Run anyway**.

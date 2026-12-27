@@ -50,6 +50,7 @@ Comme dans Blender.
 |---|---|
 | Clic gauche | Le premier point devant vous, sous la souris |
 | Clic gauche, glisser | Rectangle |
+| Clic droit, sans bouger | Exporter la sélection, importer un splat |
 | Ctrl + clic droit, glisser | Lasso qui ajoute |
 | Maj + Ctrl + clic droit, glisser | Lasso qui retire |
 | ++shift++ / ++ctrl++ pendant la sélection | Ajouter / retirer |

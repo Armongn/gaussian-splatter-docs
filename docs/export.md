@@ -17,7 +17,7 @@ icon: material/export-variant
 | `.obj` or `.fbx`, mesh | [A 3D object with its texture](#mesh), for Blender, Unreal and others |
 | `.fbx`, camera | Only the movement of the camera that filmed, for a 3D program |
 
-Under **Content**, choose the whole splat, what is shown, or a single [group](groups.md). Deleted points are not exported. The size and position you set are. The [Queue](convert.md#queue) tab keeps the list of the exports, with their
+Under **Content**, choose the whole splat, what is shown, [the selection](view.md#select-and-delete) or a single [group](groups.md). Deleted points are not exported. The size and position you set are. The [Queue](convert.md#queue) tab keeps the list of the exports, with their
 folder.
 
 If a file of the export is already in the folder, its texture included, **Export** becomes **Replace**: nothing is replaced without you knowing.

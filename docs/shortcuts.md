@@ -50,6 +50,7 @@ As in Blender.
 |---|---|
 | Left click | The first point in front of you, under the pointer |
 | Left button, drag | Rectangle |
+| Right-click, without moving | Export the selection, import a splat |
 | Ctrl + right button, drag | Lasso that adds |
 | Shift + Ctrl + right button, drag | Lasso that removes |
 | ++shift++ / ++ctrl++ while selecting | Add / remove |

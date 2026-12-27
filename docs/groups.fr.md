@@ -53,5 +53,5 @@ même fenêtre peut supprimer pour de bon les points effacés, pour un splat plu
 
 ## Ajouter un autre splat { #importer }
 
-**Importer un splat…**, en haut de la liste, fait d'un autre splat un groupe de celui-ci. Un splat de la même scène arrive à sa place ; un
+**Importer un splat…**, en haut de la liste ou d'un clic droit dans la vue, fait d'un autre splat un groupe de celui-ci. Un splat de la même scène arrive à sa place ; un
 autre, au milieu de la vue. Placez-le avec ++t++, ++r++ et ++s++. Son fichier ne change pas.

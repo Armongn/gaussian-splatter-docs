@@ -53,5 +53,5 @@ deleted points out for good, for a lighter splat.
 
 ## Add another splat { #import }
 
-**Import a splat…**, at the top of the list, makes another splat a group of this one. A splat of the same scene comes at its place; any other, in the middle
+**Import a splat…**, at the top of the list or with a right-click in the view, makes another splat a group of this one. A splat of the same scene comes at its place; any other, in the middle
 of the view. Place it with ++t++, ++r++ and ++s++. Its file does not change.

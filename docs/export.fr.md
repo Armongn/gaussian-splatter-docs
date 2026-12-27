@@ -17,7 +17,7 @@ icon: material/export-variant
 | `.obj` ou `.fbx`, maillage | [Un objet 3D avec sa texture](#maillage), pour Blender, Unreal et les autres |
 | `.fbx`, caméra | Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D |
 
-Sous **Contenu**, choisissez tout le splat, ce qui est affiché, ou un seul [groupe](groups.md). Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
+Sous **Contenu**, choisissez tout le splat, ce qui est affiché, [la sélection](view.md#selectionner-et-effacer) ou un seul [groupe](groups.md). Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
 exports, avec leur dossier.
 
 Si un fichier de l'export est déjà dans le dossier, texture comprise, **Exporter** devient **Remplacer** : rien n'est remplacé sans que vous le

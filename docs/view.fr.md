@@ -71,6 +71,11 @@ retirer. ++shift++ ajoute et ++ctrl++ retire, juste pour une fois. Le dernier bo
 
 Une sélection peut devenir un [groupe](groups.md) : ++ctrl+g++.
 
+**Clic droit dans la vue**, sans bouger la souris :
+
+- **Exporter la sélection…** écrit [un fichier](export.md) avec ces points seulement. Le splat ne change pas.
+- **Importer un splat…** ajoute [un autre splat](groups.md#importer) à celui-ci.
+
 ++ctrl+z++ remet les points. **Modifier > Rétablir tous les points supprimés** les remet tous, même bien plus tard.
 
 ### Avec une boîte ou une sphère { #interieur }
