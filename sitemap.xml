@@ -36,11 +36,25 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/export/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/facade/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/facade/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/facade/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/film/</loc>
         <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/film/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/film/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/groups/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/groups/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/groups/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/install/</loc>
@@ -62,6 +76,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/measure/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/measure/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/objects/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/objects/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/objects/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/phone/</loc>
@@ -169,11 +190,25 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/export/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/facade/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/facade/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/facade/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/fr/film/</loc>
         <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/film/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/film/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/groups/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/groups/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/groups/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/fr/install/</loc>
@@ -195,6 +230,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/measure/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/measure/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/objects/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/objects/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/objects/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/fr/phone/</loc>

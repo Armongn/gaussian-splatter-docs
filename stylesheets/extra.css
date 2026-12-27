@@ -100,3 +100,11 @@
 .md-typeset .other-app-words strong { font-size: 1.3rem; }
 .md-typeset .other-app-go { flex: none; padding: 0.55em 1.2em; font-weight: 700; color: var(--gs-ink); background: var(--gs); border-radius: 0.3rem; }
 @media screen and (max-width: 44.9375em) { .md-typeset a.other-app { flex-wrap: wrap; } .md-typeset .other-app-go { width: 100%; text-align: center; } }
+
+/* The flag "dev" (dev.py): what only exists in the DEV version. */
+.dev-tag { display: inline-block; padding: 0.05em 0.5em; border-radius: 0.3em; background: #B26EE0; color: #1E1030; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.06em; vertical-align: middle; }
+.md-typeset .dev:not(.admonition) { margin: 1em 0; padding: 0.2em 0 0.2em 1em; border-left: 3px solid #B26EE0; }
+.md-typeset .admonition.dev { border-color: #B26EE0; }
+.md-typeset .dev > .admonition-title { background: rgba(178, 110, 224, 0.15); }
+.md-typeset .dev > .admonition-title::before { background-color: #B26EE0; }
+.md-status--dev::after { width: auto; height: auto; padding: 0 0.45em; border-radius: 0.3em; background: #B26EE0; color: #1E1030; content: "DEV"; -webkit-mask: none; mask: none; font-size: 0.55rem; font-weight: 800; }
