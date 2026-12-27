@@ -17,7 +17,7 @@ Deux façons, pour la même application : l'**installateur**, pour la plupart, o
 
 1. [Téléchargez](downloads/index.md) `easySplat-setup.exe` et ouvrez-le.
 2. Laissez cochée, ou non, la case **Ajouter un raccourci sur le Bureau**. Il y en a toujours un dans le menu Démarrer.
-3. Appuyez sur **Installer**. Cela prend une minute environ, sans mot de passe administrateur.
+3. Appuyez sur **Installer**. Cela prend moins d'une minute, sans mot de passe administrateur.
 
 Vos réglages, vos vidéos et vos splats vont dans un dossier `easySplat`, dans votre dossier personnel.
 

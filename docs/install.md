@@ -17,7 +17,7 @@ Two ways, for the same application: the **installer**, for most people, or the *
 
 1. [Download](downloads/index.md) `easySplat-setup.exe` and open it.
 2. Leave **Add a shortcut to the desktop** ticked, or not. There is always one in the Start menu.
-3. Press **Install**. It takes a minute or so, and asks for no administrator password.
+3. Press **Install**. It takes less than a minute, and asks for no administrator password.
 
 Your settings, videos and splats go into an `easySplat` folder, in your user folder.
 
