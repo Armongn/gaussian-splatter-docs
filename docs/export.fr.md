@@ -34,4 +34,4 @@ continuer pendant ce temps.
 | **Texture** | De 1k à 8k, carrée |
 | **Couleurs** | **Des photos**, plus net, ou **Du splat** |
 
-L'objet est en mètres, Y vers le haut. Le ciel et ce que la caméra n'a pas vu n'y sont pas.
+L'objet a Y vers le haut. Il est en mètres une fois sa [vraie taille](measure.md#donner-la-vraie-taille) connue ; la fenêtre prévient quand elle ne l'est pas. Le ciel et ce que la caméra n'a pas vu n'y sont pas.

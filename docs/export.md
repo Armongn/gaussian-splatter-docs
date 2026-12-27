@@ -33,4 +33,4 @@ The splat becomes a surface made of four-sided faces, with a single texture pict
 | **Texture** | From 1k to 8k, square |
 | **Colours** | **From the pictures**, sharper, or **From the splat** |
 
-The object is in metres, Y up. The sky and what the camera did not see are left out.
+The object has Y up. It is in metres once its [real size](measure.md#set-the-real-size) is known; the window tells you when it is not. The sky and what the camera did not see are left out.
