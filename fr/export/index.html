@@ -31,7 +31,7 @@
     
     
       
-        <title>Exporter - Gaussian Splat easy Converter</title>
+        <title>Exporter - easySplat</title>
       
     
     
@@ -94,7 +94,7 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="En-tête">
-    <a href="../" title="Gaussian Splat easy Converter" class="md-header__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href="../" title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../../assets/logo.png" alt="logo">
 
@@ -107,7 +107,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Gaussian Splat easy Converter
+            easySplat
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -328,12 +328,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../" title="Gaussian Splat easy Converter" class="md-nav__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href="../" title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../../assets/logo.png" alt="logo">
 
     </a>
-    Gaussian Splat easy Converter
+    easySplat
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -698,6 +698,26 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1 8 5h3v9h2V5h3m2 18H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3v2H6v12h12V9h-3V7h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    Exporter
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -716,6 +736,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#maillage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Un maillage avec sa texture
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1100,6 +1150,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#maillage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Un maillage avec sa texture
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1142,15 +1211,50 @@
 </tr>
 <tr>
 <td><code>.html</code></td>
-<td><a href="../tutorials/web-page/">Une page à ouvrir dans un navigateur</a>, avec sa propre vue 3D</td>
+<td><a href="../tutorials/web-page/">Une page à ouvrir dans un navigateur</a>, avec sa propre vue 3D : un seul fichier à envoyer</td>
 </tr>
 <tr>
-<td><code>.fbx</code></td>
+<td>Dossier pour un site web</td>
+<td><a href="../tutorials/web-page/#site">Montrer le splat dans une page de votre site</a></td>
+</tr>
+<tr>
+<td><code>.obj</code> ou <code>.fbx</code>, maillage</td>
+<td><a href="#maillage">Un objet 3D avec sa texture</a>, pour Blender, Unreal et les autres</td>
+</tr>
+<tr>
+<td><code>.fbx</code>, caméra</td>
 <td>Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D</td>
 </tr>
 </tbody>
 </table>
-<p>Les points effacés ne sont pas exportés. La taille et la position réglées le sont.</p>
+<p>Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet <a href="../convert/#file">File d'attente</a> garde la liste des
+exports, avec leur dossier.</p>
+<h2 id="maillage">Un maillage avec sa texture<a class="headerlink" href="#maillage" title="Permanent link">&para;</a></h2>
+<p>Le splat devient une surface faite de facettes à quatre côtés, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez
+continuer pendant ce temps.</p>
+<table>
+<thead>
+<tr>
+<th>Réglage</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Facettes</strong></td>
+<td>De 5 000, très léger, à 500 000, très lourd</td>
+</tr>
+<tr>
+<td><strong>Texture</strong></td>
+<td>De 1k à 8k, carrée</td>
+</tr>
+<tr>
+<td><strong>Couleurs</strong></td>
+<td><strong>Des photos</strong>, plus net, ou <strong>Du splat</strong></td>
+</tr>
+</tbody>
+</table>
+<p>L'objet est en mètres, Y vers le haut. Le ciel et ce que la caméra n'a pas vu n'y sont pas.</p>
 
 
 

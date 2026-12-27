@@ -31,7 +31,7 @@
     
     
       
-        <title>Export - Gaussian Splat easy Converter</title>
+        <title>Export - easySplat</title>
       
     
     
@@ -94,7 +94,7 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="Gaussian Splat easy Converter" class="md-header__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href=".." title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../assets/logo.png" alt="logo">
 
@@ -107,7 +107,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Gaussian Splat easy Converter
+            easySplat
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -328,12 +328,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Gaussian Splat easy Converter" class="md-nav__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href=".." title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../assets/logo.png" alt="logo">
 
     </a>
-    Gaussian Splat easy Converter
+    easySplat
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -698,6 +698,26 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1 8 5h3v9h2V5h3m2 18H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3v2H6v12h12V9h-3V7h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    Export
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -716,6 +736,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mesh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A mesh with its texture
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1100,6 +1150,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mesh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A mesh with its texture
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1142,15 +1211,49 @@
 </tr>
 <tr>
 <td><code>.html</code></td>
-<td><a href="../tutorials/web-page/">One page to open in a browser</a>, with its own 3D view</td>
+<td><a href="../tutorials/web-page/">One page to open in a browser</a>, with its own 3D view: a single file to send</td>
 </tr>
 <tr>
-<td><code>.fbx</code></td>
+<td>Folder for a website</td>
+<td><a href="../tutorials/web-page/#site">Show the splat in a page of your site</a></td>
+</tr>
+<tr>
+<td><code>.obj</code> or <code>.fbx</code>, mesh</td>
+<td><a href="#mesh">A 3D object with its texture</a>, for Blender, Unreal and others</td>
+</tr>
+<tr>
+<td><code>.fbx</code>, camera</td>
 <td>Only the movement of the camera that filmed, for a 3D program</td>
 </tr>
 </tbody>
 </table>
-<p>Deleted points are not exported. The size and position you set are.</p>
+<p>Deleted points are not exported. The size and position you set are. The <a href="../convert/#queue">Queue</a> tab keeps the list of the exports, with their
+folder.</p>
+<h2 id="mesh">A mesh with its texture<a class="headerlink" href="#mesh" title="Permanent link">&para;</a></h2>
+<p>The splat becomes a surface made of four-sided faces, with a single texture picture. It takes one to three minutes, and you can go on meanwhile.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Faces</strong></td>
+<td>From 5,000, very light, to 500,000, very heavy</td>
+</tr>
+<tr>
+<td><strong>Texture</strong></td>
+<td>From 1k to 8k, square</td>
+</tr>
+<tr>
+<td><strong>Colours</strong></td>
+<td><strong>From the pictures</strong>, sharper, or <strong>From the splat</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The object is in metres, Y up. The sky and what the camera did not see are left out.</p>
 
 
 

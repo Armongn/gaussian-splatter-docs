@@ -31,7 +31,7 @@
     
     
       
-        <title>Voir et modifier - Gaussian Splat easy Converter</title>
+        <title>Voir et modifier - easySplat</title>
       
     
     
@@ -94,7 +94,7 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="En-tête">
-    <a href="../" title="Gaussian Splat easy Converter" class="md-header__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href="../" title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../../assets/logo.png" alt="logo">
 
@@ -107,7 +107,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Gaussian Splat easy Converter
+            easySplat
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -328,12 +328,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../" title="Gaussian Splat easy Converter" class="md-nav__button md-logo" aria-label="Gaussian Splat easy Converter" data-md-component="logo">
+    <a href="../" title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
       
   <img src="../../assets/logo.png" alt="logo">
 
     </a>
-    Gaussian Splat easy Converter
+    easySplat
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -677,10 +677,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#affichage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changer l'affichage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#quatre-vues" class="md-nav__link">
     <span class="md-ellipsis">
       
         Quatre vues
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#film" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revoir le film
       
     </span>
   </a>
@@ -1212,10 +1234,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#affichage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changer l'affichage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#quatre-vues" class="md-nav__link">
     <span class="md-ellipsis">
       
         Quatre vues
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#film" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revoir le film
       
     </span>
   </a>
@@ -1275,7 +1319,8 @@
 <h1 id="voir-et-modifier">Voir et modifier<a class="headerlink" href="#voir-et-modifier" title="Permanent link">&para;</a></h1>
 <p><img alt="L'onglet Voir et modifier" class="pc-shot" src="../images/view.png" /></p>
 <p>Déplacez-vous dans la scène, sélectionnez ce qui gêne et effacez-le. La barre du bas porte les outils, en quatre groupes : historique,
-sélection, placement, nettoyage. À gauche, la liste montre une petite image de chaque splat.</p>
+sélection, placement, nettoyage. À gauche, la liste montre une petite image de chaque splat. Dans une fenêtre étroite, les boutons
+du haut ne gardent que leur dessin : laissez le pointeur sur l'un d'eux pour lire ce qu'il fait.</p>
 <h2 id="se-deplacer">Se déplacer<a class="headerlink" href="#se-deplacer" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1308,13 +1353,50 @@ sélection, placement, nettoyage. À gauche, la liste montre une petite image de
 </tbody>
 </table>
 <p><strong>Orthographique</strong> retire la perspective, pour comparer les longueurs. Elle reste quand vous tournez.</p>
-<p>Un splat s'ouvre sur la partie la plus filmée de la scène. <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> revient à cette vue.</p>
-<p><strong>Taille</strong> change seulement l'affichage des points, pas le fichier exporté. Le curseur s'arrête sur la taille normale, et le bouton à sa
-droite y revient.</p>
+<p>Le pavé numérique marche comme dans Blender : 1 de face, 3 de côté, 7 de dessus, 5 pour la perspective. <a href="../shortcuts/">La liste complète</a>.</p>
+<p>Un splat s'ouvre sur la partie la plus filmée de la scène. <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> revient à cette vue. Tant que l'application reste ouverte, chaque scène
+se retrouve comme vous l'avez laissée.</p>
+<h2 id="affichage">Changer l'affichage<a class="headerlink" href="#affichage" title="Permanent link">&para;</a></h2>
+<p><img alt="Les quatre affichages d'une même scène" src="../images/display.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Affichage</th>
+<th>Montre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Splats</strong></td>
+<td>L'image finale</td>
+</tr>
+<tr>
+<td><strong>Points</strong></td>
+<td>Le milieu de chaque gaussienne</td>
+</tr>
+<tr>
+<td><strong>Traits</strong></td>
+<td>Sa plus grande longueur</td>
+</tr>
+<tr>
+<td><strong>Contours</strong></td>
+<td>Son bord</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Taille</strong> grossit ou affine ce qui est dessiné. Le curseur s'arrête sur la taille normale, et le bouton à sa droite y revient. <strong>Harmoniques</strong> va
+de 0, la couleur seule, à 3, tous les reflets. Rien de cela ne change le fichier exporté.</p>
 <h2 id="quatre-vues">Quatre vues<a class="headerlink" href="#quatre-vues" title="Permanent link">&para;</a></h2>
 <p><img alt="Dessus, perspective, face et côté en même temps" src="../images/four.png" /></p>
 <p><strong>4 vues</strong>, ou <span class="keys"><kbd class="key-q">Q</kbd></span>, montre la scène de dessus, en perspective, de face et de côté. Les quatre bougent ensemble, chacune avec sa
 grille. Tous les outils marchent dans la vue sous la souris : pratique pour sélectionner ce qui flotte sans toucher au sujet.</p>
+<h2 id="film">Revoir le film<a class="headerlink" href="#film" title="Permanent link">&para;</a></h2>
+<p><strong>Caméra</strong>, ou 0 du pavé numérique, montre la scène comme la caméra l'a filmée. <span class="keys"><kbd class="key-space">Space</kbd></span> lance et arrête la lecture.</p>
+<ul>
+<li>La molette, sur la ligne de temps, l'agrandit là où est la souris. Un double-clic montre de nouveau tout le film.</li>
+<li><strong>−1</strong> et <strong>+1</strong>, ou les flèches <span class="keys"><kbd class="key-arrow-left">Left</kbd></span> et <span class="keys"><kbd class="key-arrow-right">Right</kbd></span>, changent d'une image.</li>
+<li><strong>Ajouter du détail d'ici</strong> rend plus net <a href="../convert/#passage">un passage du film</a>.</li>
+</ul>
 <h2 id="selectionner-et-effacer">Sélectionner et effacer<a class="headerlink" href="#selectionner-et-effacer" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Choisissez un outil de sélection dans la barre du bas : rectangle, cercle, lasso, polygone, couleur, sphère ou boîte.</li>
