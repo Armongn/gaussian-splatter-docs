@@ -88,6 +88,10 @@ Convertissez ensuite à nouveau.
 
 Une photo illisible, vide ou abîmée, est laissée de côté, et son nom est affiché. Les autres sont converties.
 
+Jusqu'à 100 photos prises çà et là, à des jours différents ou avec plusieurs téléphones, sont comparées de plus près quand elles ne se
+raccordent pas du premier coup : environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent toujours pas sont laissées de côté, et
+leurs noms sont affichés.
+
 Pour faire le tour d'un sujet, filmez-le.
 
 ## Le ciel { #ciel }

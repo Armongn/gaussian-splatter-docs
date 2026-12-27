@@ -27,8 +27,8 @@ application's folder.
 | [FFmpeg](https://ffmpeg.org) 9.0.1 | Reading videos | GPL 3.0 |
 | [Sky segmentation](https://github.com/xiongzhu666/Sky-Segmentation-and-Post-processing) | Finding the sky | MIT |
 | [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3) Base | The depth of a photo | Apache 2.0 |
-| [ALIKED](https://github.com/Shiaoming/ALIKED) | What a few photos have in common | BSD 3-Clause |
-| [LightGlue](https://github.com/cvg/LightGlue) | Linking a few photos | Apache 2.0 |
+| [ALIKED](https://github.com/Shiaoming/ALIKED) | What photos have in common | BSD 3-Clause |
+| [LightGlue](https://github.com/cvg/LightGlue) | Linking photos | Apache 2.0 |
 | [Instant Meshes](https://github.com/wjakob/instant-meshes) | The faces of a mesh | BSD 3-Clause |
 | [Python](https://www.python.org) 3.13 | The conversion | PSF 2.0 |
 | [.NET](https://github.com/dotnet) 10 | The window | MIT |

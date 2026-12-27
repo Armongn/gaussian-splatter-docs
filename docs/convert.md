@@ -88,6 +88,9 @@ convert again.
 
 A photo that cannot be read, empty or damaged, is left out, and its name is shown. The others are converted.
 
+Up to 100 photos taken here and there, on different days or with different phones, are compared more closely when they do not fit together at
+first: about 5 minutes more for 40 photos. Those that still do not fit are left out, and their names are shown.
+
 To go around a subject, film it.
 
 ## The sky { #sky }
