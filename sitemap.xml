@@ -71,6 +71,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/phone/"/>
     </url>
     <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/privacy/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/privacy/"/>
+    </url>
+    <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/shortcuts/</loc>
         <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
@@ -195,6 +202,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/phone/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/phone/"/>
+    </url>
+    <url>
+        <loc>https://armongn.github.io/gaussian-splatter-docs/fr/privacy/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://armongn.github.io/gaussian-splatter-docs/fr/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://armongn.github.io/gaussian-splatter-docs/privacy/"/>
     </url>
     <url>
         <loc>https://armongn.github.io/gaussian-splatter-docs/fr/shortcuts/</loc>
