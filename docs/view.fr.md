@@ -59,8 +59,11 @@ grille. Tous les outils marchent dans la vue sous la souris : pratique pour sél
 ## Sélectionner et effacer
 
 1. Choisissez un outil de sélection dans la barre du bas : rectangle, cercle, lasso, polygone, couleur, sphère ou boîte.
-2. Entourez les points. ++shift++ ajoute, ++ctrl++ retire.
+2. Entourez les points.
 3. Appuyez sur ++del++.
+
+Le groupe **Mode de sélection**, à côté des outils, dit ce que fait la sélection suivante : remplacer la précédente, s'y ajouter ou en
+retirer. ++shift++ ajoute et ++ctrl++ retire, juste pour une fois. Le dernier bouton sélectionne aussi ce qui est caché derrière.
 
 ++ctrl+z++ remet les points. **Modifier > Rétablir tous les points supprimés** les remet tous, même bien plus tard.
 
@@ -72,9 +75,10 @@ Le plus simple pour garder un sujet et retirer tout ce qui l'entoure.
 
 1. Choisissez **Boîte** ou **Sphère** dans la barre du bas.
 2. Placez-la : ++t++ pour la déplacer, ++r++ pour tourner la boîte, ++s++ pour changer sa taille. Les nombres [se tapent ou se tirent](shortcuts.md#nombres).
-3. Choisissez **l'intérieur** ou **l'extérieur** : l'autre côté s'assombrit.
-4. Appuyez sur le premier bouton de la bande pour sélectionner. Les deux suivants ajoutent à la sélection ou en retirent.
-5. Appuyez sur ++del++.
+3. Appuyez sur **Intérieur** ou **Extérieur**. Les points de ce côté sont sélectionnés, et deviennent jaunes. Si vous déplacez la boîte, la sélection suit.
+4. Appuyez sur **Supprimer** ou ++del++.
+
+Pour sélectionner avec plusieurs boîtes, choisissez **ajouter** dans le groupe **Mode de sélection**, puis appuyez sur **Intérieur** à chaque endroit.
 
 ## L'image dans la liste
 

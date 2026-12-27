@@ -59,8 +59,11 @@ each with its own grid. Every tool works in the view under the pointer: handy to
 ## Select and delete
 
 1. Choose a selection tool in the bar at the bottom: rectangle, circle, lasso, polygon, colour, sphere or box.
-2. Draw around the points. ++shift++ adds, ++ctrl++ removes.
+2. Draw around the points.
 3. Press ++del++.
+
+The **Selection mode** group, beside the tools, says what the next selection does: replace the one before, add to it, or remove from it.
+++shift++ adds and ++ctrl++ removes, just for one time. The last button also selects what is hidden behind.
 
 ++ctrl+z++ brings the points back. **Edit > Bring back every deleted point** brings them all back, even much later.
 
@@ -72,9 +75,10 @@ Best to keep a subject and remove everything around it.
 
 1. Choose **Box** or **Sphere** in the bar at the bottom.
 2. Place it with ++t++ to move, ++r++ to rotate the box, ++s++ to change its size. The numbers can be [typed or dragged](shortcuts.md#numbers).
-3. Choose **inside** or **outside**: the other side goes dim.
-4. Press the first button of the strip to select. The next two add to the selection or remove from it.
-5. Press ++del++.
+3. Press **Inside** or **Outside**. The points of that side are selected, and turn yellow. If you move the box, the selection follows.
+4. Press **Delete** or ++del++.
+
+To select with several boxes, choose **add** in the **Selection mode** group, then press **Inside** at each place.
 
 ## The picture in the list
 
