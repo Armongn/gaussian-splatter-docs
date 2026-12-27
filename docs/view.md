@@ -7,7 +7,8 @@ icon: material/rotate-orbit
 ![The View and edit tab](images/view.png){ .pc-shot }
 
 Fly around the scene, select what is in the way and delete it. The bar at the bottom holds the tools, in four groups: history, selection,
-placement, cleaning. On the left, the list shows a small picture of each splat.
+placement, cleaning. On the left, the list shows a small picture of each splat. In a narrow window, the buttons at the top keep only their
+drawing: leave the pointer on one to read what it does.
 
 ## Move around
 
@@ -34,7 +35,7 @@ back as you left it.
 |---|---|
 | **Splats** | The final picture |
 | **Points** | The middle of each gaussian |
-| **Strokes** | Its greatest length |
+| **Lines** | Its greatest length |
 | **Outlines** | Its edge |
 
 **Size** makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it. **Harmonics** goes

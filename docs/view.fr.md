@@ -7,7 +7,8 @@ icon: material/rotate-orbit
 ![L'onglet Voir et modifier](images/view.png){ .pc-shot }
 
 Déplacez-vous dans la scène, sélectionnez ce qui gêne et effacez-le. La barre du bas porte les outils, en quatre groupes : historique,
-sélection, placement, nettoyage. À gauche, la liste montre une petite image de chaque splat.
+sélection, placement, nettoyage. À gauche, la liste montre une petite image de chaque splat. Dans une fenêtre étroite, les boutons
+du haut ne gardent que leur dessin : laissez le pointeur sur l'un d'eux pour lire ce qu'il fait.
 
 ## Se déplacer
 
