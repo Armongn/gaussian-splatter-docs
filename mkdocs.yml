@@ -41,6 +41,14 @@ extra_javascript:
   - assets/zoom.js
   - assets/app-download.js
 
+# What only exists in the DEV version, flagged "dev" (dev.py says how): false takes it all out of the site.
+extra:
+  dev: true
+  status:
+    dev: Only in the DEV version
+hooks:
+  - dev.py
+
 plugins:
   - search
   - i18n:
@@ -106,6 +114,7 @@ nav:
       - Clean: clean.md
       - Size and position: measure.md
       - Export: export.md
+      - Façade: facade.md
       - Phone application:
           - phone.md
           - Privacy policy: privacy.md
