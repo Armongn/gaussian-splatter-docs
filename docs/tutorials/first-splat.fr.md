@@ -14,9 +14,9 @@ finissez là où vous avez commencé. Plus de conseils : [bien filmer](../film.m
 
 ## 2. Convertir
 
-![L'onglet Convertir](../images/convert.png){ .pc-shot .below }
+![L'onglet Sources](../images/convert.png){ .pc-shot .below }
 
-1. Copiez la vidéo sur le PC et déposez-la dans l'onglet **Convertir**.
+1. Copiez la vidéo sur le PC et déposez-la dans l'onglet **Sources**.
 2. Choisissez **Basse**. La durée prévue est écrite dessous.
 3. Appuyez sur **Convertir**. L'image se précise à mesure que la scène se calcule.
 4. À la fin, appuyez sur **Voir le splat**.
@@ -33,5 +33,5 @@ finissez là où vous avez commencé. Plus de conseils : [bien filmer](../film.m
 
 ## Ensuite
 
-La scène vous plaît ? Faites un clic droit dessus dans la liste et choisissez **Ajouter du détail** : l'entraînement continue de là.
+La scène vous plaît ? Faites un clic droit dessus dans la liste et choisissez **Ajouter du détail à tout le splat** : l'entraînement continue de là.
 Voir [Convertir](../convert.md#ajouter-du-detail).

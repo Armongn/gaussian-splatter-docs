@@ -81,8 +81,10 @@ plugins:
             Convert: Convertir
             View and edit: Voir et modifier
             Clean: Nettoyer
+            Groups: Groupes
             Size and position: Taille et position
             Export: Exporter
+            3D objects: Objets 3D
             Phone application: Application téléphone
             Privacy policy: Politique de confidentialité
             Shortcuts: Raccourcis
@@ -112,8 +114,10 @@ nav:
       - Convert: convert.md
       - View and edit: view.md
       - Clean: clean.md
+      - Groups: groups.md
       - Size and position: measure.md
       - Export: export.md
+      - 3D objects: objects.md
       - Façade: facade.md
       - Shortcuts: shortcuts.md
       - Licence: licence.md

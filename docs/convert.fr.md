@@ -4,14 +4,14 @@ icon: material/cube-scan
 
 # Convertir
 
-![L'onglet Convertir](images/convert.png){ .pc-shot }
+![L'onglet Sources](images/convert.png){ .pc-shot }
 
-Une vidéo donne un splat. Un dossier de photos aussi, et même une seule photo.
+Une vidéo donne un splat. Un dossier de photos aussi, et même une seule photo. Tout commence dans l'onglet **Sources**.
 
 1. Déposez des vidéos, des photos ou un dossier dans le cadre de gauche.
 2. Cochez ce que vous voulez convertir.
 3. Choisissez **Basse**, **Moyenne** ou **Haute**. La durée prévue est écrite dessous.
-4. Appuyez sur **Convertir**.
+4. Appuyez sur **Convertir**. L'onglet **File d'attente** dit où en est le calcul, en pourcentage.
 
 L'image de droite, que la molette agrandit, se précise à mesure que la scène se calcule.
 
@@ -23,10 +23,25 @@ L'image de droite, que la molette agrandit, se précise à mesure que la scène 
 
 Commencez par **Basse** : si la scène est bonne, vous pourrez lui [ajouter du détail](#ajouter-du-detail).
 
+## Un objet 3D directement { #objet }
+
+Sous **Ce qu'on obtient**, choisissez **Un objet 3D (.obj)** ou **(.fbx)** au lieu d'**Un splat**. La conversion se termine alors par le maillage et sa
+texture, une à trois minutes de plus.
+
+- **Réglages…** ouvre [les réglages de l'objet](export.md#maillage).
+- **Garder aussi le splat** : sans cette case, seul l'objet reste à la fin. S'il ne peut pas être fait, le splat est gardé.
+
+Voir aussi : [regarder et nettoyer un objet 3D](objects.md).
+
 ## Mettre en pause et reprendre
 
 **Mettre en pause** libère la carte graphique et garde tout ce qui est déjà calculé. **Reprendre** repart de là, même après avoir
 fermé l'application.
+
+## Arrêter plus tôt { #arreter }
+
+Le splat est déjà assez bon ? **Arrêter là et garder** le termine tout de suite, avec une courte finition. Un clic droit dessus permet ensuite de
+**Continuer** jusqu'à la qualité moyenne ou haute, de là où il en est.
 
 ## Pendant le calcul { #pendant }
 
@@ -41,14 +56,15 @@ Deux façons de faire, à choisir sous les qualités, et à changer quand vous v
 
 L'onglet **File d'attente** montre tout ce qui se calcule : les conversions, le détail qui s'ajoute, les exports, puis ce qui vient de finir.
 
-- Les flèches changent l'ordre, la croix retire une ligne.
+- Faites glisser une ligne pour changer l'ordre. La croix la retire.
+- L'onglet montre l'avancement de toute la file : **62 % · 3/4** veut dire que la troisième conversion sur quatre est en cours.
 - **Convertir**, sur la ligne d'une source, la fait passer devant toutes les autres.
 - **Annuler la file** retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu.
 
 ## Ajouter du détail { #ajouter-du-detail }
 
 1. Faites un clic droit sur un splat de la liste.
-2. Choisissez **Ajouter du détail**, puis la qualité.
+2. Choisissez **Ajouter du détail à tout le splat**, puis la qualité.
 
 L'entraînement continue depuis ce splat avec des images plus grandes : les positions de caméra ne sont pas recalculées. Le
 premier splat reste dans la liste.
@@ -57,6 +73,18 @@ Si le menu dit **(depuis le début)**, ce splat n'a pas gardé ses prises de vue
 
 Sous la vue 3D, une bande suit le calcul. **Arrêter** libère la carte graphique et garde ce qui est fait. À la fin, le nouveau splat s'affiche
 tout seul, vu de l'endroit où vous étiez.
+
+### Sur un groupe seulement { #groupe }
+
+Pour refaire plus finement une seule chose, comme une porte. Le reste du splat ne change pas.
+
+1. Sélectionnez-la, avec un outil ou [d'un seul clic](groups.md#entier).
+2. Choisissez **Modifier > Ajouter du détail à la sélection seulement…**. Elle devient un [groupe](groups.md). Pour un groupe déjà fait : clic droit sur lui,
+   **Ajouter du détail à ce groupe seulement…**.
+3. La fenêtre nomme le groupe et dit combien de temps il faut, souvent moins de cinq minutes. Confirmez.
+
+L'application choisit les images qui montrent cette chose de près, et en reprend d'autres dans la vidéo s'il en manque. Le groupe retrouve ensuite sa
+place, et ++ctrl+z++ remet l'ancien.
 
 ### Sur un passage du film { #passage }
 

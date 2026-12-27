@@ -58,6 +58,7 @@ As in Blender.
 | ++ctrl+i++ | Invert the selection |
 | ++n++ | Select through, or only what is in front |
 | ++h++ / ++shift+h++ | Hide the selection / show everything again |
+| ++ctrl+g++ / ++ctrl+shift+g++ | [Make a group](groups.md) / undo it |
 
 ## Tools
 

@@ -65,6 +65,12 @@ each with its own grid. Every tool works in the view under the pointer: handy to
 The **Selection mode** group, beside the tools, says what the next selection does: replace the one before, add to it, or remove from it.
 ++shift++ adds and ++ctrl++ removes, just for one time. The last button also selects what is hidden behind.
 
+- **The eyedropper** chooses a colour. **Distance from the colour** says how far: at 0, only the exact colour; higher, those close to it.
+- **Whole thing** takes [a tree, a house or somebody](groups.md#whole) with one click.
+- ++h++ hides the selection, ++shift+h++ shows everything again.
+
+A selection can become a [group](groups.md): ++ctrl+g++.
+
 ++ctrl+z++ brings the points back. **Edit > Bring back every deleted point** brings them all back, even much later.
 
 ### With a box or a sphere { #inside }
@@ -87,7 +93,8 @@ Each splat gets a small picture the first time it is opened. To choose it: **Thu
 
 ## Your work is kept
 
-++ctrl+s++ saves the project next to the splat, in a `.gsproj` file. The original splat is never changed.
+++ctrl+s++ saves the project next to the splat, in a `.gsproj` file. The original splat is never changed. ++ctrl+shift+s++ saves a copy under
+another name.
 
 A deleted splat goes to the Windows recycle bin. **File > Show the recycle bin**, or ++f8++, puts it back or deletes it for good.
 

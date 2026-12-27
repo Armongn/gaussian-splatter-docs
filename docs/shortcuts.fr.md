@@ -58,6 +58,7 @@ Comme dans Blender.
 | ++ctrl+i++ | Inverser la sélection |
 | ++n++ | Sélectionner à travers, ou seulement ce qui est devant |
 | ++h++ / ++shift+h++ | Cacher la sélection / tout remontrer |
+| ++ctrl+g++ / ++ctrl+shift+g++ | [Faire un groupe](groups.md) / le défaire |
 
 ## Outils
 

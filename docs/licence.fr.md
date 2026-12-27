@@ -31,6 +31,8 @@ Les textes complets sont dans le dossier de l'application.
 | [ALIKED](https://github.com/Shiaoming/ALIKED) | Les points communs des photos | BSD 3-Clause |
 | [LightGlue](https://github.com/cvg/LightGlue) | Relier les photos | Apache 2.0 |
 | [Instant Meshes](https://github.com/wjakob/instant-meshes) | Les facettes d'un maillage | BSD 3-Clause |
+| [SAM 2.1](https://github.com/facebookresearch/sam2) | Sélectionner une chose entière | Apache 2.0 |
+| [meshoptimizer](https://github.com/zeux/meshoptimizer) 1.3.0 | Réduire les facettes d'un objet | MIT |
 | [Python](https://www.python.org) 3.13 | La conversion | PSF 2.0 |
 | [.NET](https://github.com/dotnet) 10 | La fenêtre | MIT |
 | [WebView2](https://developer.microsoft.com/microsoft-edge/webview2) | La fenêtre | BSD 3-Clause |

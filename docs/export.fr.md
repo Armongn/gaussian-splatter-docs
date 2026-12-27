@@ -17,7 +17,7 @@ icon: material/export-variant
 | `.obj` ou `.fbx`, maillage | [Un objet 3D avec sa texture](#maillage), pour Blender, Unreal et les autres |
 | `.fbx`, caméra | Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D |
 
-Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
+Sous **Contenu**, choisissez tout le splat, ce qui est affiché, ou un seul [groupe](groups.md). Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
 exports, avec leur dossier.
 
 Si un fichier de l'export est déjà dans le dossier, texture comprise, **Exporter** devient **Remplacer** : rien n'est remplacé sans que vous le
@@ -25,7 +25,7 @@ sachiez. Si un export échoue ou est arrêté, les fichiers qui étaient là res
 
 ## Un maillage avec sa texture { #maillage }
 
-Le splat devient une surface faite de facettes à quatre côtés, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez
+Le splat devient une surface faite de facettes, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez
 continuer pendant ce temps.
 
 | Réglage | Effet |
@@ -33,5 +33,10 @@ continuer pendant ce temps.
 | **Facettes** | De 5 000, très léger, à 500 000, très lourd |
 | **Texture** | De 1k à 8k, carrée |
 | **Couleurs** | **Des photos**, plus net, ou **Du splat** |
+| **Arrondir** | Adoucit la surface, un peu ou beaucoup |
+| **Facettes à quatre côtés, régulières** | Coché : des carrés, plus faciles à retoucher. Décoché : des triangles, plus serrés là où la forme est compliquée |
+| **Relief et rugosité estimée** | Deux images de plus, pour que l'objet réagisse à la lumière. La rugosité est une estimation |
 
 L'objet a Y vers le haut. Il est en mètres une fois sa [vraie taille](measure.md#donner-la-vraie-taille) connue ; la fenêtre prévient quand elle ne l'est pas. Le ciel et ce que la caméra n'a pas vu n'y sont pas.
+
+Ensuite : [regarder et nettoyer l'objet](objects.md). [Le faire directement](convert.md#objet) depuis une vidéo est aussi possible.

@@ -25,8 +25,10 @@ Everything is computed on your own Windows PC. Nothing is sent to the internet.
 - [Convert](convert.md): the qualities, the queue, adding detail.
 - [View and edit](view.md): moving around, the film again, four views, selecting.
 - [Clean](clean.md): remove the haze and the stray points.
+- [Groups](groups.md): hide, move or export a single thing.
 - [Size and position](measure.md): one real length, and the scene is in metres.
 - [Export](export.md): `.ply`, `.sog`, `.spz`, `.html`, a mesh with its texture in `.obj` or `.fbx`.
+- [3D objects](objects.md): look at a mesh and clean it.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/">
 <span class="other-app-icon"></span>

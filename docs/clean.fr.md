@@ -17,8 +17,7 @@ Un splat tout neuf flotte souvent dans une brume de points perdus. **Nettoyer** 
 | Curseur | Retire |
 |---|---|
 | **Isolés** | Les points qui n'ont presque rien autour d'eux |
-| **Overdraw faible** | Ce qui flotte dans le vide |
-| **Overdraw fort (superposés)** | Les points empilés les uns sur les autres, pour un fichier plus léger |
+| **Overdraw gardé** | Le bout de gauche : ce qui flotte dans le vide. Le bout de droite : les points empilés, pour un fichier plus léger |
 | **Hors contexte (ciel, brume)** | Ce qui flotte loin de tout ce que les images ont pu mesurer |
 | **Très flous** | Les points trop grands pour montrer un détail |
 
@@ -37,3 +36,17 @@ les [quatre vues](view.md#quatre-vues) aident beaucoup.
 
 **Alléger**, à côté de **Nettoyer**, garde moins de points, pour un fichier plus petit. La vue suit le curseur, et la bande dit combien pèsera le
 fichier.
+
+## Une partie seulement
+
+Quand des points sont sélectionnés, **Nettoyer** et **Alléger** ne touchent qu'à eux. La bande le dit : **Retirer de la sélection**.
+
+## Garder un mur seul { #mur }
+
+![Un mur trouvé d'un clic](images/wall.png)
+
+1. Appuyez sur **Mur**, dans le même groupe, puis cliquez sur un mur.
+2. Réglez **Épaisseur gardée** : assez pour ses fenêtres et leurs rebords.
+3. Appuyez sur **Devant** ou **Derrière** pour sélectionner ce qui n'est pas le mur, puis ++del++.
+
+**Droit et de face** tourne toute la scène : le mur devient vertical, et la vue de face le montre.

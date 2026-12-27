@@ -4,14 +4,14 @@ icon: material/cube-scan
 
 # Convert
 
-![The Convert tab](images/convert.png){ .pc-shot }
+![The Sources tab](images/convert.png){ .pc-shot }
 
-One video gives one splat. So does a folder of photos, and even a single photo.
+One video gives one splat. So does a folder of photos, and even a single photo. Everything starts in the **Sources** tab.
 
 1. Drop videos, photos or a folder into the frame on the left.
 2. Tick what you want to convert.
 3. Choose **Low**, **Medium** or **High**. The expected time is written under each.
-4. Press **Convert**.
+4. Press **Convert**. The **Queue** tab says how far it is, as a percentage.
 
 The picture on the right, which the wheel enlarges, becomes sharper as the scene is computed.
 
@@ -23,10 +23,25 @@ The picture on the right, which the wheel enlarges, becomes sharper as the scene
 
 Start with **Low**: if the scene is good, you can then [add detail](#add-detail) to it.
 
+## A 3D object directly { #object }
+
+Under **What it gives**, choose **A 3D object (.obj)** or **(.fbx)** instead of **A splat**. The conversion then ends with the mesh and its texture, one to
+three minutes more.
+
+- **Settings…** opens [the settings of the object](export.md#mesh).
+- **Keep the splat too**: without this box, only the object stays at the end. If it cannot be made, the splat is kept.
+
+See also: [look at a 3D object and clean it](objects.md).
+
 ## Pause and resume
 
 **Pause** frees the graphics card and keeps everything already computed. **Resume** starts again from there, even
 after the application was closed.
+
+## Stop earlier { #stop }
+
+Is the splat good enough already? **Stop here and keep it** ends it at once, with a short finish. A right-click on it then lets you **Go on** to medium or
+high quality, from where it is.
 
 ## While it computes { #while }
 
@@ -41,14 +56,15 @@ Two ways, chosen under the qualities, and changed whenever you like:
 
 The **Queue** tab shows everything being computed: conversions, detail being added, exports, then what has just finished.
 
-- The arrows change the order, the cross removes a line.
+- Drag a line to change the order. The cross removes it.
+- The tab shows how far the whole queue is: **62 % · 3/4** means that the third conversion of four is under way.
 - **Convert**, on the line of a source, puts it before all the others.
 - **Cancel the queue** removes everything that waits. Nothing already computed is lost.
 
 ## Add detail
 
 1. Right-click a splat in the list.
-2. Choose **Add detail**, then the quality.
+2. Choose **Add detail to the whole splat**, then the quality.
 
 The training goes on from this splat with larger pictures: the camera positions are not computed again. The first splat
 stays in the list.
@@ -57,6 +73,18 @@ If the menu says **(from the start)**, this splat did not keep its shots: the wh
 
 Under the 3D view, a strip follows the computing. **Stop** frees the graphics card and keeps what is done. At the end, the new splat is shown by
 itself, seen from where you were.
+
+### On one group only { #group }
+
+To make a single thing finer, such as a door. The rest of the splat does not change.
+
+1. Select it, with a tool or [with one click](groups.md#whole).
+2. Choose **Edit > Add detail to the selection only…**. It becomes a [group](groups.md). For a group you already have: right-click it, **Add detail to this
+   group only…**.
+3. The window names the group and says how long it takes, often less than five minutes. Confirm.
+
+The application chooses the pictures that show this thing from close by, and takes others from the video when they are too few. The group then goes back to
+its place, and ++ctrl+z++ brings the old one back.
 
 ### On one part of the film { #part }
 

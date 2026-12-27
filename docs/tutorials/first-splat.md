@@ -14,9 +14,9 @@ started. More advice: [film well](../film.md).
 
 ## 2. Convert
 
-![The Convert tab](../images/convert.png){ .pc-shot .below }
+![The Sources tab](../images/convert.png){ .pc-shot .below }
 
-1. Copy the video to the PC and drop it into the **Convert** tab.
+1. Copy the video to the PC and drop it into the **Sources** tab.
 2. Choose **Low**. The expected time is written under it.
 3. Press **Convert**. The picture becomes sharper as the scene is computed.
 4. When it is finished, press **See the splat**.
@@ -33,5 +33,5 @@ started. More advice: [film well](../film.md).
 
 ## Then
 
-Pleased with the scene? Right-click it in the list and choose **Add detail**: the training goes on from there.
+Pleased with the scene? Right-click it in the list and choose **Add detail to the whole splat**: the training goes on from there.
 See [Convert](../convert.md#add-detail).

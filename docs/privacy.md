@@ -8,17 +8,17 @@ In effect from 27 December 2026. It covers **easySplatCamera**, the application 
 and published by **Vincent Le Moigne**, France.
 
 **In short: easySplatCamera sends nothing to anyone. It has no access to the internet, no account, no advertising and no statistics. What you
-film stays on your phone until you share it yourself.**
+film or photograph stays on your phone until you share it yourself.**
 
 ## What it uses, and why
 
 | What | When | Why |
 |---|---|---|
-| The camera | While the application is on the screen. The picture is recorded only when you press **Film** | To show the picture, then to film |
-| The motion sensors: accelerometer, gyroscope, magnetometer, gravity, orientation, air pressure | Only while filming | To give the scene its real size and put it upright |
-| The model of the phone, the version of Android, the characteristics and settings of the camera, the date and time | Written with each film | So that the PC can correct what the lens distorts |
+| The camera | While the application is on the screen. Nothing is recorded before you press the button, for a film or a series of photos. During a series, the photos are taken by themselves, until you stop it | To show the picture, then to film or take photos |
+| The motion sensors: accelerometer, gyroscope, magnetometer, gravity, orientation, air pressure | Only during a film or a series of photos | To give the scene its real size and put it upright |
+| The model of the phone, the version of Android, the characteristics and settings of the camera, the date and time | Written with each recording, with the name you give it | So that the PC can correct what the lens distorts |
 
-It does not record sound. It does not read your position, your contacts, your photos or your other files, and does not ask to.
+It does not record sound. It does not read your position, your contacts, the photos of your phone or your other files, and does not ask to.
 
 The only permission it asks for is the camera. You can take it back at any time in the settings of Android.
 

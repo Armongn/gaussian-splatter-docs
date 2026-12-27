@@ -4,7 +4,7 @@ icon: material/cellphone
 
 # easySplatCamera, on Android
 
-easySplatCamera films and records the phone's sensors at the same time. easySplat, on the PC, uses them to give the scene its real size and put it
+easySplatCamera films, or takes photos, and records the phone's sensors at the same time. easySplat, on the PC, uses them to give the scene its real size and put it
 upright.
 
 !!! note "Soon on Google Play"
@@ -13,15 +13,36 @@ upright.
 It films in 1080p, with a short exposure: a sharp picture matters more than a little grain. The exposure, the colours and the zoom stay the
 same for the whole film.
 
+## Film { #film }
+
 1. Before filming, choose the zoom: it is then locked, because changing it would distort the scene.
 2. Choose the brightness: **touch the picture** where the light must be right, slide up to brighten or down to darken, then let go. A padlock shows that
    brightness and colours are locked. What you see is what will be filmed.
 3. Press **Film** and walk around the subject. The phone warns you when you go too fast: *Slower: the picture is getting blurred*.
 4. Press **Stop**.
-5. In **Recordings**, choose **Save the packet to Downloads** or **Share the packet (video + sensors)**.
-6. Copy the `.zip` to the PC and drop it into the [Convert](convert.md) tab, without unpacking it.
 
 Touch the picture again to choose another brightness. Touch the padlock to put it back to automatic: the exposure then changes by itself, slowly, only
 when the light really does.
+
+## Take photos { #photos }
+
+A photo is sharper than a picture of a film: useful for a small object, or for a detail.
+
+1. Choose **Photos** instead of **Film**.
+2. Press the button, take a step, then stop: **the photo is taken by itself** when the phone no longer moves.
+3. Go on all around the subject. The phone tells you when to move a little further.
+4. Press **Stop**.
+
+To add photos to a film you already have, open **Recordings**, touch the film, then **Add photos**. The film and its photos go into the same packet, and
+give a single splat.
+
+## Send to the PC { #send }
+
+1. Open **Recordings** and touch what you want to send.
+2. Choose **Save the packet to Downloads** or **Share the packet for the computer**.
+3. Copy the `.zip` to the PC and drop it into the [Sources](convert.md) tab, without unpacking it.
+
+- **Rename** gives a name to a recording: the splat will have it.
+- **A long press** chooses several of them, to share or delete together.
 
 Nothing leaves the phone without you: see its [privacy policy](privacy.md).

@@ -25,8 +25,10 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 - [Convertir](convert.md) : les qualités, la file d'attente, l'ajout de détail.
 - [Voir et modifier](view.md) : se déplacer, revoir le film, les quatre vues, sélectionner.
 - [Nettoyer](clean.md) : retirer la brume et les points perdus.
+- [Groupes](groups.md) : cacher, déplacer ou exporter une seule chose.
 - [Taille et position](measure.md) : une longueur réelle, et la scène est en mètres.
 - [Exporter](export.md) : `.ply`, `.sog`, `.spz`, `.html`, un maillage avec sa texture en `.obj` ou `.fbx`.
+- [Objets 3D](objects.md) : regarder et nettoyer un maillage.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/fr/">
 <span class="other-app-icon"></span>

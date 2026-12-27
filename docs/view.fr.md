@@ -65,6 +65,12 @@ grille. Tous les outils marchent dans la vue sous la souris : pratique pour sél
 Le groupe **Mode de sélection**, à côté des outils, dit ce que fait la sélection suivante : remplacer la précédente, s'y ajouter ou en
 retirer. ++shift++ ajoute et ++ctrl++ retire, juste pour une fois. Le dernier bouton sélectionne aussi ce qui est caché derrière.
 
+- **La pipette** choisit une couleur. **Éloignement de la couleur** dit jusqu'où : à 0, seulement la couleur exacte ; plus haut, celles qui s'en approchent.
+- **Objet entier** prend [un arbre, une maison ou quelqu'un](groups.md#entier) d'un seul clic.
+- ++h++ cache la sélection, ++shift+h++ remontre tout.
+
+Une sélection peut devenir un [groupe](groups.md) : ++ctrl+g++.
+
 ++ctrl+z++ remet les points. **Modifier > Rétablir tous les points supprimés** les remet tous, même bien plus tard.
 
 ### Avec une boîte ou une sphère { #interieur }
@@ -87,7 +93,8 @@ Chaque splat reçoit une petite image à sa première ouverture. Pour la choisir
 
 ## Votre travail est gardé
 
-++ctrl+s++ enregistre le projet à côté du splat, dans un fichier `.gsproj`. Le splat d'origine n'est jamais modifié.
+++ctrl+s++ enregistre le projet à côté du splat, dans un fichier `.gsproj`. Le splat d'origine n'est jamais modifié. ++ctrl+shift+s++ enregistre une copie sous un autre
+nom.
 
 Un splat supprimé va dans la corbeille de Windows. **Fichier > Afficher la corbeille**, ou ++f8++, le remet en place ou l'efface pour de bon.
 

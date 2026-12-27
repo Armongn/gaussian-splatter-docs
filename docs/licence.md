@@ -30,6 +30,8 @@ application's folder.
 | [ALIKED](https://github.com/Shiaoming/ALIKED) | What photos have in common | BSD 3-Clause |
 | [LightGlue](https://github.com/cvg/LightGlue) | Linking photos | Apache 2.0 |
 | [Instant Meshes](https://github.com/wjakob/instant-meshes) | The faces of a mesh | BSD 3-Clause |
+| [SAM 2.1](https://github.com/facebookresearch/sam2) | Selecting a whole thing | Apache 2.0 |
+| [meshoptimizer](https://github.com/zeux/meshoptimizer) 1.3.0 | Reducing the faces of an object | MIT |
 | [Python](https://www.python.org) 3.13 | The conversion | PSF 2.0 |
 | [.NET](https://github.com/dotnet) 10 | The window | MIT |
 | [WebView2](https://developer.microsoft.com/microsoft-edge/webview2) | The window | BSD 3-Clause |
