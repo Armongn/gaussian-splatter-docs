@@ -40,7 +40,7 @@ Tout reste dans ce dossier, vos splats compris.
 
 easySplat s'ouvre à la taille de votre écran.
 
-Les menus suivent la langue de Windows : français, anglais, espagnol, portugais du Brésil, japonais ou breton. **Affichage > Langue** en choisit une autre.
+Les menus suivent la langue de Windows : français, anglais, espagnol, italien, portugais du Brésil, breton, russe, arabe, hindi ou japonais. **Affichage > Langue** en choisit une autre.
 
 !!! note "Windows dit « Windows a protégé votre ordinateur » ?"
     easySplat n'est pas encore signé, donc Windows ne connaît pas son éditeur. Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.

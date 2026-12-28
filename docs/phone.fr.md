@@ -31,7 +31,10 @@ Une photo est plus nette qu'une image de film : c'est utile pour un petit objet,
 1. Choisissez **Photos**, au lieu de **Film**.
 2. Appuyez sur le bouton, avancez d'un pas, puis arrêtez-vous : **la photo se prend toute seule** quand le téléphone ne bouge plus.
 3. Recommencez tout autour du sujet. Le téléphone le dit s'il faut avancer un peu plus.
-4. Appuyez sur **Arrêter**.
+4. Appuyez sur **Arrêter** quand vous avez fini : aucun autre bouton n'arrête la série.
+
+Le bouton rond prend une photo tout de suite, même si l'image n'a pas changé. Si un appel ou une autre application vous interrompt, revenez dans les dix
+minutes : la série continue toute seule, dans le même enregistrement.
 
 Pour ajouter des photos à un film déjà fait, ouvrez **Enregistrements**, touchez le film, puis **Ajouter des photos**. Le film et ses photos vont dans le
 même paquet et donnent un seul splat.

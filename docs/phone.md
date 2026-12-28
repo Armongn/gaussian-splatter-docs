@@ -31,7 +31,10 @@ A photo is sharper than a picture of a film: useful for a small object, or for a
 1. Choose **Photos** instead of **Film**.
 2. Press the button, take a step, then stop: **the photo is taken by itself** when the phone no longer moves.
 3. Go on all around the subject. The phone tells you when to move a little further.
-4. Press **Stop**.
+4. Press **Stop** when you have finished: no other button ends the series.
+
+The round button takes a photo at once, even if the picture has not changed. If a call or another application interrupts you, come back within ten minutes:
+the series goes on by itself, in the same recording.
 
 To add photos to a film you already have, open **Recordings**, touch the film, then **Add photos**. The film and its photos go into the same packet, and
 give a single splat.
