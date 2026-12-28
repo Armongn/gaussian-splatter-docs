@@ -108,3 +108,18 @@
 .md-typeset .dev > .admonition-title { background: rgba(178, 110, 224, 0.15); }
 .md-typeset .dev > .admonition-title::before { background-color: #B26EE0; }
 .md-status--dev::after { width: auto; height: auto; padding: 0 0.45em; border-radius: 0.3em; background: #B26EE0; color: #1E1030; content: "DEV"; -webkit-mask: none; mask: none; font-size: 0.55rem; font-weight: 800; }
+
+/* Two pictures of the same place, and a line to drag between them. */
+.md-typeset .compare { position: relative; margin: 1em 0 1.4em; overflow: hidden; border-radius: 0.4rem; line-height: 0; }
+.md-typeset .compare img { width: 100%; height: auto; border-radius: 0; }
+.md-typeset .compare img + img { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--at)); }
+.md-typeset .compare::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--at); width: 3px; margin-left: -1.5px; background: var(--gs); pointer-events: none; }
+.md-typeset .compare::before { content: "\2194"; position: absolute; z-index: 1; top: 50%; left: var(--at); width: 1.9rem; height: 1.9rem; margin: -0.95rem 0 0 -0.95rem; border-radius: 50%; background: var(--gs); color: var(--gs-ink);
+  font-size: 1.1rem; font-weight: 700; line-height: 1.9rem; text-align: center; pointer-events: none; }
+.md-typeset .compare span { position: absolute; top: 0.6rem; padding: 0.35em 0.8em; border-radius: 0.3em; background: rgba(0, 0, 0, 0.65); color: #fff; font-size: 0.7rem; font-weight: 700; line-height: 1.3; pointer-events: none; }
+.md-typeset .compare .compare-left { left: 0.6rem; }
+.md-typeset .compare .compare-right { right: 0.6rem; }
+.md-typeset .compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; appearance: none; }
+.md-typeset .compare input::-webkit-slider-thumb { appearance: none; width: 2px; height: 100%; }
+.md-typeset .compare input::-moz-range-thumb { width: 2px; height: 100%; border: 0; }
+.md-typeset .compare:focus-within { outline: 2px solid var(--gs); outline-offset: 2px; }

@@ -129,7 +129,7 @@ In a scene filmed outside, the sky is laid far behind, instead of floating as a 
 
 ## Remove from the list { #remove }
 
-Right-click a splat and choose **Remove from the list**. It is no longer shown, but its files stay. **File > Put back in the list** brings it back.
+Right-click a splat and choose **Remove from the list**. It is no longer shown, but its files stay. **File > Back in the list** brings it back.
 
 ## Files accepted
 

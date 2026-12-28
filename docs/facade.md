@@ -5,24 +5,39 @@ dev: true
 
 # Façade
 
-![The façade with its texture](images/dev-facade-texture.jpg)
+![An exported façade, with its texture](images/dev-facade-angle.jpg)
 
 A splat of a building can become a clean 3D object, with flat walls, sharp edges and panes set back. This is the base you need for video
 mapping, or to work on the building in a 3D program.
 
 ## What it changes
 
-Without the **Façade** box, the mesh follows every bump of the splat: the wall is wavy, and glass and ivy make holes in it.
+Without the **Façade** box, the mesh follows every bump of the splat: the wall is wavy, and panes and plants make holes in it.
+With it, the wall is flat, and each window or door is a rectangle set back. Both objects stay in exactly the same place.
 
-![Without the Façade box: a wavy wall, windows with holes](images/dev-facade-before.jpg)
+Drag the line to compare:
 
-With it, the wall is flat, and each window or door is a rectangle set back.
+<div class="compare" style="--at: 50%">
+  <img src="../images/dev-facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
+  <img src="../images/dev-facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
+  <span class="compare-left">Without</span>
+  <span class="compare-right">With</span>
+  <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
+</div>
 
-![With the Façade box: a flat wall, ten clean openings](images/dev-facade-after.jpg)
+The mesh follows the wall: regular squares, and a straight edge around each window.
+
+<div class="compare" style="--at: 45%">
+  <img src="../images/dev-facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
+  <img src="../images/dev-facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
+  <span class="compare-left">Without</span>
+  <span class="compare-right">With</span>
+  <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Compare the mesh without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
+</div>
 
 ## Film the building
 
-- Walk along the façade, facing it, then come back by both corners. A wall seen from one place only stays soft.
+- Walk along the façade, facing it, then film it at an angle from each of its two corners. A wall seen from one place only stays soft.
 - Always keep in the picture a large part of what was already in it: move slowly, and do not turn on the spot.
 - A cloudy sky is better than sunshine: there are no hard shadows in the texture, and fewer reflections in the panes.
 - What the camera did not see, such as the top of the roof when you film from the ground, will not be clean.
@@ -56,10 +71,14 @@ The rest is the same as for any splat: see [Film well](film.md).
 
 In the texture, the whole façade is a single straight picture, windows included, which makes it easy to retouch in a picture editor.
 
+![The façade from the front, with its texture: walls, shutters and windows in a single picture](images/dev-facade-texture.jpg)
+
 ## What is left to do by hand
 
-![The same façade, from the side](images/dev-facade-side.jpg)
+![The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers](images/dev-facade-side.jpg)
 
-- **The roof and the dormers** are stretched where the camera did not see them.
-- **The foot of the wall**, hidden by grass or plants, keeps pieces to erase.
+- **What stands out from the wall**, such as the gutter, plants or a flower pot, becomes separate pieces in front of it. Draw around them with
+  [a selection tool](objects.md), then press ++del++.
+- **A hole** can stay where a plant hid the wall completely.
+- **The roof** is flat, and its outline stops where the camera no longer saw it. The sides of the dormers stay rough.
 - **A curved façade**, or one with a deep relief, is not recognised. The export tells you so, and makes the usual mesh instead.
