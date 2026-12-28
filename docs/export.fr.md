@@ -17,16 +17,17 @@ icon: material/export-variant
 | `.obj` ou `.fbx`, maillage | [Un objet 3D avec sa texture](#maillage), pour Blender, Unreal et les autres |
 | `.fbx`, caméra | Seulement le mouvement de la caméra qui a filmé, pour un logiciel 3D |
 
-Sous **Contenu**, choisissez tout le splat, ce qui est affiché, [la sélection](view.md#selectionner-et-effacer) ou un seul [groupe](groups.md). Les points effacés ne sont pas exportés. La taille et la position réglées le sont. L'onglet [File d'attente](convert.md#file) garde la liste des
-exports, avec leur dossier.
+Sous **Contenu**, choisissez tout le splat, ce qui est affiché, [la sélection](view.md#selectionner-et-effacer) ou un seul
+[groupe](groups.md). Les points effacés ne sont pas exportés, mais la taille et la position que vous avez réglées sont gardées. L'onglet
+[File d'attente](convert.md#file) garde la liste des exports, avec leur dossier.
 
-Si un fichier de l'export est déjà dans le dossier, texture comprise, **Exporter** devient **Remplacer** : rien n'est remplacé sans que vous le
-sachiez. Si un export échoue ou est arrêté, les fichiers qui étaient là restent comme ils étaient.
+Si l'un des fichiers de l'export, même sa texture, est déjà dans le dossier, **Exporter** devient **Remplacer** : rien n'est remplacé sans
+que vous le sachiez. Si un export échoue ou est arrêté, les fichiers qui étaient là restent comme ils étaient.
 
 ## Un maillage avec sa texture { #maillage }
 
-Le splat devient une surface faite de facettes, avec une seule image de texture. Une à trois minutes de calcul, et vous pouvez
-continuer pendant ce temps.
+Le splat devient une surface faite de facettes, avec une seule image de texture. Le calcul prend une à trois minutes, et vous pouvez
+continuer à travailler pendant ce temps.
 
 | Réglage | Effet |
 |---|---|
@@ -37,6 +38,7 @@ continuer pendant ce temps.
 | **Facettes à quatre côtés, régulières** | Coché : des carrés, plus faciles à retoucher. Décoché : des triangles, plus serrés là où la forme est compliquée |
 | **Relief et rugosité estimée** | Deux images de plus, pour que l'objet réagisse à la lumière. La rugosité est une estimation |
 
-L'objet a Y vers le haut. Il est en mètres une fois sa [vraie taille](measure.md#donner-la-vraie-taille) connue ; la fenêtre prévient quand elle ne l'est pas. Le ciel et ce que la caméra n'a pas vu n'y sont pas.
+Dans l'objet, l'axe Y pointe vers le haut. L'objet est en mètres une fois sa [vraie taille](measure.md#donner-la-vraie-taille) connue, et la
+fenêtre vous prévient quand elle ne l'est pas. Le ciel et ce que la caméra n'a pas vu n'y sont pas.
 
-Ensuite : [regarder et nettoyer l'objet](objects.md). [Le faire directement](convert.md#objet) depuis une vidéo est aussi possible.
+Ensuite : [regarder et nettoyer l'objet](objects.md). Vous pouvez aussi [le faire directement](convert.md#objet) depuis une vidéo.

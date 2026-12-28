@@ -22,7 +22,7 @@ icon: material/keyboard-outline
 
 ## Numeric keypad { #numpad }
 
-As in Blender.
+These work as in Blender.
 
 | Shortcut | Does |
 |---|---|
@@ -32,7 +32,7 @@ As in Blender.
 | 9 | The opposite view |
 | 4, 6, 8, 2 | Turn by 15°: left, right, up, down |
 | 5 | With or without perspective |
-| 0 | The scene seen by the camera that filmed, or back |
+| 0 | See the scene through the camera that filmed it, or go back |
 
 ## Timeline { #timeline }
 
@@ -48,7 +48,7 @@ As in Blender.
 
 | Shortcut | Does |
 |---|---|
-| Left click | The first point in front of you, under the pointer |
+| Left click | Select the first point in front of you, under the pointer |
 | Left button, drag | Rectangle |
 | Right-click, without moving | Export the selection, import a splat |
 | Ctrl + right button, drag | Lasso that adds |
@@ -76,7 +76,7 @@ As in Blender.
 
 ## Numbers { #numbers }
 
-On every number the application lets you change.
+These gestures work on every number the application lets you change.
 
 | Gesture | Does |
 |---|---|
