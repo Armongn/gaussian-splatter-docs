@@ -45,7 +45,7 @@ droit sur ce splat permet de **Continuer** jusqu'à la qualité moyenne ou haute
 
 ## Pendant le calcul { #pendant }
 
-Il y a deux façons de faire. Vous choisissez sous les qualités, et vous pouvez en changer quand vous voulez :
+Il y a deux façons de faire. Vous en choisissez une sous les qualités, et vous pouvez en changer quand vous voulez :
 
 - **Voir le splat se construire** : une nouvelle image s'affiche toutes les quelques secondes, et la vue 3D reste ouverte.
 - **Finir au plus vite** : toute la carte graphique sert au calcul, sans image ni vue 3D avant la fin.
