@@ -22,8 +22,8 @@ their icon. Leave the pointer on one to read what it does.
 
 **Orthographic** removes the perspective, so that lengths can be compared. It stays on when you turn.
 
-The numeric keypad works as in Blender: 1 for the front, 3 for the side, 7 for the top and 5 for the perspective. Here is [the whole
-list](shortcuts.md).
+The numeric keypad works as in Blender: 1 shows the scene from the front, 3 from the side and 7 from above, and 5 turns the perspective on
+or off. See [the whole list](shortcuts.md).
 
 A splat opens on the part that was filmed the most. ++shift+f++ comes back to that view. As long as the application stays open, each scene comes
 back as you left it.

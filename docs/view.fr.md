@@ -22,8 +22,8 @@ ne montrent que leur icône. Laissez le pointeur sur l'un d'eux pour lire ce qu'
 
 **Orthographique** retire la perspective, pour comparer les longueurs. Ce mode reste actif quand vous tournez.
 
-Le pavé numérique marche comme dans Blender : 1 pour la face, 3 pour le côté, 7 pour le dessus et 5 pour la perspective. Voici [la liste
-complète](shortcuts.md).
+Le pavé numérique marche comme dans Blender : 1 montre la scène de face, 3 de côté et 7 de dessus, et 5 met ou retire la perspective. Voir
+[la liste complète](shortcuts.md).
 
 Un splat s'ouvre sur la partie la plus filmée de la scène. ++shift+f++ revient à cette vue. Tant que l'application reste ouverte, vous
 retrouvez chaque scène comme vous l'avez laissée.
@@ -64,7 +64,7 @@ Tous les outils marchent dans la vue sous la souris, ce qui est pratique pour s�
 3. Appuyez sur ++del++.
 
 Le groupe **Mode de sélection**, à côté des outils, dit ce que fait la sélection suivante : remplacer la précédente, s'y ajouter ou en
-retirer. ++shift++ ajoute et ++ctrl++ retire, juste pour une sélection. Avec le dernier bouton, ce qui est caché derrière est sélectionné
+retirer. ++shift++ ajoute et ++ctrl++ retire, le temps d'une sélection. Avec le dernier bouton, ce qui est caché derrière est sélectionné
 aussi.
 
 - **La pipette** choisit une couleur. **Éloignement de la couleur** dit jusqu'où aller : à 0, seule la couleur exacte est prise, et plus
