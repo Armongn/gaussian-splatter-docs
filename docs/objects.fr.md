@@ -11,7 +11,7 @@ Un objet 3D est une surface faite de facettes, avec une texture : c'est ce que l
 ## En faire un
 
 - D'un splat ouvert : **Exporter…**, puis `.obj` ou `.fbx`. [Les réglages](export.md#maillage).
-- Directement d'une vidéo : dans l'onglet **Sources**, sous **Ce qu'on obtient**. [Convertir](convert.md#objet).
+- Directement d'une vidéo : dans l'onglet **Sources**, sous **Convertir en**. [Convertir](convert.md#objet).
 
 ## Le regarder
 

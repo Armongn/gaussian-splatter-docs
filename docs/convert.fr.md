@@ -25,7 +25,7 @@ Commencez par **Basse** : si la scène est bonne, vous pourrez lui [ajouter du d
 
 ## Un objet 3D directement { #objet }
 
-Sous **Ce qu'on obtient**, choisissez **Un objet 3D (.obj)** ou **(.fbx)** au lieu d'**Un splat**. La conversion se termine alors par le maillage et sa
+Sous **Convertir en**, choisissez **Un objet 3D (.obj)** ou **(.fbx)** au lieu d'**Un splat**. La conversion se termine alors par le maillage et sa
 texture, une à trois minutes de plus.
 
 - **Réglages…** ouvre [les réglages de l'objet](export.md#maillage).

@@ -25,7 +25,7 @@ Start with **Low**: if the scene is good, you can then [add detail](#add-detail)
 
 ## A 3D object directly { #object }
 
-Under **What it gives**, choose **A 3D object (.obj)** or **(.fbx)** instead of **A splat**. The conversion then ends with the mesh and its texture, one to
+Under **Convert to**, choose **A 3D object (.obj)** or **(.fbx)** instead of **A splat**. The conversion then ends with the mesh and its texture, one to
 three minutes more.
 
 - **Settings…** opens [the settings of the object](export.md#mesh).

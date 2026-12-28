@@ -11,7 +11,7 @@ A 3D object is a surface made of faces, with a texture: it is what Blender, Unre
 ## Make one
 
 - From an open splat: **Export…**, then `.obj` or `.fbx`. [The settings](export.md#mesh).
-- Straight from a video: in the **Sources** tab, under **What it gives**. [Convert](convert.md#object).
+- Straight from a video: in the **Sources** tab, under **Convert to**. [Convert](convert.md#object).
 
 ## Look at it
 
