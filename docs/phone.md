@@ -15,6 +15,11 @@ stay the same for the whole film.
 
 ## Film { #film }
 
+<div class="phone-shots" markdown>
+![The brightness chosen with a finger, then locked](images/phone-light.jpg)
+![While filming, the time at the top of the screen](images/phone-film.jpg)
+</div>
+
 1. Before filming, choose the zoom: it is then locked, because changing it would distort the scene.
 2. Choose the brightness: **touch the picture** where the light must be right, slide up to brighten or down to darken, then let go. A
    padlock shows that the brightness and the colours are locked. What you see is what will be filmed.
@@ -25,6 +30,10 @@ Touch the picture again to choose another brightness. Touch the padlock to go ba
 slowly, and only when the light really changes.
 
 ## Take photos { #photos }
+
+<div class="phone-shots" markdown>
+![A series of photos, with the Stop button on the right](images/phone-photos.jpg)
+</div>
 
 A photo is sharper than a picture taken from a film, which is useful for a small object or for a detail.
 
@@ -41,11 +50,17 @@ give a single splat.
 
 ## Send to the PC { #send }
 
+<div class="phone-shots" markdown>
+![The list of recordings](images/phone-list.jpg)
+![The menu of a recording](images/phone-share.jpg)
+</div>
+
 1. Open **Recordings** and touch what you want to send.
 2. Choose **Save the packet to Downloads** or **Share the packet for the computer**.
 3. Copy the `.zip` to the PC and drop it into the [Sources](convert.md) tab, without unpacking it.
 
-- **Rename** gives a name to a recording, and the splat will have the same name.
-- **A long press** lets you choose several recordings, to share or delete them together.
+**Rename** gives a name to a recording, and the splat will have the same name.
+
+**A long press** lets you choose several recordings, to share or delete them together.
 
 Nothing leaves the phone unless you send it yourself: see the [privacy policy](privacy.md).

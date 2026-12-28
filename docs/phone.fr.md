@@ -15,6 +15,11 @@ restent les mêmes pendant tout le film.
 
 ## Filmer { #filmer }
 
+<div class="phone-shots" markdown>
+![La luminosité choisie au doigt, puis bloquée](images/phone-light.jpg)
+![Pendant le film, le temps en haut de l'écran](images/phone-film.jpg)
+</div>
+
 1. Avant de filmer, choisissez le zoom : il est ensuite bloqué, car le changer déformerait la scène.
 2. Choisissez la luminosité : **touchez l'image** là où la lumière doit être bonne, glissez vers le haut pour éclaircir ou vers le bas pour
    assombrir, puis relâchez. Un cadenas montre que la luminosité et les couleurs sont bloquées. Ce que vous voyez est ce qui sera filmé.
@@ -25,6 +30,10 @@ Touchez à nouveau l'image pour choisir une autre luminosité. Touchez le cadena
 toute seule, doucement, et seulement quand la lumière change vraiment.
 
 ## Prendre des photos { #photos }
+
+<div class="phone-shots" markdown>
+![Une série de photos, avec le bouton Arrêter à droite](images/phone-photos.jpg)
+</div>
 
 Une photo est plus nette qu'une image tirée d'un film, ce qui est utile pour un petit objet ou pour un détail.
 
@@ -41,11 +50,17 @@ même paquet et donnent un seul splat.
 
 ## Envoyer au PC { #envoyer }
 
+<div class="phone-shots" markdown>
+![La liste des enregistrements](images/phone-list.jpg)
+![Le menu d'un enregistrement](images/phone-share.jpg)
+</div>
+
 1. Ouvrez **Enregistrements** et touchez ce que vous voulez envoyer.
 2. Choisissez **Enregistrer le paquet dans Téléchargements** ou **Partager le paquet pour l'ordinateur**.
 3. Copiez le `.zip` sur le PC et déposez-le dans l'onglet [Sources](convert.md), sans le décompresser.
 
-- **Renommer** donne un nom à un enregistrement, et le splat portera le même nom.
-- **Un appui long** permet de choisir plusieurs enregistrements, pour les partager ou les supprimer ensemble.
+**Renommer** donne un nom à un enregistrement, et le splat portera le même nom.
+
+**Un appui long** permet de choisir plusieurs enregistrements, pour les partager ou les supprimer ensemble.
 
 Rien ne sort du téléphone si vous ne l'envoyez pas vous-même : voir la [politique de confidentialité](privacy.md).
