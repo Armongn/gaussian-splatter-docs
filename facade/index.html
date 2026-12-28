@@ -1500,28 +1500,45 @@
 <p class="admonition-title">DEV version</p>
 <p>What this page describes only exists in the DEV version of easySplat for now: it is not in the download.</p>
 </div>
-<p><img alt="The façade with its texture" src="../images/dev-facade-texture.jpg" /></p>
-<p>A splat of a building can become a clean 3D object: flat walls, sharp edges, panes set back. This is the base you need for video mapping, or to
-work on the building in a 3D program.</p>
+<p><img alt="An exported façade, with its texture" src="../images/dev-facade-angle.jpg" /></p>
+<p>A splat of a building can become a clean 3D object, with flat walls, sharp edges and panes set back. This is the base you need for video
+mapping, or to work on the building in a 3D program.</p>
 <h2 id="what-it-changes">What it changes<a class="headerlink" href="#what-it-changes" title="Permanent link">&para;</a></h2>
-<p>Without the <strong>Façade</strong> box, the mesh follows every bump of the splat: the wall is wavy, glass and ivy make holes.</p>
-<p><img alt="Without the Façade box: a wavy wall, windows with holes" src="../images/dev-facade-before.jpg" /></p>
-<p>With it, the wall is flat, and each window or door is a rectangle set back.</p>
-<p><img alt="With the Façade box: a flat wall, ten clean openings" src="../images/dev-facade-after.jpg" /></p>
+<p>Without the <strong>Façade</strong> box, the mesh follows every bump of the splat: the wall is wavy, and panes and plants make holes in it.
+With it, the wall is flat, and each window or door is a rectangle set back. Both objects stay in exactly the same place.</p>
+<p>Drag the line to compare:</p>
+<div class="compare" style="--at: 50%">
+  <img src="../images/dev-facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
+  <img src="../images/dev-facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
+  <span class="compare-left">Without</span>
+  <span class="compare-right">With</span>
+  <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
+</div>
+
+<p>The mesh follows the wall: regular squares, and a straight edge around each window.</p>
+<div class="compare" style="--at: 45%">
+  <img src="../images/dev-facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
+  <img src="../images/dev-facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
+  <span class="compare-left">Without</span>
+  <span class="compare-right">With</span>
+  <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Compare the mesh without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
+</div>
+
 <h2 id="film-the-building">Film the building<a class="headerlink" href="#film-the-building" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Walk along the façade, facing it, then come back by both corners. A wall seen from one place only stays soft.</li>
-<li>Keep a large part of the picture already seen: move slowly, and do not turn on the spot.</li>
-<li>A cloudy sky is better than sunshine: no hard shadow in the texture, fewer reflections in the panes.</li>
-<li>What the camera did not see, like the top of the roof from the ground, will not be clean.</li>
+<li>Walk along the façade, facing it, then film it at an angle from each of its two corners. A wall seen from one place only stays soft.</li>
+<li>Always keep in the picture a large part of what was already in it: move slowly, and do not turn on the spot.</li>
+<li>A cloudy sky is better than sunshine: there are no hard shadows in the texture, and fewer reflections in the panes.</li>
+<li>What the camera did not see, such as the top of the roof when you film from the ground, will not be clean.</li>
 </ul>
-<p>The rest is the same as for any splat: <a href="../film/">Film well</a>.</p>
+<p>The rest is the same as for any splat: see <a href="../film/">Film well</a>.</p>
 <h2 id="prepare-the-splat">Prepare the splat<a class="headerlink" href="#prepare-the-splat" title="Permanent link">&para;</a></h2>
 <ol>
 <li><a href="../convert/">Convert</a> the video.</li>
-<li>Put it upright: <a href="../measure/#put-it-upright-and-in-place"><strong>Put upright</strong></a>, or <strong>Align the ground or a wall</strong> with three points of the wall.</li>
+<li>Put the scene upright: use <a href="../measure/#put-it-upright-and-in-place"><strong>Put upright</strong></a>, or <strong>Align the ground or a wall</strong> with three points
+   of the wall.</li>
 <li>Give it <a href="../measure/#set-the-real-size">its real size</a>: the height of a door is enough.</li>
-<li>Keep only the building: place <a href="../view/#inside">a box</a> around it, press <strong>Outside</strong>, then <span class="keys"><kbd class="key-delete">Del</kbd></span>. Cut the trees and the bushes that touch it.</li>
+<li>Keep only the building: place <a href="../view/#inside">a box</a> around it, press <strong>Outside</strong>, then <span class="keys"><kbd class="key-delete">Del</kbd></span>. Cut away the trees and the bushes that touch it.</li>
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Your whole splat stays</p>
@@ -1563,13 +1580,16 @@ work on the building in a 3D program.</p>
 </tr>
 </tbody>
 </table>
-<p>The whole façade is one straight picture in the texture, windows included: easy to retouch in a picture editor.</p>
+<p>In the texture, the whole façade is a single straight picture, windows included, which makes it easy to retouch in a picture editor.</p>
+<p><img alt="The façade from the front, with its texture: walls, shutters and windows in a single picture" src="../images/dev-facade-texture.jpg" /></p>
 <h2 id="what-is-left-to-do-by-hand">What is left to do by hand<a class="headerlink" href="#what-is-left-to-do-by-hand" title="Permanent link">&para;</a></h2>
-<p><img alt="The same façade, from the side" src="../images/dev-facade-side.jpg" /></p>
+<p><img alt="The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers" src="../images/dev-facade-side.jpg" /></p>
 <ul>
-<li><strong>The roof and the dormers</strong> are stretched where the camera did not see them.</li>
-<li><strong>The foot of the wall</strong>, hidden by grass or plants, keeps pieces to erase.</li>
-<li><strong>A curved façade</strong>, or one with a deep relief, is not recognised. The export says so, and makes the usual mesh.</li>
+<li><strong>What stands out from the wall</strong>, such as the gutter, plants or a flower pot, becomes separate pieces in front of it. Draw around them with
+  <a href="../objects/">a selection tool</a>, then press <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
+<li><strong>A hole</strong> can stay where a plant hid the wall completely.</li>
+<li><strong>The roof</strong> is flat, and its outline stops where the camera no longer saw it. The sides of the dormers stay rough.</li>
+<li><strong>A curved façade</strong>, or one with a deep relief, is not recognised. The export tells you so, and makes the usual mesh instead.</li>
 </ul>
 
 

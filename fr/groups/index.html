@@ -777,7 +777,7 @@
   <a href="#entier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sélectionner une chose entière
+        Sélectionner un objet entier
       
     </span>
   </a>
@@ -1441,7 +1441,7 @@
   <a href="#entier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sélectionner une chose entière
+        Sélectionner un objet entier
       
     </span>
   </a>
@@ -1489,15 +1489,15 @@
 
 <h1 id="groupes">Groupes<a class="headerlink" href="#groupes" title="Permanent link">&para;</a></h1>
 <p><img alt="Les groupes d'un splat, à droite de la vue" class="pc-shot" src="../images/groups.png" /></p>
-<p>Un groupe réunit les points d'une même chose : une porte, un arbre, un meuble. Il se cache, se déplace et s'exporte à part.</p>
+<p>Un groupe réunit les points d'un même élément, comme une porte, un arbre ou un meuble. Vous pouvez le cacher, le déplacer et l'exporter à part.</p>
 <h2 id="faire-un-groupe">Faire un groupe<a class="headerlink" href="#faire-un-groupe" title="Permanent link">&para;</a></h2>
 <ol>
-<li><a href="../view/#selectionner-et-effacer">Sélectionnez les points</a>, ou <a href="#entier">toute une chose d'un seul clic</a>.</li>
+<li><a href="../view/#selectionner-et-effacer">Sélectionnez les points</a>, ou <a href="#entier">un objet entier d'un seul clic</a>.</li>
 <li>Appuyez sur <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-g">G</kbd></span>. La liste des groupes s'ouvre à droite.</li>
 </ol>
-<p>Un point est dans un seul groupe. Tous ceux qui n'en ont pas sont dans <strong>Le reste</strong>.</p>
+<p>Un point ne peut être que dans un seul groupe. Les points qui ne sont dans aucun groupe sont dans <strong>Le reste</strong>.</p>
 <ul>
-<li><strong>Un clic</strong> sur un groupe sélectionne ses points. <span class="keys"><kbd class="key-shift">Shift</kbd></span> en ajoute un autre, <span class="keys"><kbd class="key-control">Ctrl</kbd></span> le retire.</li>
+<li><strong>Un clic</strong> sur un groupe sélectionne ses points. <span class="keys"><kbd class="key-shift">Shift</kbd></span> ajoute un autre groupe, et <span class="keys"><kbd class="key-control">Ctrl</kbd></span> le retire.</li>
 <li><strong>L'œil</strong> le cache. Avec <span class="keys"><kbd class="key-alt">Alt</kbd></span>, il cache tout le reste.</li>
 </ul>
 <p>Ce qui est caché n'est ni sélectionné, ni effacé, ni exporté avec le reste.</p>
@@ -1528,38 +1528,41 @@
 </tr>
 <tr>
 <td><strong>Enregistrer comme un splat à part…</strong></td>
-<td>Un nouveau splat, avec ce groupe seul</td>
+<td>Fait un nouveau splat avec ce groupe seul</td>
 </tr>
 <tr>
 <td><strong>Exporter…</strong></td>
-<td><a href="../export/">Un fichier</a>, avec ce groupe seul</td>
+<td>Écrit <a href="../export/">un fichier</a> avec ce groupe seul</td>
 </tr>
 <tr>
 <td><strong>Fusionner les groupes sélectionnés</strong></td>
-<td>Un seul groupe, au nom du premier</td>
+<td>En fait un seul groupe, qui porte le nom du premier</td>
 </tr>
 <tr>
 <td><strong>Défaire le groupe</strong></td>
-<td>Ses points restent. Aussi avec <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-g">G</kbd></span></td>
+<td>Supprime le groupe mais garde ses points. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-g">G</kbd></span> fait la même chose</td>
 </tr>
 </tbody>
 </table>
-<h2 id="entier">Sélectionner une chose entière<a class="headerlink" href="#entier" title="Permanent link">&para;</a></h2>
-<p><img alt="Une chose sélectionnée d'un clic" src="../images/whole.png" /></p>
+<h2 id="entier">Sélectionner un objet entier<a class="headerlink" href="#entier" title="Permanent link">&para;</a></h2>
+<p><img alt="Un objet sélectionné d'un clic" src="../images/whole.png" /></p>
 <ol>
 <li>Appuyez sur <strong>Objet entier</strong>, dans le groupe <strong>Nettoyage</strong> de la barre du bas.</li>
-<li>Cliquez sur un arbre, une maison, quelqu'un. La vue en fait le tour, puis la chose devient jaune.</li>
-<li>Trop ou pas assez ? <strong>Partie</strong>, <strong>Objet</strong> et <strong>Ensemble</strong> changent ce qui est pris. <span class="keys"><kbd class="key-shift">Shift</kbd></span> + clic ajoute une autre chose, <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + clic la retire.</li>
+<li>Cliquez sur un arbre, une maison ou quelqu'un. La vue en fait le tour, puis l'objet devient jaune.</li>
+<li>Si la sélection en prend trop, ou pas assez, changez-la avec <strong>Partie</strong>, <strong>Objet</strong> et <strong>Ensemble</strong>. <span class="keys"><kbd class="key-shift">Shift</kbd></span> + clic ajoute un autre
+   objet, et <span class="keys"><kbd class="key-control">Ctrl</kbd></span> + clic le retire.</li>
 <li>Appuyez sur <strong>Créer un groupe</strong>.</li>
 </ol>
 <h2 id="transformations">Déplacer, tourner, agrandir<a class="headerlink" href="#transformations" title="Permanent link">&para;</a></h2>
-<p>Sélectionnez un groupe, puis <span class="keys"><kbd class="key-t">T</kbd></span>, <span class="keys"><kbd class="key-r">R</kbd></span> ou <span class="keys"><kbd class="key-s">S</kbd></span>. Sans rien de sélectionné, toute la scène bouge.</p>
-<p>Sous son nom, la liste montre alors sa position, sa rotation et sa taille. Changez un nombre, ou effacez-le avec la croix : le groupe revient.</p>
-<p><strong>Modifier &gt; Appliquer les transformations…</strong> fait de la place d'aujourd'hui le nouveau départ : les nombres reviennent à zéro et rien ne bouge. La
-même fenêtre peut supprimer pour de bon les points effacés, pour un splat plus léger.</p>
+<p>Sélectionnez un groupe, puis appuyez sur <span class="keys"><kbd class="key-t">T</kbd></span>, <span class="keys"><kbd class="key-r">R</kbd></span> ou <span class="keys"><kbd class="key-s">S</kbd></span>. Si rien n'est sélectionné, toute la scène bouge.</p>
+<p>La liste montre alors la position, la rotation et la taille du groupe sous son nom. Vous pouvez changer un nombre, ou l'effacer avec la
+croix pour remettre le groupe comme il était.</p>
+<p><strong>Modifier &gt; Appliquer les transformations…</strong> fait du placement actuel le nouveau point de départ : les nombres reviennent à zéro et rien ne
+bouge. Dans la même fenêtre, vous pouvez aussi supprimer pour de bon les points effacés, ce qui rend le splat plus léger.</p>
 <h2 id="importer">Ajouter un autre splat<a class="headerlink" href="#importer" title="Permanent link">&para;</a></h2>
-<p><strong>Importer un splat…</strong>, en haut de la liste ou d'un clic droit dans la vue, fait d'un autre splat un groupe de celui-ci. Un splat de la même scène arrive à sa place ; un
-autre, au milieu de la vue. Placez-le avec <span class="keys"><kbd class="key-t">T</kbd></span>, <span class="keys"><kbd class="key-r">R</kbd></span> et <span class="keys"><kbd class="key-s">S</kbd></span>. Son fichier ne change pas.</p>
+<p><strong>Importer un splat…</strong>, en haut de la liste ou d'un clic droit dans la vue, ajoute un autre splat à celui-ci, sous la forme d'un groupe. Un
+splat de la même scène arrive à sa place, et tout autre splat au milieu de la vue. Vous pouvez ensuite le placer avec <span class="keys"><kbd class="key-t">T</kbd></span>, <span class="keys"><kbd class="key-r">R</kbd></span> et <span class="keys"><kbd class="key-s">S</kbd></span>.
+Le fichier importé ne change pas.</p>
 
 
 

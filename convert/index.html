@@ -1682,9 +1682,9 @@
 <li>Drop videos, photos or a folder into the frame on the left.</li>
 <li>Tick what you want to convert.</li>
 <li>Choose <strong>Low</strong>, <strong>Medium</strong> or <strong>High</strong>. The expected time is written under each.</li>
-<li>Press <strong>Convert</strong>. The <strong>Queue</strong> tab says how far it is, as a percentage.</li>
+<li>Press <strong>Convert</strong>. The <strong>Queue</strong> tab shows the progress as a percentage.</li>
 </ol>
-<p>The picture on the right, which the wheel enlarges, becomes sharper as the scene is computed.</p>
+<p>The picture on the right becomes sharper as the scene is computed. You can enlarge it with the wheel.</p>
 <table>
 <thead>
 <tr>
@@ -1695,7 +1695,7 @@
 <tbody>
 <tr>
 <td>Low</td>
-<td>Checking that the video works, in minutes</td>
+<td>Checking in a few minutes that the video works</td>
 </tr>
 <tr>
 <td>Medium</td>
@@ -1703,91 +1703,92 @@
 </tr>
 <tr>
 <td>High</td>
-<td>A large scene, or a close look</td>
+<td>A large scene, or one you will look at closely</td>
 </tr>
 </tbody>
 </table>
 <p>Start with <strong>Low</strong>: if the scene is good, you can then <a href="#add-detail">add detail</a> to it.</p>
 <h2 id="object">A 3D object directly<a class="headerlink" href="#object" title="Permanent link">&para;</a></h2>
-<p>Under <strong>Convert to</strong>, choose <strong>A 3D object (.obj)</strong> or <strong>(.fbx)</strong> instead of <strong>A splat</strong>. The conversion then ends with the mesh and its texture, one to
-three minutes more.</p>
+<p>Under <strong>Convert to</strong>, choose <strong>A 3D object (.obj)</strong> or <strong>(.fbx)</strong> instead of <strong>A splat</strong>. The conversion then ends by making the mesh and
+its texture, which takes one to three minutes more.</p>
 <ul>
 <li><strong>Settings…</strong> opens <a href="../export/#mesh">the settings of the object</a>.</li>
-<li><strong>Keep the splat too</strong>: without this box, only the object stays at the end. If it cannot be made, the splat is kept.</li>
+<li><strong>Keep the splat too</strong>: if this box is not ticked, only the object stays at the end. If the object cannot be made, the splat is kept.</li>
 </ul>
 <p>See also: <a href="../objects/">look at a 3D object and clean it</a>.</p>
 <h2 id="pause-and-resume">Pause and resume<a class="headerlink" href="#pause-and-resume" title="Permanent link">&para;</a></h2>
-<p><strong>Pause</strong> frees the graphics card and keeps everything already computed. <strong>Resume</strong> starts again from there, even
-after the application was closed.</p>
+<p><strong>Pause</strong> frees the graphics card and keeps everything already computed. <strong>Resume</strong> starts again from there, even if you closed the
+application in between.</p>
 <h2 id="stop">Stop earlier<a class="headerlink" href="#stop" title="Permanent link">&para;</a></h2>
-<p>Is the splat good enough already? <strong>Stop here and keep it</strong> ends it at once, with a short finish. A right-click on it then lets you <strong>Go on</strong> to medium or
-high quality, from where it is.</p>
+<p>If the splat is already good enough, <strong>Stop here and keep it</strong> ends the conversion at once, with a short finishing step. Later, a
+right-click on this splat lets you <strong>Go on</strong> to medium or high quality from where it stopped.</p>
 <h2 id="while">While it computes<a class="headerlink" href="#while" title="Permanent link">&para;</a></h2>
-<p>Two ways, chosen under the qualities, and changed whenever you like:</p>
+<p>There are two ways to work. You choose one under the qualities, and you can change it whenever you like:</p>
 <ul>
-<li><strong>Watch the splat being built</strong>: a picture every few seconds, and the 3D view stays open.</li>
-<li><strong>Finish as fast as possible</strong>: the whole graphics card for the computing, no picture and no 3D view before the end.</li>
+<li><strong>Watch the splat being built</strong>: you see a new picture every few seconds, and the 3D view stays open.</li>
+<li><strong>Finish as fast as possible</strong>: the whole graphics card is used for the computing, with no picture and no 3D view before the end.</li>
 </ul>
 <h2 id="queue">The queue<a class="headerlink" href="#queue" title="Permanent link">&para;</a></h2>
 <p><img alt="The Queue tab" src="../images/queue.png" /></p>
-<p>The <strong>Queue</strong> tab shows everything being computed: conversions, detail being added, exports, then what has just finished.</p>
+<p>The <strong>Queue</strong> tab shows everything being computed (conversions, detail being added, exports), then what has just finished.</p>
 <ul>
-<li>Drag a line to change the order. The cross removes it.</li>
-<li>The tab shows how far the whole queue is: <strong>62 % · 3/4</strong> means that the third conversion of four is under way.</li>
+<li>Drag a line to change the order, or click its cross to remove it.</li>
+<li>The tab itself shows the progress of the whole queue: <strong>62 % · 3/4</strong> means that the third conversion of four is under way.</li>
 <li><strong>Convert</strong>, on the line of a source, puts it before all the others.</li>
-<li><strong>Cancel the queue</strong> removes everything that waits. Nothing already computed is lost.</li>
+<li><strong>Cancel the queue</strong> removes everything that is waiting. Nothing already computed is lost.</li>
 </ul>
 <h2 id="add-detail">Add detail<a class="headerlink" href="#add-detail" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Right-click a splat in the list.</li>
 <li>Choose <strong>Add detail to the whole splat</strong>, then the quality.</li>
 </ol>
-<p>The training goes on from this splat with larger pictures: the camera positions are not computed again. The first splat
-stays in the list.</p>
-<p>If the menu says <strong>(from the start)</strong>, this splat did not keep its shots: the whole conversion is done again.</p>
-<p>Under the 3D view, a strip follows the computing. <strong>Stop</strong> frees the graphics card and keeps what is done. At the end, the new splat is shown by
-itself, seen from where you were.</p>
+<p>The training goes on from this splat with larger pictures, and the camera positions are not computed again. The first splat stays in the
+list.</p>
+<p>If the menu says <strong>(from the start)</strong>, this splat did not keep its shots, so the whole conversion is done again.</p>
+<p>Under the 3D view, a strip shows the progress. <strong>Stop</strong> frees the graphics card and keeps what is done. At the end, the new splat opens
+automatically, seen from where you were.</p>
 <h3 id="group">On one group only<a class="headerlink" href="#group" title="Permanent link">&para;</a></h3>
-<p>To make a single thing finer, such as a door. The rest of the splat does not change.</p>
+<p>You can make a single thing finer, such as a door, without changing the rest of the splat.</p>
 <ol>
 <li>Select it, with a tool or <a href="../groups/#whole">with one click</a>.</li>
-<li>Choose <strong>Edit &gt; Add detail to the selection only…</strong>. It becomes a <a href="../groups/">group</a>. For a group you already have: right-click it, <strong>Add detail to this
-   group only…</strong>.</li>
-<li>The window names the group and says how long it takes, often less than five minutes. Confirm.</li>
+<li>Choose <strong>Edit &gt; Add detail to the selection only…</strong>. The selection becomes a <a href="../groups/">group</a>. If you already have a group, right-click
+   it and choose <strong>Add detail to this group only…</strong>.</li>
+<li>The window names the group and says how long it will take, often less than five minutes. Confirm.</li>
 </ol>
-<p>The application chooses the pictures that show this thing from close by, and takes others from the video when they are too few. The group then goes back to
-its place, and <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> brings the old one back.</p>
+<p>The application chooses the pictures that show this thing from close up, and takes more from the video when there are too few. The new
+version of the group then takes the place of the old one, which <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> brings back.</p>
 <h3 id="part">On one part of the film<a class="headerlink" href="#part" title="Permanent link">&para;</a></h3>
 <p><img alt="A part of the film chosen on the timeline" src="../images/part.png" /></p>
 <ol>
-<li>In <strong>View and edit</strong>, press <strong>Camera</strong>: the scene is seen by the camera that filmed.</li>
-<li>Go through the film to what is not sharp enough, then press <strong>Add detail from here</strong>.</li>
-<li>Set the length of the part on the timeline. A right click adds another one.</li>
+<li>In <strong>View and edit</strong>, press <strong>Camera</strong>: you see the scene through the camera that filmed it.</li>
+<li>Go through the film until you reach what is not sharp enough, then press <strong>Add detail from here</strong>.</li>
+<li>Set the length of the part on the timeline. A right-click adds another part.</li>
 <li>Press <strong>Apply</strong>.</li>
 </ol>
-<p>Only what this part shows gets more detail: a few minutes are enough. The stripes mark the moments of the film that did not find their place
-in the scene, choose next to them. If it fails, <strong>Change…</strong> opens its settings again.</p>
+<p>Only what this part shows gets more detail, so a few minutes are enough. On the timeline, stripes mark the moments of the film that did not
+find their place in the scene: choose a part next to them. If adding the detail fails, <strong>Change…</strong> opens its settings again.</p>
 <h3 id="stay-inside-what-you-kept">Stay inside what you kept<a class="headerlink" href="#stay-inside-what-you-kept" title="Permanent link">&para;</a></h3>
-<p>If you deleted part of the splat, the window offers <strong>Stay inside what I kept</strong>, ticked beforehand. Every point then goes into what is
-left, and the background does not come back. Two ways to limit it:</p>
+<p>If you deleted part of the splat, the window offers <strong>Stay inside what I kept</strong>, which is already ticked. Every point then goes into what is
+left, and the background does not come back. There are two ways to set the limit:</p>
 <ul>
 <li><strong>The exact shape</strong>: nothing grows back where you deleted.</li>
 <li><strong>A straight box</strong>: set it in the 3D view, with <strong>Move</strong>, <strong>Rotate</strong> and <strong>Scale</strong>, then press <strong>Add the detail</strong>.</li>
 </ul>
 <h2 id="photos">One photo, or a few<a class="headerlink" href="#photos" title="Permanent link">&para;</a></h2>
-<p>A single photo gives a scene with depth, right in front of you: you can lean into it, not walk around it. Two to nine photos taken one step apart
-give more. It takes about a minute.</p>
-<p>A right-click on a set of photos lets you <strong>add pictures</strong>, even from another folder, and <strong>take some out</strong>. The files stay where they are. Then
-convert again.</p>
-<p>A photo that cannot be read, empty or damaged, is left out, and its name is shown. The others are converted.</p>
-<p>Up to 100 photos taken here and there, on different days or with different phones, are compared more closely when they do not fit together at
-first: about 5 minutes more for 40 photos. Those that still do not fit are left out, and their names are shown.</p>
-<p>To go around a subject, film it.</p>
+<p>A single photo gives a scene with depth, right in front of you: you can lean into it, but not walk around it. Two to nine photos taken one
+step apart give more. The computing takes about a minute.</p>
+<p>A right-click on a set of photos lets you <strong>add pictures</strong>, even from another folder, and <strong>take some out</strong>. The files stay where they are.
+Then convert the set again.</p>
+<p>A photo that cannot be read, because it is empty or damaged, is left out and its name is shown. The others are converted.</p>
+<p>Photos taken here and there, on different days or with different phones, do not always fit together at first. For sets of up to 100 photos,
+the application then compares them more closely, which takes about 5 minutes more for 40 photos. Those that still do not fit are left out,
+and their names are shown.</p>
+<p>If you want to go all around a subject, film it instead.</p>
 <h2 id="sky">The sky<a class="headerlink" href="#sky" title="Permanent link">&para;</a></h2>
-<p>In a scene filmed outside, the sky is laid far behind, instead of floating as a haze around the subject. <strong>Advanced settings &gt; Lay the sky far
-behind the scene</strong> turns this off.</p>
+<p>In a scene filmed outside, the sky is laid far behind, instead of floating as a haze around the subject. If you do not want this, untick
+<strong>Advanced settings &gt; Lay the sky far behind the scene</strong>.</p>
 <h2 id="remove">Remove from the list<a class="headerlink" href="#remove" title="Permanent link">&para;</a></h2>
-<p>Right-click a splat, <strong>Remove from the list</strong>: it is no longer shown, but its files stay. <strong>File &gt; Put back in the list</strong> brings it back.</p>
+<p>Right-click a splat and choose <strong>Remove from the list</strong>. It is no longer shown, but its files stay. <strong>File &gt; Back in the list</strong> brings it back.</p>
 <h2 id="files-accepted">Files accepted<a class="headerlink" href="#files-accepted" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Videos: <code>.mp4</code>, <code>.mov</code>, <code>.m4v</code>, <code>.mkv</code>, <code>.avi</code>, <code>.webm</code>, <code>.mts</code>, <code>.m2ts</code>, <code>.insv</code>, <code>.wmv</code>, <code>.3gp</code>.</li>

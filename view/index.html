@@ -1568,8 +1568,8 @@
 <h1 id="view-and-edit">View and edit<a class="headerlink" href="#view-and-edit" title="Permanent link">&para;</a></h1>
 <p><img alt="The View and edit tab" class="pc-shot" src="../images/view.png" /></p>
 <p>Fly around the scene, select what is in the way and delete it. The bar at the bottom holds the tools, in four groups: history, selection,
-placement, cleaning. On the left, the list shows a small picture of each splat. In a narrow window, the buttons at the top keep only their
-drawing: leave the pointer on one to read what it does.</p>
+placement and cleaning. On the left, the list shows a small picture of each splat. In a narrow window, the buttons at the top show only
+their icon. Leave the pointer on one to read what it does.</p>
 <h2 id="move-around">Move around<a class="headerlink" href="#move-around" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1602,7 +1602,8 @@ drawing: leave the pointer on one to read what it does.</p>
 </tbody>
 </table>
 <p><strong>Orthographic</strong> removes the perspective, so that lengths can be compared. It stays on when you turn.</p>
-<p>The numeric keypad works as in Blender: 1 from the front, 3 from the side, 7 from above, 5 for the perspective. <a href="../shortcuts/">The whole list</a>.</p>
+<p>The numeric keypad works as in Blender: 1 shows the scene from the front, 3 from the side and 7 from above, and 5 turns the perspective on
+or off. See <a href="../shortcuts/">the whole list</a>.</p>
 <p>A splat opens on the part that was filmed the most. <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> comes back to that view. As long as the application stays open, each scene comes
 back as you left it.</p>
 <h2 id="display">Change the display<a class="headerlink" href="#display" title="Permanent link">&para;</a></h2>
@@ -1633,16 +1634,16 @@ back as you left it.</p>
 </tr>
 </tbody>
 </table>
-<p><strong>Size</strong> makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it. <strong>Harmonics</strong> goes
-from 0, the plain colour, to 3, every reflection. None of this changes the exported file.</p>
+<p><strong>Size</strong> makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it.
+<strong>Harmonics</strong> goes from 0, which shows the plain colour, to 3, which shows every reflection. None of this changes the exported file.</p>
 <h2 id="four-views">Four views<a class="headerlink" href="#four-views" title="Permanent link">&para;</a></h2>
 <p><img alt="Top, perspective, front and side at once" src="../images/four.png" /></p>
-<p><strong>4 views</strong>, or <span class="keys"><kbd class="key-q">Q</kbd></span>, shows the scene from the top, in perspective, from the front and from the side. The four move together,
-each with its own grid. Every tool works in the view under the pointer: handy to select what floats without touching the subject.</p>
+<p><strong>4 views</strong>, or <span class="keys"><kbd class="key-q">Q</kbd></span>, shows the scene from the top, in perspective, from the front and from the side. The four move together, each with its
+own grid. Every tool works in the view under the pointer, which is handy for selecting what floats without touching the subject.</p>
 <h2 id="film">See the film again<a class="headerlink" href="#film" title="Permanent link">&para;</a></h2>
 <p><strong>Camera</strong>, or numpad 0, shows the scene as the camera filmed it. <span class="keys"><kbd class="key-space">Space</kbd></span> plays and pauses.</p>
 <ul>
-<li>The wheel, on the timeline, enlarges it where the pointer is. A double-click shows the whole film again.</li>
+<li>On the timeline, the wheel zooms in where the pointer is. A double-click shows the whole film again.</li>
 <li><strong>−1</strong> and <strong>+1</strong>, or the <span class="keys"><kbd class="key-arrow-left">Left</kbd></span> and <span class="keys"><kbd class="key-arrow-right">Right</kbd></span> arrows, move by one picture.</li>
 <li><strong>Add detail from here</strong> makes <a href="../convert/#part">one part of the film</a> sharper.</li>
 </ul>
@@ -1653,36 +1654,37 @@ each with its own grid. Every tool works in the view under the pointer: handy to
 <li>Press <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
 </ol>
 <p>The <strong>Selection mode</strong> group, beside the tools, says what the next selection does: replace the one before, add to it, or remove from it.
-<span class="keys"><kbd class="key-shift">Shift</kbd></span> adds and <span class="keys"><kbd class="key-control">Ctrl</kbd></span> removes, just for one time. The last button also selects what is hidden behind.</p>
+<span class="keys"><kbd class="key-shift">Shift</kbd></span> adds and <span class="keys"><kbd class="key-control">Ctrl</kbd></span> removes, just for one selection. With the last button, what is hidden behind is selected too.</p>
 <ul>
-<li><strong>The eyedropper</strong> chooses a colour. <strong>Distance from the colour</strong> says how far: at 0, only the exact colour; higher, those close to it.</li>
+<li><strong>The eyedropper</strong> chooses a colour. <strong>Distance from the colour</strong> says how far to go from it: at 0, only the exact colour is taken, and
+  higher up, the colours close to it are taken too.</li>
 <li><strong>Whole thing</strong> takes <a href="../groups/#whole">a tree, a house or somebody</a> with one click.</li>
-<li><span class="keys"><kbd class="key-h">H</kbd></span> hides the selection, <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-h">H</kbd></span> shows everything again.</li>
+<li><span class="keys"><kbd class="key-h">H</kbd></span> hides the selection, and <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-h">H</kbd></span> shows everything again.</li>
 </ul>
-<p>A selection can become a <a href="../groups/">group</a>: <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-g">G</kbd></span>.</p>
+<p>To turn a selection into a <a href="../groups/">group</a>, press <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-g">G</kbd></span>.</p>
 <p><strong>Right-click in the view</strong>, without moving the mouse:</p>
 <ul>
 <li><strong>Export the selection…</strong> writes <a href="../export/">a file</a> with these points only. The splat does not change.</li>
 <li><strong>Import a splat…</strong> adds <a href="../groups/#import">another splat</a> to this one.</li>
 </ul>
-<p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> brings the points back. <strong>Edit &gt; Bring back every deleted point</strong> brings them all back, even much later.</p>
+<p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> brings back the points you have just deleted. <strong>Edit &gt; Bring back every deleted point</strong> brings them all back, even much later.</p>
 <h3 id="inside">With a box or a sphere<a class="headerlink" href="#inside" title="Permanent link">&para;</a></h3>
 <p><img alt="A box around the subject, with the outside chosen" src="../images/inside.png" /></p>
-<p>Best to keep a subject and remove everything around it.</p>
+<p>This is the best way to keep a subject and remove everything around it.</p>
 <ol>
 <li>Choose <strong>Box</strong> or <strong>Sphere</strong> in the bar at the bottom.</li>
-<li>Place it with <span class="keys"><kbd class="key-t">T</kbd></span> to move, <span class="keys"><kbd class="key-r">R</kbd></span> to rotate the box, <span class="keys"><kbd class="key-s">S</kbd></span> to change its size. The numbers can be <a href="../shortcuts/#numbers">typed or dragged</a>.</li>
-<li>Press <strong>Inside</strong> or <strong>Outside</strong>. The points of that side are selected, and turn yellow. If you move the box, the selection follows.</li>
+<li>Place it: <span class="keys"><kbd class="key-t">T</kbd></span> moves it, <span class="keys"><kbd class="key-r">R</kbd></span> rotates the box and <span class="keys"><kbd class="key-s">S</kbd></span> changes its size. You can also <a href="../shortcuts/#numbers">type or drag the numbers</a>.</li>
+<li>Press <strong>Inside</strong> or <strong>Outside</strong>. The points on that side are selected and turn yellow. If you move the box, the selection follows.</li>
 <li>Press <strong>Delete</strong> or <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
 </ol>
-<p>To select with several boxes, choose <strong>add</strong> in the <strong>Selection mode</strong> group, then press <strong>Inside</strong> at each place.</p>
+<p>To select with several boxes, choose <strong>add</strong> in the <strong>Selection mode</strong> group, then press <strong>Inside</strong> at each place you put the box.</p>
 <h2 id="the-picture-in-the-list">The picture in the list<a class="headerlink" href="#the-picture-in-the-list" title="Permanent link">&para;</a></h2>
-<p>Each splat gets a small picture the first time it is opened. To choose it: <strong>Thumbnail</strong>, frame the view in the square, then
-<strong>Take the picture</strong>.</p>
+<p>Each splat gets a small picture the first time it is opened. To choose it yourself, press <strong>Thumbnail</strong>, frame the view in the square, then
+press <strong>Take the picture</strong>.</p>
 <h2 id="your-work-is-kept">Your work is kept<a class="headerlink" href="#your-work-is-kept" title="Permanent link">&para;</a></h2>
 <p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> saves the project next to the splat, in a <code>.gsproj</code> file. The original splat is never changed. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-s">S</kbd></span> saves a copy under
 another name.</p>
-<p>A deleted splat goes to the Windows recycle bin. <strong>File &gt; Show the recycle bin</strong>, or <span class="keys"><kbd class="key-f8">F8</kbd></span>, puts it back or deletes it for good.</p>
+<p>A deleted splat goes to the Windows recycle bin. With <strong>File &gt; Show the recycle bin</strong>, or <span class="keys"><kbd class="key-f8">F8</kbd></span>, you can put it back or delete it for good.</p>
 <p>See also: <a href="../shortcuts/">every shortcut</a>.</p>
 
 

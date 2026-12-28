@@ -1470,18 +1470,19 @@
 <p>A 3D object is a surface made of faces, with a texture: it is what Blender, Unreal and other 3D programs read.</p>
 <h2 id="make-one">Make one<a class="headerlink" href="#make-one" title="Permanent link">&para;</a></h2>
 <ul>
-<li>From an open splat: <strong>Export…</strong>, then <code>.obj</code> or <code>.fbx</code>. <a href="../export/#mesh">The settings</a>.</li>
-<li>Straight from a video: in the <strong>Sources</strong> tab, under <strong>Convert to</strong>. <a href="../convert/#object">Convert</a>.</li>
+<li>From an open splat: press <strong>Export…</strong>, then choose <code>.obj</code> or <code>.fbx</code>. See <a href="../export/#mesh">the settings</a>.</li>
+<li>Straight from a video: choose it in the <strong>Sources</strong> tab, under <strong>Convert to</strong>. See <a href="../convert/#object">Convert</a>.</li>
 </ul>
 <h2 id="look-at-it">Look at it<a class="headerlink" href="#look-at-it" title="Permanent link">&para;</a></h2>
-<p>It opens from the list, under its splat, or with <strong>File &gt; Open a splat or a 3D object…</strong>. Any <code>.obj</code> or <code>.fbx</code> will do, even made elsewhere.</p>
+<p>You can open it from the list, where it is under its splat, or with <strong>File &gt; Open a splat or a 3D object…</strong>. Any <code>.obj</code> or <code>.fbx</code> will do,
+even one made elsewhere.</p>
 <ul>
-<li><strong>What is shown</strong> goes from the object to the splat it comes from, at the same place, to compare them.</li>
+<li><strong>What is shown</strong> switches between the object and the splat it comes from, in the same place, so that you can compare them.</li>
 <li><strong>Display of the object</strong> shows its texture, its mesh, or both.</li>
 </ul>
 <h2 id="clean">Clean it<a class="headerlink" href="#clean" title="Permanent link">&para;</a></h2>
 <p><img alt="The tools of a 3D object" src="../images/object-tools.png" /></p>
-<p>The bar at the bottom changes for an object. Each tool shows the result before <strong>Apply</strong>, and <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> goes back.</p>
+<p>When an object is open, the bar at the bottom has other tools. Each tool shows its result before you press <strong>Apply</strong>, and <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> goes back.</p>
 <table>
 <thead>
 <tr>
@@ -1492,11 +1493,11 @@
 <tbody>
 <tr>
 <td><strong>Small pieces</strong></td>
-<td>Erases what floats without holding to the rest</td>
+<td>Erases what floats without being attached to the rest</td>
 </tr>
 <tr>
 <td><strong>Faces kept (%)</strong></td>
-<td>Fewer faces, above all where it is flat. The texture is laid on it again</td>
+<td>Reduces the number of faces, above all where the object is flat. The texture is then laid on it again</td>
 </tr>
 <tr>
 <td><strong>Finer squares</strong></td>
@@ -1508,7 +1509,7 @@
 </tr>
 <tr>
 <td><strong>Names</strong></td>
-<td>Gives a name to a part: wall, pane, door. Other programs find it again</td>
+<td>Gives a name to a part, such as a wall, a pane or a door. Other programs find it again</td>
 </tr>
 <tr>
 <td><strong>Distance to the splat</strong></td>
@@ -1516,7 +1517,7 @@
 </tr>
 </tbody>
 </table>
-<p>A click chooses a whole flat surface. With a selection tool, draw around faces, then <span class="keys"><kbd class="key-delete">Del</kbd></span> erases them.</p>
+<p>A click chooses a whole flat surface. You can also draw around faces with a selection tool, then press <span class="keys"><kbd class="key-delete">Del</kbd></span> to erase them.</p>
 <div class="dev">
 <p><span class="dev-tag">DEV</span></p>
 <p>The DEV version has four more tools, for <a href="../facade/">façades</a>:</p>
@@ -1530,19 +1531,19 @@
 <tbody>
 <tr>
 <td><strong>Flatten</strong></td>
-<td>Walls, roofs and floors become planes</td>
+<td>Turns walls, roofs and floors into planes</td>
 </tr>
 <tr>
 <td><strong>Flatten here</strong></td>
-<td>Only the wall you click</td>
+<td>Does the same, but only to the wall you click</td>
 </tr>
 <tr>
 <td><strong>Sharp edges</strong></td>
-<td>A straight edge between two planes</td>
+<td>Makes a straight edge between two planes</td>
 </tr>
 <tr>
 <td><strong>Align the windows</strong></td>
-<td>Rectangular openings, at the same level</td>
+<td>Makes the openings rectangular and puts them at the same level</td>
 </tr>
 </tbody>
 </table>

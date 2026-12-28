@@ -1470,19 +1470,20 @@
 <p>Un objet 3D est une surface faite de facettes, avec une texture : c'est ce que lisent Blender, Unreal et les autres logiciels 3D.</p>
 <h2 id="en-faire-un">En faire un<a class="headerlink" href="#en-faire-un" title="Permanent link">&para;</a></h2>
 <ul>
-<li>D'un splat ouvert : <strong>Exporter…</strong>, puis <code>.obj</code> ou <code>.fbx</code>. <a href="../export/#maillage">Les réglages</a>.</li>
-<li>Directement d'une vidéo : dans l'onglet <strong>Sources</strong>, sous <strong>Convertir en</strong>. <a href="../convert/#objet">Convertir</a>.</li>
+<li>Depuis un splat ouvert : appuyez sur <strong>Exporter…</strong>, puis choisissez <code>.obj</code> ou <code>.fbx</code>. Voir <a href="../export/#maillage">les réglages</a>.</li>
+<li>Directement depuis une vidéo : choisissez-le dans l'onglet <strong>Sources</strong>, sous <strong>Convertir en</strong>. Voir <a href="../convert/#objet">Convertir</a>.</li>
 </ul>
 <h2 id="le-regarder">Le regarder<a class="headerlink" href="#le-regarder" title="Permanent link">&para;</a></h2>
-<p>Il s'ouvre depuis la liste, sous son splat, ou avec <strong>Fichier &gt; Ouvrir un splat ou un objet 3D…</strong>. Tous les <code>.obj</code> et <code>.fbx</code> conviennent, même faits
-ailleurs.</p>
+<p>Vous pouvez l'ouvrir depuis la liste, où il se trouve sous son splat, ou avec <strong>Fichier &gt; Ouvrir un splat ou un objet 3D…</strong>. Tous les <code>.obj</code>
+et <code>.fbx</code> conviennent, même faits ailleurs.</p>
 <ul>
-<li><strong>Ce qui est montré</strong> passe de l'objet au splat dont il vient, au même endroit, pour les comparer.</li>
+<li><strong>Ce qui est montré</strong> passe de l'objet au splat dont il vient, au même endroit, pour que vous puissiez les comparer.</li>
 <li><strong>Affichage de l'objet</strong> montre sa texture, son maillage, ou les deux.</li>
 </ul>
 <h2 id="nettoyer">Le nettoyer<a class="headerlink" href="#nettoyer" title="Permanent link">&para;</a></h2>
 <p><img alt="Les outils d'un objet 3D" src="../images/object-tools.png" /></p>
-<p>La barre du bas change pour un objet. Chaque outil montre le résultat avant <strong>Appliquer</strong>, et <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> revient en arrière.</p>
+<p>Quand un objet est ouvert, la barre du bas a d'autres outils. Chaque outil montre son résultat avant que vous appuyiez sur <strong>Appliquer</strong>, et
+<span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> revient en arrière.</p>
 <table>
 <thead>
 <tr>
@@ -1493,11 +1494,11 @@ ailleurs.</p>
 <tbody>
 <tr>
 <td><strong>Petits morceaux</strong></td>
-<td>Efface ce qui flotte sans tenir au reste</td>
+<td>Efface ce qui flotte sans être attaché au reste</td>
 </tr>
 <tr>
 <td><strong>Facettes gardées (%)</strong></td>
-<td>Moins de facettes, surtout là où c'est plat. La texture est reposée dessus</td>
+<td>Réduit le nombre de facettes, surtout là où l'objet est plat. La texture est ensuite reposée dessus</td>
 </tr>
 <tr>
 <td><strong>Carrés plus fins</strong></td>
@@ -1509,7 +1510,7 @@ ailleurs.</p>
 </tr>
 <tr>
 <td><strong>Noms</strong></td>
-<td>Donne un nom à une partie : mur, vitre, porte. Les autres logiciels la retrouvent</td>
+<td>Donne un nom à une partie, comme un mur, une vitre ou une porte. Les autres logiciels le retrouvent</td>
 </tr>
 <tr>
 <td><strong>Écart au splat</strong></td>
@@ -1517,7 +1518,8 @@ ailleurs.</p>
 </tr>
 </tbody>
 </table>
-<p>Un clic choisit une surface plate entière. Avec un outil de sélection, entourez des facettes, puis <span class="keys"><kbd class="key-delete">Del</kbd></span> les efface.</p>
+<p>Un clic choisit une surface plate entière. Vous pouvez aussi entourer des facettes avec un outil de sélection, puis appuyer sur <span class="keys"><kbd class="key-delete">Del</kbd></span> pour
+les effacer.</p>
 <div class="dev">
 <p><span class="dev-tag">DEV</span></p>
 <p>La version DEV a quatre outils de plus, pour les <a href="../facade/">façades</a> :</p>
@@ -1531,19 +1533,19 @@ ailleurs.</p>
 <tbody>
 <tr>
 <td><strong>Aplatir</strong></td>
-<td>Les murs, les toits et les sols deviennent des plans</td>
+<td>Transforme les murs, les toits et les sols en plans</td>
 </tr>
 <tr>
 <td><strong>Aplatir ici</strong></td>
-<td>Seulement le mur cliqué</td>
+<td>Fait la même chose, mais seulement sur le mur cliqué</td>
 </tr>
 <tr>
 <td><strong>Arêtes nettes</strong></td>
-<td>Une arête droite entre deux plans</td>
+<td>Fait une arête droite entre deux plans</td>
 </tr>
 <tr>
 <td><strong>Aligner les fenêtres</strong></td>
-<td>Des ouvertures rectangulaires, au même niveau</td>
+<td>Rend les ouvertures rectangulaires et les met au même niveau</td>
 </tr>
 </tbody>
 </table>

@@ -1681,10 +1681,10 @@
 <ol>
 <li>Déposez des vidéos, des photos ou un dossier dans le cadre de gauche.</li>
 <li>Cochez ce que vous voulez convertir.</li>
-<li>Choisissez <strong>Basse</strong>, <strong>Moyenne</strong> ou <strong>Haute</strong>. La durée prévue est écrite dessous.</li>
-<li>Appuyez sur <strong>Convertir</strong>. L'onglet <strong>File d'attente</strong> dit où en est le calcul, en pourcentage.</li>
+<li>Choisissez <strong>Basse</strong>, <strong>Moyenne</strong> ou <strong>Haute</strong>. La durée prévue est indiquée dessous.</li>
+<li>Appuyez sur <strong>Convertir</strong>. L'onglet <strong>File d'attente</strong> indique l'avancement en pourcentage.</li>
 </ol>
-<p>L'image de droite, que la molette agrandit, se précise à mesure que la scène se calcule.</p>
+<p>L'image de droite se précise à mesure que la scène se calcule. Vous pouvez l'agrandir avec la molette.</p>
 <table>
 <thead>
 <tr>
@@ -1703,37 +1703,38 @@
 </tr>
 <tr>
 <td>Haute</td>
-<td>Une grande scène, ou un regard de près</td>
+<td>Une grande scène, ou une scène à regarder de près</td>
 </tr>
 </tbody>
 </table>
 <p>Commencez par <strong>Basse</strong> : si la scène est bonne, vous pourrez lui <a href="#ajouter-du-detail">ajouter du détail</a>.</p>
 <h2 id="objet">Un objet 3D directement<a class="headerlink" href="#objet" title="Permanent link">&para;</a></h2>
-<p>Sous <strong>Convertir en</strong>, choisissez <strong>Un objet 3D (.obj)</strong> ou <strong>(.fbx)</strong> au lieu d'<strong>Un splat</strong>. La conversion se termine alors par le maillage et sa
-texture, une à trois minutes de plus.</p>
+<p>Sous <strong>Convertir en</strong>, choisissez <strong>Un objet 3D (.obj)</strong> ou <strong>(.fbx)</strong> au lieu d'<strong>Un splat</strong>. La conversion se termine alors par la
+fabrication du maillage et de sa texture, ce qui prend une à trois minutes de plus.</p>
 <ul>
 <li><strong>Réglages…</strong> ouvre <a href="../export/#maillage">les réglages de l'objet</a>.</li>
-<li><strong>Garder aussi le splat</strong> : sans cette case, seul l'objet reste à la fin. S'il ne peut pas être fait, le splat est gardé.</li>
+<li><strong>Garder aussi le splat</strong> : si cette case n'est pas cochée, seul l'objet reste à la fin. Si l'objet ne peut pas être fait, le splat est gardé.</li>
 </ul>
 <p>Voir aussi : <a href="../objects/">regarder et nettoyer un objet 3D</a>.</p>
 <h2 id="mettre-en-pause-et-reprendre">Mettre en pause et reprendre<a class="headerlink" href="#mettre-en-pause-et-reprendre" title="Permanent link">&para;</a></h2>
-<p><strong>Mettre en pause</strong> libère la carte graphique et garde tout ce qui est déjà calculé. <strong>Reprendre</strong> repart de là, même après avoir
-fermé l'application.</p>
+<p><strong>Mettre en pause</strong> libère la carte graphique et garde tout ce qui est déjà calculé. <strong>Reprendre</strong> repart de là, même si vous avez fermé
+l'application entre-temps.</p>
 <h2 id="arreter">Arrêter plus tôt<a class="headerlink" href="#arreter" title="Permanent link">&para;</a></h2>
-<p>Le splat est déjà assez bon ? <strong>Arrêter là et garder</strong> le termine tout de suite, avec une courte finition. Un clic droit dessus permet ensuite de
-<strong>Continuer</strong> jusqu'à la qualité moyenne ou haute, de là où il en est.</p>
+<p>Si le splat est déjà assez bon, <strong>Arrêter là et garder</strong> termine la conversion tout de suite, avec une courte finition. Plus tard, un clic
+droit sur ce splat permet de <strong>Continuer</strong> jusqu'à la qualité moyenne ou haute, à partir de là où il s'est arrêté.</p>
 <h2 id="pendant">Pendant le calcul<a class="headerlink" href="#pendant" title="Permanent link">&para;</a></h2>
-<p>Deux façons de faire, à choisir sous les qualités, et à changer quand vous voulez :</p>
+<p>Il y a deux façons de faire. Vous en choisissez une sous les qualités, et vous pouvez en changer quand vous voulez :</p>
 <ul>
-<li><strong>Voir le splat se construire</strong> : une image toutes les quelques secondes, et la vue 3D reste ouverte.</li>
-<li><strong>Finir au plus vite</strong> : toute la carte graphique pour le calcul, ni image ni vue 3D avant la fin.</li>
+<li><strong>Voir le splat se construire</strong> : une nouvelle image s'affiche toutes les quelques secondes, et la vue 3D reste ouverte.</li>
+<li><strong>Finir au plus vite</strong> : toute la carte graphique sert au calcul, sans image ni vue 3D avant la fin.</li>
 </ul>
 <h2 id="file">La file d'attente<a class="headerlink" href="#file" title="Permanent link">&para;</a></h2>
 <p><img alt="L'onglet File d'attente" src="../images/queue.png" /></p>
-<p>L'onglet <strong>File d'attente</strong> montre tout ce qui se calcule : les conversions, le détail qui s'ajoute, les exports, puis ce qui vient de finir.</p>
+<p>L'onglet <strong>File d'attente</strong> montre tout ce qui est en cours de calcul (les conversions, les ajouts de détail, les exports), puis ce qui
+vient de finir.</p>
 <ul>
-<li>Faites glisser une ligne pour changer l'ordre. La croix la retire.</li>
-<li>L'onglet montre l'avancement de toute la file : <strong>62 % · 3/4</strong> veut dire que la troisième conversion sur quatre est en cours.</li>
+<li>Faites glisser une ligne pour changer l'ordre, ou cliquez sur sa croix pour la retirer.</li>
+<li>L'onglet lui-même montre l'avancement de toute la file : <strong>62 % · 3/4</strong> veut dire que la troisième conversion sur quatre est en cours.</li>
 <li><strong>Convertir</strong>, sur la ligne d'une source, la fait passer devant toutes les autres.</li>
 <li><strong>Annuler la file</strong> retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu.</li>
 </ul>
@@ -1742,54 +1743,54 @@ fermé l'application.</p>
 <li>Faites un clic droit sur un splat de la liste.</li>
 <li>Choisissez <strong>Ajouter du détail à tout le splat</strong>, puis la qualité.</li>
 </ol>
-<p>L'entraînement continue depuis ce splat avec des images plus grandes : les positions de caméra ne sont pas recalculées. Le
-premier splat reste dans la liste.</p>
-<p>Si le menu dit <strong>(depuis le début)</strong>, ce splat n'a pas gardé ses prises de vue : toute la conversion est refaite.</p>
-<p>Sous la vue 3D, une bande suit le calcul. <strong>Arrêter</strong> libère la carte graphique et garde ce qui est fait. À la fin, le nouveau splat s'affiche
-tout seul, vu de l'endroit où vous étiez.</p>
+<p>L'entraînement continue depuis ce splat avec des images plus grandes, et les positions de caméra ne sont pas recalculées. Le premier splat
+reste dans la liste.</p>
+<p>Si le menu dit <strong>(depuis le début)</strong>, c'est que ce splat n'a pas gardé ses prises de vue : toute la conversion est alors refaite.</p>
+<p>Sous la vue 3D, une bande montre l'avancement. <strong>Arrêter</strong> libère la carte graphique et garde ce qui est fait. À la fin, le nouveau splat
+s'ouvre automatiquement, vu de l'endroit où vous étiez.</p>
 <h3 id="groupe">Sur un groupe seulement<a class="headerlink" href="#groupe" title="Permanent link">&para;</a></h3>
-<p>Pour refaire plus finement une seule chose, comme une porte. Le reste du splat ne change pas.</p>
+<p>Vous pouvez refaire plus finement un seul élément, comme une porte, sans changer le reste du splat.</p>
 <ol>
-<li>Sélectionnez-la, avec un outil ou <a href="../groups/#entier">d'un seul clic</a>.</li>
-<li>Choisissez <strong>Modifier &gt; Ajouter du détail à la sélection seulement…</strong>. Elle devient un <a href="../groups/">groupe</a>. Pour un groupe déjà fait : clic droit sur lui,
-   <strong>Ajouter du détail à ce groupe seulement…</strong>.</li>
-<li>La fenêtre nomme le groupe et dit combien de temps il faut, souvent moins de cinq minutes. Confirmez.</li>
+<li>Sélectionnez-le, avec un outil ou <a href="../groups/#entier">d'un seul clic</a>.</li>
+<li>Choisissez <strong>Modifier &gt; Ajouter du détail à la sélection seulement…</strong>. La sélection devient un <a href="../groups/">groupe</a>. Si vous avez déjà un
+   groupe, faites un clic droit dessus et choisissez <strong>Ajouter du détail à ce groupe seulement…</strong>.</li>
+<li>La fenêtre donne le nom du groupe et le temps qu'il faudra, souvent moins de cinq minutes. Confirmez.</li>
 </ol>
-<p>L'application choisit les images qui montrent cette chose de près, et en reprend d'autres dans la vidéo s'il en manque. Le groupe retrouve ensuite sa
-place, et <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> remet l'ancien.</p>
+<p>L'application choisit les images qui montrent cet élément de près, et en reprend d'autres dans la vidéo s'il n'y en a pas assez. La nouvelle
+version du groupe prend ensuite la place de l'ancienne, que <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> permet de retrouver.</p>
 <h3 id="passage">Sur un passage du film<a class="headerlink" href="#passage" title="Permanent link">&para;</a></h3>
 <p><img alt="Un passage du film choisi sur la ligne de temps" src="../images/part.png" /></p>
 <ol>
-<li>Dans <strong>Voir et modifier</strong>, appuyez sur <strong>Caméra</strong> : la scène est vue par la caméra qui a filmé.</li>
-<li>Avancez dans le film jusqu'à ce qui manque de netteté, puis appuyez sur <strong>Ajouter du détail d'ici</strong>.</li>
-<li>Réglez la longueur du passage sur la ligne de temps. Un clic droit en ajoute un autre.</li>
+<li>Dans <strong>Voir et modifier</strong>, appuyez sur <strong>Caméra</strong> : vous voyez la scène à travers la caméra qui l'a filmée.</li>
+<li>Avancez dans le film jusqu'à l'endroit qui manque de netteté, puis appuyez sur <strong>Ajouter du détail d'ici</strong>.</li>
+<li>Réglez la longueur du passage sur la ligne de temps. Un clic droit ajoute un autre passage.</li>
 <li>Appuyez sur <strong>Appliquer</strong>.</li>
 </ol>
-<p>Seul ce que ce passage montre gagne du détail : quelques minutes suffisent. Les rayures marquent les moments du film qui n'ont pas trouvé leur
-place dans la scène, choisissez à côté. Si un ajout échoue, <strong>Modifier…</strong> rouvre ses réglages.</p>
+<p>Seul ce que montre ce passage gagne en détail, donc quelques minutes suffisent. Sur la ligne de temps, des rayures marquent les moments du
+film qui n'ont pas trouvé leur place dans la scène : choisissez un passage à côté. Si l'ajout échoue, <strong>Modifier…</strong> rouvre ses réglages.</p>
 <h3 id="rester-dans-ce-que-vous-avez-garde">Rester dans ce que vous avez gardé<a class="headerlink" href="#rester-dans-ce-que-vous-avez-garde" title="Permanent link">&para;</a></h3>
-<p>Si vous avez effacé une partie du splat, la fenêtre propose <strong>Rester dans ce que j'ai gardé</strong>, coché d'avance. Tous les points vont alors
-dans ce qui reste, et le fond ne revient pas. Deux façons de limiter :</p>
+<p>Si vous avez effacé une partie du splat, la fenêtre propose <strong>Rester dans ce que j'ai gardé</strong>, qui est déjà coché. Tous les points vont
+alors dans ce qui reste, et le fond ne revient pas. Il y a deux façons de fixer la limite :</p>
 <ul>
 <li><strong>La forme exacte</strong> : rien ne repousse là où vous avez effacé.</li>
 <li><strong>Une boîte droite</strong> : réglez-la dans la vue 3D, avec <strong>Déplacer</strong>, <strong>Tourner</strong> et <strong>Agrandir</strong>, puis appuyez sur <strong>Ajouter le détail</strong>.</li>
 </ul>
 <h2 id="photos">Une photo, ou quelques-unes<a class="headerlink" href="#photos" title="Permanent link">&para;</a></h2>
-<p>Une seule photo donne une scène en relief, juste devant vous : on peut s'y pencher, pas en faire le tour. De deux à neuf photos prises à un pas
-l'une de l'autre donnent davantage. Environ une minute de calcul.</p>
-<p>Un clic droit sur une suite de photos permet d'en <strong>ajouter</strong>, même d'un autre dossier, et d'en <strong>retirer</strong>. Les fichiers restent où ils sont.
-Convertissez ensuite à nouveau.</p>
-<p>Une photo illisible, vide ou abîmée, est laissée de côté, et son nom est affiché. Les autres sont converties.</p>
-<p>Jusqu'à 100 photos prises çà et là, à des jours différents ou avec plusieurs téléphones, sont comparées de plus près quand elles ne se
-raccordent pas du premier coup : environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent toujours pas sont laissées de côté, et
-leurs noms sont affichés.</p>
-<p>Pour faire le tour d'un sujet, filmez-le.</p>
+<p>Une seule photo donne une scène en relief, juste devant vous : vous pouvez vous y pencher, mais pas en faire le tour. De deux à neuf photos
+prises à un pas l'une de l'autre donnent davantage. Le calcul prend environ une minute.</p>
+<p>Un clic droit sur une suite de photos permet d'en <strong>ajouter</strong>, même depuis un autre dossier, et d'en <strong>retirer</strong>. Les fichiers restent où
+ils sont. Convertissez-les ensuite à nouveau.</p>
+<p>Une photo illisible, parce qu'elle est vide ou abîmée, est laissée de côté et son nom est affiché. Les autres sont converties.</p>
+<p>Des photos prises çà et là, à des jours différents ou avec plusieurs téléphones, ne se raccordent pas toujours du premier coup. Jusqu'à 100
+photos, l'application les compare alors de plus près, ce qui prend environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent
+toujours pas sont laissées de côté, et leurs noms sont affichés.</p>
+<p>Si vous voulez faire le tour d'un sujet, filmez-le plutôt.</p>
 <h2 id="ciel">Le ciel<a class="headerlink" href="#ciel" title="Permanent link">&para;</a></h2>
-<p>Dans une scène filmée dehors, le ciel est posé très loin derrière, au lieu de flotter en brume autour du sujet. <strong>Réglages avancés &gt; Poser le ciel
-très loin derrière la scène</strong> l'évite.</p>
+<p>Dans une scène filmée dehors, le ciel est posé très loin derrière, au lieu de flotter en brume autour du sujet. Si vous ne le voulez pas,
+décochez <strong>Réglages avancés &gt; Poser le ciel très loin derrière la scène</strong>.</p>
 <h2 id="retirer">Retirer de la liste<a class="headerlink" href="#retirer" title="Permanent link">&para;</a></h2>
-<p>Clic droit sur un splat, <strong>Retirer de la liste</strong> : il n'est plus montré, mais ses fichiers restent. <strong>Fichier &gt; Remettre dans la liste</strong> le
-ramène.</p>
+<p>Faites un clic droit sur un splat et choisissez <strong>Retirer de la liste</strong>. Il n'est plus affiché, mais ses fichiers restent. <strong>Fichier &gt;
+Remettre dans la liste</strong> le ramène.</p>
 <h2 id="fichiers-acceptes">Fichiers acceptés<a class="headerlink" href="#fichiers-acceptes" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Vidéos : <code>.mp4</code>, <code>.mov</code>, <code>.m4v</code>, <code>.mkv</code>, <code>.avi</code>, <code>.webm</code>, <code>.mts</code>, <code>.m2ts</code>, <code>.insv</code>, <code>.wmv</code>, <code>.3gp</code>.</li>
