@@ -10,7 +10,8 @@ hide:
 
 ## easySplat pour Windows
 
-De la vidéo ou des photos au splat, sur votre propre PC. Gratuit, usage professionnel compris : voir la [licence](../licence.md).
+easySplat transforme vos vidéos ou vos photos en splats, sur votre propre PC. Il est gratuit, usage professionnel compris : voir la
+[licence](../licence.md).
 
 <div class="app-dl" markdown>
 [:fontawesome-brands-windows: Télécharger l'installateur <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-setup.exe){ .md-button .md-button--primary .app-dl-win }
@@ -22,32 +23,33 @@ De la vidéo ou des photos au splat, sur votre propre PC. Gratuit, usage profess
 <p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
-- Windows 11, 64 bits, avec une carte graphique **NVIDIA** : 8 Go de mémoire ou plus conseillés.
-- **L'installateur** met easySplat dans le menu Démarrer, et sur le Bureau si vous voulez. Un plus récent le remplace et garde vos fichiers.
-- **La version portable** est un dossier à décompresser où vous voulez : rien n'est écrit ailleurs sur le PC.
+- Windows 11, 64 bits, avec une carte graphique **NVIDIA**, de préférence avec 8 Go de mémoire ou plus.
+- **L'installateur** met easySplat dans le menu Démarrer, et sur le Bureau si vous le voulez. Un installateur plus récent remplace
+  l'ancienne version et garde vos fichiers.
+- **La version portable** est un dossier que vous décompressez où vous voulez. Rien n'est écrit ailleurs sur le PC.
 
 ## L'ouvrir la première fois
 
-1. Ouvrez `easySplat-setup.exe` et appuyez sur **Installer**. Avec la version portable : clic droit sur le `.zip`, **Extraire tout**, puis ouvrez
-   `easySplat.exe`.
-2. Windows dit « Windows a protégé votre ordinateur » ? easySplat n'est pas encore signé, donc Windows ne connaît pas son éditeur : cliquez sur
-   **Informations complémentaires**, puis **Exécuter quand même**.
+1. Ouvrez `easySplat-setup.exe` et appuyez sur **Installer**. Avec la version portable, faites un clic droit sur le `.zip`, choisissez
+   **Extraire tout**, puis ouvrez `easySplat.exe`.
+2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
+   easySplat n'est pas encore signé, donc Windows ne connaît pas son éditeur.
 
-Les détails, la mise à jour et la désinstallation : [Installer](../install.md).
+Pour les détails, la mise à jour et la désinstallation, voir [Installer](../install.md).
 
-Première visite ? [Votre premier splat](../tutorials/first-splat.md).
+Première visite ? Commencez par [Votre premier splat](../tutorials/first-splat.md).
 
 ## easySplatCamera pour Android
 
-[easySplatCamera](../phone.md) filme avec les capteurs du téléphone : la scène sort à sa vraie taille.
+[easySplatCamera](../phone.md) enregistre les capteurs du téléphone pendant qu'elle filme, et la scène a ainsi sa vraie taille.
 
 **Bientôt sur Google Play.** [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs.
 
-En attendant, n'importe quel téléphone ou appareil convient. Sa [politique de confidentialité](../privacy.md).
+En attendant, n'importe quel téléphone ou appareil photo convient. L'application a aussi sa [politique de confidentialité](../privacy.md).
 
-## Les logiciels libres qu'elle contient
+## Les logiciels libres contenus dans easySplat
 
-Chacun garde sa licence, donnée sur la page [licence](../licence.md). Le code source des deux qui le demandent :
+Chacun garde sa licence, donnée sur la page [licence](../licence.md). Voici le code source des deux qui le demandent :
 
 - [LichtFeld Studio 0.4.2](https://github.com/MrNeRF/LichtFeld-Studio/tree/v0.4.2), GPL 3.0.
 - [FFmpeg 9.0.1](https://ffmpeg.org/releases/ffmpeg-9.0.1.tar.xz), GPL 3.0, [compilé par gyan.dev](https://www.gyan.dev/ffmpeg/builds/).

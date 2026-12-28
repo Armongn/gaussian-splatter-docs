@@ -5,12 +5,12 @@ icon: material/numeric-1-circle-outline
 
 # Your first splat
 
-The whole way once, in low quality: you learn quickly whether your video works.
+Go through every step once, in low quality: you will soon know whether your video works.
 
 ## 1. Film
 
-Choose something that does not move, the size of a chair or of a car. Walk around it slowly for a minute or two, and finish where you
-started. More advice: [film well](../film.md).
+Choose something that does not move, about the size of a chair or a car. Walk around it slowly for a minute or two, and finish where you
+started. For more advice, see [film well](../film.md).
 
 ## 2. Convert
 
@@ -24,12 +24,12 @@ started. More advice: [film well](../film.md).
 ## 3. Clean
 
 1. Press **Clean**, the brush at the bottom of the view.
-2. Press **Automatic**, look, then press **Apply**. See [Clean](../clean.md).
+2. Press **Automatic**, look at the result, then press **Apply**. The details are in [Clean](../clean.md).
 
 ## 4. Export
 
 1. Press **Export…** and keep `.ply`, the format most programs read.
-2. Choose the folder, then **Export**.
+2. Choose the folder, then press **Export**.
 
 ## Then
 
