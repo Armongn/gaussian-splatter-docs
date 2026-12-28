@@ -14,4 +14,4 @@ Vincent Le Moigne is available as a freelancer for **video mapping** throughout 
 <span class="other-app-go">Open its documentation</span>
 </a>
 
-© 2026 Vincent Le Moigne. The application is free to use, work included: see the [licence](licence.md).
+© 2026 Vincent Le Moigne. The application is free, professional use included: see the [licence](licence.md).

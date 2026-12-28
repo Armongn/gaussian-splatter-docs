@@ -7,8 +7,8 @@ icon: material/home-outline
 
 ![Une maison et son jardin, filmés au téléphone et affichés en splat](images/view.png){ .pc-shot }
 
-Transforme une vidéo ou un dossier de photos en une scène 3D dans laquelle on se déplace : un **gaussian splat**. Il permet ensuite de
-la nettoyer, de lui donner sa vraie taille et de l'exporter.
+easySplat transforme une vidéo ou un dossier de photos en **gaussian splat**, une scène 3D dans laquelle on se déplace. Vous pouvez ensuite
+la nettoyer, lui donner sa vraie taille et l'exporter.
 
 Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 
@@ -17,7 +17,7 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 ## Pour commencer
 
 1. [Installez l'application](install.md).
-2. [Filmez](film.md) : tournez autour du sujet, lentement.
+2. [Filmez](film.md) : tournez lentement autour du sujet.
 3. [Faites votre premier splat](tutorials/first-splat.md), de la vidéo au fichier exporté.
 
 ## Pour aller plus loin
@@ -25,8 +25,8 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 - [Convertir](convert.md) : les qualités, la file d'attente, l'ajout de détail.
 - [Voir et modifier](view.md) : se déplacer, revoir le film, les quatre vues, sélectionner.
 - [Nettoyer](clean.md) : retirer la brume et les points perdus.
-- [Groupes](groups.md) : cacher, déplacer ou exporter une seule chose.
-- [Taille et position](measure.md) : une longueur réelle, et la scène est en mètres.
+- [Groupes](groups.md) : cacher, déplacer ou exporter un seul élément de la scène.
+- [Taille et position](measure.md) : donnez une longueur réelle, et toute la scène est en mètres.
 - [Exporter](export.md) : `.ply`, `.sog`, `.spz`, `.html`, un maillage avec sa texture en `.obj` ou `.fbx`.
 - [Objets 3D](objects.md) : regarder et nettoyer un maillage.
 
