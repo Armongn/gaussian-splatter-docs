@@ -71,6 +71,15 @@
 }
 .md-typeset .headerlink { display: none; }
 
+/* Screens of the phone, side by side at the right of the steps they show. */
+.md-typeset .phone-shots { float: right; clear: right; display: flex; gap: 0.6rem; margin: 0.2em 0 1em 1.4em; }
+.md-typeset .phone-shots p { display: contents; }
+.md-typeset .phone-shots img { width: 175px; min-width: 0; height: auto; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .phone-shots { float: none; justify-content: center; margin: 0.6em 0 1.2em; }
+  .md-typeset .phone-shots img { width: 48%; max-width: 220px; }
+}
+
 /* The download button. */
 .md-typeset .app-dl { margin: 1.2em 0 1.6em; }
 .md-typeset .md-button--primary { background: var(--gs); border-color: var(--gs); color: var(--gs-ink); }
