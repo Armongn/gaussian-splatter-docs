@@ -17,6 +17,7 @@ icon: material/keyboard-outline
 | ++period++ or ++f++ | Get close to the selection and orbit around it |
 | ++shift+f++ | Reset the view |
 | ++g++ | Show or hide the grid |
+| ++shift+1++ to ++shift+5++ | Show as [splats, points, lines, outlines or depth](view.md#display) |
 | ++q++ | Four views, or only the one under the pointer |
 | ++tab++ | Show or fold the list of splats |
 

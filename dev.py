@@ -17,7 +17,9 @@ from pathlib import Path
 PASSAGE = re.compile(r"^<!-- dev -->[ \t]*\n(.*?)^<!-- /dev -->[ \t]*\n?", re.M | re.S)
 TAG = '<span class="dev-tag">DEV</span>'
 NOTE = {"en": '!!! dev "DEV version"\n    What this page describes only exists in the DEV version of easySplat for now: it is not in the download.\n\n',
-        "fr": '!!! dev "Version DEV"\n    Ce que décrit cette page n\'existe pour le moment que dans la version DEV d\'easySplat : ce n\'est pas dans le téléchargement.\n\n'}
+        "fr": '!!! dev "Version DEV"\n    Ce que décrit cette page n\'existe pour le moment que dans la version DEV d\'easySplat : ce n\'est pas dans le téléchargement.\n\n',
+        "es": '!!! dev "Versión DEV"\n    Por ahora, lo que describe esta página solo existe en la versión DEV de easySplat: no está en la descarga.\n\n',
+        "ja": '!!! dev "DEV 版"\n    このページの内容は、今のところ easySplat の DEV 版だけのものです。ダウンロード版には入っていません。\n\n'}
 
 
 def flagged(text):
@@ -73,7 +75,7 @@ def on_page_markdown(markdown, page, config, files):
     on = shown(config)
     if on and page.meta.get("dev"):
         page.meta.setdefault("status", "dev")
-    return apply(markdown, on, NOTE["fr" if page.file.src_uri.endswith(".fr.md") else "en"] if page.meta.get("dev") else "")
+    return apply(markdown, on, NOTE[lang[1] if (lang := re.search(r"\.(\w\w)\.md$", page.file.src_uri)) else "en"] if page.meta.get("dev") else "")
 
 
 if __name__ == "__main__":

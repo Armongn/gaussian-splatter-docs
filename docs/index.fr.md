@@ -23,7 +23,7 @@ Tout est calculé sur votre PC Windows. Rien n'est envoyé sur internet.
 ## Pour aller plus loin
 
 - [Convertir](convert.md) : les qualités, la file d'attente, l'ajout de détail.
-- [Voir et modifier](view.md) : se déplacer, revoir le film, les quatre vues, sélectionner.
+- [Voir et modifier](view.md) : se déplacer, revoir le film, les quatre vues, sélectionner, enregistrer une image.
 - [Nettoyer](clean.md) : retirer la brume et les points perdus.
 - [Groupes](groups.md) : cacher, déplacer ou exporter un seul élément de la scène.
 - [Taille et position](measure.md) : donnez une longueur réelle, et toute la scène est en mètres.

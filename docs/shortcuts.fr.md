@@ -17,6 +17,7 @@ icon: material/keyboard-outline
 | ++period++ ou ++f++ | S'approcher de la sélection et tourner autour |
 | ++shift+f++ | Revenir à la vue de départ |
 | ++g++ | Afficher ou cacher la grille |
+| ++shift+1++ à ++shift+5++ | Afficher en [splats, points, traits, contours ou profondeur](view.md#affichage) |
 | ++q++ | Quatre vues, ou seulement celle qui est sous la souris |
 | ++tab++ | Montrer ou replier la liste des splats |
 

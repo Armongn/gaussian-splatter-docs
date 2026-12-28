@@ -19,7 +19,9 @@ You can open it from the list, where it is under its splat, or with **File > Ope
 even one made elsewhere.
 
 - **What is shown** switches between the object and the splat it comes from, in the same place, so that you can compare them.
-- **Display of the object** shows its texture, its mesh, or both.
+- **Display of the object** shows its texture, its mesh, both, or its depth in black and white. ++shift+1++ to ++shift+4++ switch between
+  them.
+- The [lens blur](view.md#effects) and [saving a picture](view.md#picture) work on an object too.
 
 ## Clean it { #clean }
 

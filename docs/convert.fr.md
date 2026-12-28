@@ -60,7 +60,8 @@ vient de finir.
 - Faites glisser une ligne pour changer l'ordre, ou cliquez sur sa croix pour la retirer.
 - L'onglet lui-même montre l'avancement de toute la file : **62 % · 3/4** veut dire que la troisième conversion sur quatre est en cours.
 - **Convertir**, sur la ligne d'une source, la fait passer devant toutes les autres.
-- **Annuler la file** retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu.
+- **Annuler la file** retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu, et **Remettre la file**, dans le message qui
+  s'affiche, la fait revenir.
 
 ## Ajouter du détail { #ajouter-du-detail }
 

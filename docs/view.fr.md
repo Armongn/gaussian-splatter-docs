@@ -38,9 +38,31 @@ retrouvez chaque scène comme vous l'avez laissée.
 | **Points** | Le milieu de chaque gaussienne |
 | **Traits** | Sa plus grande longueur |
 | **Contours** | Son bord |
+| **Profondeur** | La distance à la caméra, en noir et blanc |
+
+++shift+1++ à ++shift+5++ passent de l'un à l'autre, dans cet ordre.
 
 **Taille** rend plus gros ou plus fin ce qui est dessiné. Le curseur s'arrête sur la taille normale, et le bouton à sa droite y revient.
 **Harmoniques** va de 0, qui montre la couleur seule, à 3, qui montre tous les reflets. Rien de cela ne change le fichier exporté.
+
+**Affichage > Histogramme des points** et **Affichage > Couleurs et position en chiffres** ouvrent deux panneaux pour un travail plus fin.
+
+## Flou et profondeur { #effets }
+
+![La même vue avec le flou d'objectif, puis en profondeur](images/effects.png)
+
+Le bouton en forme d'œil, à droite de la vue, ouvre les options d'affichage. Les **Effets** sont tout en haut. Ils ne modifient pas le splat,
+et la grille est cachée tant que l'un d'eux est affiché.
+
+**Flou d'objectif** rend flou ce qui est plus près ou plus loin que l'endroit net, comme dans une photo. Réglez sa **Force**, puis l'endroit
+net :
+
+- **Choisir dans la vue** : cliquez ensuite sur ce qui doit être net. Glisser tourne toujours la vue.
+- **Distance nette** : tapez la distance à la caméra.
+- **Milieu de la vue** : ce qui est au centre est toujours net, même quand vous vous déplacez.
+
+**Profondeur** montre ce qui est proche en blanc et ce qui est loin en noir. Avec **Automatique**, les gris s'adaptent à ce que vous voyez.
+Sans, vous choisissez les deux distances, **Blanc à** et **Noir à**. **Inverser** échange le noir et le blanc.
 
 ## Quatre vues { #quatre-vues }
 
@@ -97,10 +119,33 @@ C'est le plus simple pour garder un sujet et retirer tout ce qui l'entoure.
 Pour sélectionner avec plusieurs boîtes, choisissez **ajouter** dans le groupe **Mode de sélection**, puis appuyez sur **Intérieur** à
 chaque endroit où vous placez la boîte.
 
+## Enregistrer une image { #image }
+
+![La bande d'outils de l'image, en bas de la vue](images/picture.png)
+
+1. Cadrez la vue, avec l'affichage et les effets que vous voulez.
+2. Appuyez sur **Image…**, en haut à droite.
+3. Choisissez **PNG** ou **JPEG**, puis la taille : celle de la vue, le double ou le quadruple.
+4. Appuyez sur **Enregistrer…**.
+
+L'image montre la même chose que la vue, sans la grille ni les outils. Dans un PNG, **Fond transparent** garde transparent ce qui est vide.
+Sur un fond noir, ses bords les plus clairs peuvent paraître un peu plus sombres. Une taille trop grande pour la carte graphique ne peut pas être choisie.
+
 ## L'image dans la liste
 
 Chaque splat reçoit une petite image à sa première ouverture. Pour la choisir vous-même, appuyez sur **Vignette**, cadrez la vue dans le
 carré, puis appuyez sur **Prendre l'image**.
+
+## Clic droit dans la liste { #list-menu }
+
+| Choix | Ce qu'il fait |
+| --- | --- |
+| **Renommer…**, **Dupliquer** | Un autre nom, ou une copie pour faire un essai |
+| **Revenir au splat d'origine…** | Oublie vos modifications et rend le splat tel que converti |
+| **Ouvrir la version complète** | Avec les points très lointains que la conversion retire d'elle-même |
+| **Montrer dans l'Explorateur** | Ouvre son dossier |
+| **Retirer de la liste** | Le cache ici, sans rien effacer. **Fichier > Remettre dans la liste** le fait revenir |
+| **Mettre à la corbeille…** | Supprime le splat, que vous pouvez encore remettre en place |
 
 ## Votre travail est gardé
 

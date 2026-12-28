@@ -23,7 +23,7 @@ Everything is computed on your own Windows PC. Nothing is sent to the internet.
 ## Find out more
 
 - [Convert](convert.md): the qualities, the queue, adding detail.
-- [View and edit](view.md): moving around, watching the film again, the four views, selecting.
+- [View and edit](view.md): moving around, watching the film again, the four views, selecting, saving a picture.
 - [Clean](clean.md): remove the haze and the stray points.
 - [Groups](groups.md): hide, move or export one thing on its own.
 - [Size and position](measure.md): give one real length, and the whole scene is in metres.

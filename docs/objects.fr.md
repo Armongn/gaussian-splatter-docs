@@ -19,7 +19,9 @@ Vous pouvez l'ouvrir depuis la liste, où il se trouve sous son splat, ou avec *
 et `.fbx` conviennent, même faits ailleurs.
 
 - **Ce qui est montré** passe de l'objet au splat dont il vient, au même endroit, pour que vous puissiez les comparer.
-- **Affichage de l'objet** montre sa texture, son maillage, ou les deux.
+- **Affichage de l'objet** montre sa texture, son maillage, les deux, ou sa profondeur en noir et blanc. ++shift+1++ à ++shift+4++ passent
+  de l'un à l'autre.
+- Le [flou d'objectif](view.md#effets) et [l'image à enregistrer](view.md#image) marchent aussi sur un objet.
 
 ## Le nettoyer { #nettoyer }
 

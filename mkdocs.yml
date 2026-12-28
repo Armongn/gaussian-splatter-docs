@@ -50,7 +50,9 @@ hooks:
   - dev.py
 
 plugins:
-  - search
+  # Japanese has no spaces: a word ends where the script changes (kanji, katakana, hiragana), or at a Japanese punctuation mark.
+  - search:
+      separator: '[\s\-\u3000-\u3002\u300c-\u300f\u30fb\uff08\uff09\uff0c\uff0f\uff1a]+|(?<=[\u3041-\u309f])(?=[\u30a0-\u30ff\u3005\u4e00-\u9fff])|(?<=[\u30a0-\u30ff])(?=[\u3041-\u309f\u3005\u4e00-\u9fff])|(?<=[\u3005\u4e00-\u9fff])(?=[\u3041-\u309f\u30a0-\u30ff])'
   - i18n:
       docs_structure: suffix
       fallback_to_default: true
@@ -90,6 +92,66 @@ plugins:
             Shortcuts: Raccourcis
             Licence: Licence
             About: À propos
+        - locale: es
+          name: Español (México)
+          build: true
+          site_name: easySplat
+          site_description: Cómo convertir un video o unas fotos en un gaussian splat, limpiarlo, darle su tamaño y exportarlo.
+          copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Video mapping como freelance: Francia, Europa, todo el mundo · <a href="/gaussian-splatter-docs/es/licence/">Licencia</a>'
+          nav_translations:
+            Documentation: Documentación
+            Tutorials: Tutoriales
+            Downloads: Descargas
+            Home: Inicio
+            Getting started: Primeros pasos
+            Your first splat: Su primer splat
+            Tidy with the four views: Ordenar con las cuatro vistas
+            A splat on a web page: Un splat en una página web
+            Install: Instalar
+            Film well: Filmar bien
+            Convert: Convertir
+            View and edit: Ver y editar
+            Clean: Limpiar
+            Groups: Grupos
+            Size and position: Tamaño y posición
+            Export: Exportar
+            3D objects: Objetos 3D
+            Façade: Fachada
+            Phone application: Aplicación para teléfono
+            Privacy policy: Política de privacidad
+            Shortcuts: Atajos
+            Licence: Licencia
+            About: Acerca de
+        - locale: ja
+          name: 日本語
+          build: true
+          site_name: easySplat
+          site_description: 動画や写真を gaussian splat に変換し、掃除し、大きさを合わせて書き出す方法。
+          copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · フリーランスのプロジェクションマッピング：フランス、ヨーロッパ、世界各地 · <a href="/gaussian-splatter-docs/ja/licence/">ライセンス</a>'
+          nav_translations:
+            Documentation: 説明書
+            Tutorials: チュートリアル
+            Downloads: ダウンロード
+            Home: ホーム
+            Getting started: はじめる
+            Your first splat: 最初の splat
+            Tidy with the four views: 4 つのビューで片づける
+            A splat on a web page: ウェブページに splat を載せる
+            Install: インストール
+            Film well: 上手に撮影する
+            Convert: 変換
+            View and edit: 見る・編集
+            Clean: 掃除
+            Groups: グループ
+            Size and position: 大きさと位置
+            Export: 書き出し
+            3D objects: 3D オブジェクト
+            Façade: 建物正面
+            Phone application: スマートフォンアプリ
+            Privacy policy: プライバシーポリシー
+            Shortcuts: ショートカット
+            Licence: ライセンス
+            About: このアプリについて
 
 markdown_extensions:
   - admonition

@@ -38,9 +38,30 @@ back as you left it.
 | **Points** | The middle of each gaussian |
 | **Lines** | Its greatest length |
 | **Outlines** | Its edge |
+| **Depth** | The distance from the camera, in black and white |
+
+++shift+1++ to ++shift+5++ switch between them, in this order.
 
 **Size** makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it.
 **Harmonics** goes from 0, which shows the plain colour, to 3, which shows every reflection. None of this changes the exported file.
+
+**View > Histogram of the points** and **View > Colours and position in numbers** open two panels for finer work.
+
+## Blur and depth { #effects }
+
+![The same view with the lens blur, then in depth](images/effects.png)
+
+The eye button, on the right of the view, opens the display options. The **Effects** are at the very top. They do not change the splat, and
+the grid is hidden while one of them is shown.
+
+**Lens blur** blurs what is nearer or farther than the sharp place, as in a photo. Set its **Strength**, then the sharp place:
+
+- **Choose in the view**: then click what has to be sharp. Dragging still turns the view.
+- **Sharp distance**: type the distance from the camera.
+- **Middle of the view**: what is in the centre is always sharp, even as you move.
+
+**Depth** shows what is near in white and what is far in black. With **Automatic**, the greys adapt to what you see. Without it, you choose
+the two distances, **White at** and **Black at**. **Invert** swaps black and white.
 
 ## Four views
 
@@ -93,10 +114,33 @@ This is the best way to keep a subject and remove everything around it.
 
 To select with several boxes, choose **add** in the **Selection mode** group, then press **Inside** at each place you put the box.
 
+## Save a picture { #picture }
+
+![The strip of the picture, at the bottom of the view](images/picture.png)
+
+1. Frame the view, with the display and the effects you want.
+2. Press **Picture…**, at the top right.
+3. Choose **PNG** or **JPEG**, then the size: that of the view, twice or four times as large.
+4. Press **Save…**.
+
+The picture shows the same thing as the view, without the grid or the tools. In a PNG, **Transparent background** keeps what is empty
+transparent. On a black background, its brightest edges can look slightly darker. A size too large for the graphics card cannot be chosen.
+
 ## The picture in the list
 
 Each splat gets a small picture the first time it is opened. To choose it yourself, press **Thumbnail**, frame the view in the square, then
 press **Take the picture**.
+
+## Right-click in the list { #list-menu }
+
+| Choice | What it does |
+| --- | --- |
+| **Rename…**, **Duplicate** | Another name, or a copy to try something |
+| **Go back to the original splat…** | Forgets your changes and gives back the converted splat |
+| **Open the complete version** | With the very distant points that the conversion removes by itself |
+| **Show in Explorer** | Opens its folder |
+| **Remove from the list** | Hides it here and deletes nothing. **File > Back in the list** brings it back |
+| **Move to the recycle bin…** | Deletes the splat, which you can still put back |
 
 ## Your work is kept
 

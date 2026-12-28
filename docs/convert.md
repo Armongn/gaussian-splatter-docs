@@ -59,7 +59,8 @@ The **Queue** tab shows everything being computed (conversions, detail being add
 - Drag a line to change the order, or click its cross to remove it.
 - The tab itself shows the progress of the whole queue: **62 % · 3/4** means that the third conversion of four is under way.
 - **Convert**, on the line of a source, puts it before all the others.
-- **Cancel the queue** removes everything that is waiting. Nothing already computed is lost.
+- **Cancel the queue** removes everything that is waiting. Nothing already computed is lost, and **Bring the queue back**, in the message
+  that appears, undoes it.
 
 ## Add detail
 
