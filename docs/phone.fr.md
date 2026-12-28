@@ -4,14 +4,14 @@ icon: material/cellphone
 
 # easySplatCamera, sur Android
 
-easySplatCamera filme, ou prend des photos, et enregistre en même temps les capteurs du téléphone. easySplat, sur le PC, s'en sert pour donner à la scène sa vraie
-taille et la redresser.
+easySplatCamera filme ou prend des photos, et enregistre en même temps les capteurs du téléphone. Sur le PC, easySplat s'en sert pour donner
+à la scène sa vraie taille et la redresser.
 
 !!! note "Bientôt sur Google Play"
     [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs. Il faut Android 8 ou plus récent.
 
-Elle filme en 1080p, avec une pose courte : une image nette compte plus qu'un peu de grain. La pose, les couleurs et le zoom restent les
-mêmes pendant tout le film.
+Elle filme en 1080p avec un temps de pose court, car une image nette compte plus qu'un peu de grain. L'exposition, les couleurs et le zoom
+restent les mêmes pendant tout le film.
 
 ## Filmer { #filmer }
 
@@ -21,20 +21,20 @@ mêmes pendant tout le film.
 3. Appuyez sur **Filmer** et tournez autour du sujet. Le téléphone prévient quand vous allez trop vite : *Plus doucement : l'image devient floue*.
 4. Appuyez sur **Arrêter**.
 
-Touchez à nouveau l'image pour choisir une autre luminosité. Touchez le cadenas pour revenir en automatique : la pose change alors toute seule,
-doucement, seulement quand la lumière change vraiment.
+Touchez à nouveau l'image pour choisir une autre luminosité. Touchez le cadenas pour revenir en automatique : l'exposition change alors
+toute seule, doucement, et seulement quand la lumière change vraiment.
 
 ## Prendre des photos { #photos }
 
-Une photo est plus nette qu'une image de film : c'est utile pour un petit objet, ou pour un détail.
+Une photo est plus nette qu'une image tirée d'un film, ce qui est utile pour un petit objet ou pour un détail.
 
-1. Choisissez **Photos**, au lieu de **Film**.
+1. Choisissez **Photos** au lieu de **Film**.
 2. Appuyez sur le bouton, avancez d'un pas, puis arrêtez-vous : **la photo se prend toute seule** quand le téléphone ne bouge plus.
-3. Recommencez tout autour du sujet. Le téléphone le dit s'il faut avancer un peu plus.
+3. Continuez ainsi tout autour du sujet. Le téléphone vous dit quand il faut avancer un peu plus.
 4. Appuyez sur **Arrêter** quand vous avez fini : aucun autre bouton n'arrête la série.
 
-Le bouton rond prend une photo tout de suite, même si l'image n'a pas changé. Si un appel ou une autre application vous interrompt, revenez dans les dix
-minutes : la série continue toute seule, dans le même enregistrement.
+Le bouton rond prend une photo tout de suite, même si l'image n'a pas changé. Si un appel ou une autre application vous interrompt, revenez
+dans les dix minutes et la série continue toute seule, dans le même enregistrement.
 
 Pour ajouter des photos à un film déjà fait, ouvrez **Enregistrements**, touchez le film, puis **Ajouter des photos**. Le film et ses photos vont dans le
 même paquet et donnent un seul splat.
@@ -45,7 +45,7 @@ même paquet et donnent un seul splat.
 2. Choisissez **Enregistrer le paquet dans Téléchargements** ou **Partager le paquet pour l'ordinateur**.
 3. Copiez le `.zip` sur le PC et déposez-le dans l'onglet [Sources](convert.md), sans le décompresser.
 
-- **Renommer** donne un nom à un enregistrement : le splat le portera.
-- **Un appui long** en choisit plusieurs, à partager ou à supprimer ensemble.
+- **Renommer** donne un nom à un enregistrement, et le splat portera le même nom.
+- **Un appui long** permet de choisir plusieurs enregistrements, pour les partager ou les supprimer ensemble.
 
-Rien ne sort du téléphone sans vous : voir sa [politique de confidentialité](privacy.md).
+Rien ne sort du téléphone si vous ne l'envoyez pas vous-même : voir la [politique de confidentialité](privacy.md).
