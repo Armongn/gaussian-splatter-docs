@@ -24,6 +24,10 @@
         
           <link rel="alternate" href="../fr/view/" hreflang="fr">
         
+          <link rel="alternate" href="../es/view/" hreflang="es">
+        
+          <link rel="alternate" href="../ja/view/" hreflang="ja">
+        
       
       
       <link rel="icon" href="../assets/easysplat-tab.png">
@@ -157,6 +161,10 @@
             <li><a href="./" hreflang="en"><img class="vlm-flag" width="24" height="16" src="../assets/flags/en.png" alt="">English</a></li>
           
             <li><a href="../fr/view/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../assets/flags/fr.png" alt="">Français</a></li>
+          
+            <li><a href="../es/view/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../assets/flags/es.png" alt="">Español (México)</a></li>
+          
+            <li><a href="../ja/view/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -322,6 +330,10 @@
             <li><a href="./" hreflang="en"><img class="vlm-flag" width="24" height="16" src="../assets/flags/en.png" alt="">English</a></li>
           
             <li><a href="../fr/view/" hreflang="fr"><img class="vlm-flag" width="24" height="16" src="../assets/flags/fr.png" alt="">Français</a></li>
+          
+            <li><a href="../es/view/" hreflang="es"><img class="vlm-flag" width="24" height="16" src="../assets/flags/es.png" alt="">Español (México)</a></li>
+          
+            <li><a href="../ja/view/" hreflang="ja"><img class="vlm-flag" width="24" height="16" src="../assets/flags/ja.png" alt="">日本語</a></li>
           
         </ul>
       </details>
@@ -716,6 +728,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#effects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blur and depth
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#four-views" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -766,10 +789,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#picture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save a picture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-picture-in-the-list" class="md-nav__link">
     <span class="md-ellipsis">
       
         The picture in the list
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#list-menu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right-click in the list
       
     </span>
   </a>
@@ -1477,6 +1522,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#effects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blur and depth
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#four-views" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1527,10 +1583,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#picture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save a picture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#the-picture-in-the-list" class="md-nav__link">
     <span class="md-ellipsis">
       
         The picture in the list
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#list-menu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right-click in the list
       
     </span>
   </a>
@@ -1632,10 +1710,28 @@ back as you left it.</p>
 <td><strong>Outlines</strong></td>
 <td>Its edge</td>
 </tr>
+<tr>
+<td><strong>Depth</strong></td>
+<td>The distance from the camera, in black and white</td>
+</tr>
 </tbody>
 </table>
+<p><span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-1">1</kbd></span> to <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-5">5</kbd></span> switch between them, in this order.</p>
 <p><strong>Size</strong> makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it.
 <strong>Harmonics</strong> goes from 0, which shows the plain colour, to 3, which shows every reflection. None of this changes the exported file.</p>
+<p><strong>View &gt; Histogram of the points</strong> and <strong>View &gt; Colours and position in numbers</strong> open two panels for finer work.</p>
+<h2 id="effects">Blur and depth<a class="headerlink" href="#effects" title="Permanent link">&para;</a></h2>
+<p><img alt="The same view with the lens blur, then in depth" src="../images/effects.png" /></p>
+<p>The eye button, on the right of the view, opens the display options. The <strong>Effects</strong> are at the very top. They do not change the splat, and
+the grid is hidden while one of them is shown.</p>
+<p><strong>Lens blur</strong> blurs what is nearer or farther than the sharp place, as in a photo. Set its <strong>Strength</strong>, then the sharp place:</p>
+<ul>
+<li><strong>Choose in the view</strong>: then click what has to be sharp. Dragging still turns the view.</li>
+<li><strong>Sharp distance</strong>: type the distance from the camera.</li>
+<li><strong>Middle of the view</strong>: what is in the centre is always sharp, even as you move.</li>
+</ul>
+<p><strong>Depth</strong> shows what is near in white and what is far in black. With <strong>Automatic</strong>, the greys adapt to what you see. Without it, you choose
+the two distances, <strong>White at</strong> and <strong>Black at</strong>. <strong>Invert</strong> swaps black and white.</p>
 <h2 id="four-views">Four views<a class="headerlink" href="#four-views" title="Permanent link">&para;</a></h2>
 <p><img alt="Top, perspective, front and side at once" src="../images/four.png" /></p>
 <p><strong>4 views</strong>, or <span class="keys"><kbd class="key-q">Q</kbd></span>, shows the scene from the top, in perspective, from the front and from the side. The four move together, each with its
@@ -1678,9 +1774,54 @@ own grid. Every tool works in the view under the pointer, which is handy for sel
 <li>Press <strong>Delete</strong> or <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
 </ol>
 <p>To select with several boxes, choose <strong>add</strong> in the <strong>Selection mode</strong> group, then press <strong>Inside</strong> at each place you put the box.</p>
+<h2 id="picture">Save a picture<a class="headerlink" href="#picture" title="Permanent link">&para;</a></h2>
+<p><img alt="The strip of the picture, at the bottom of the view" src="../images/picture.png" /></p>
+<ol>
+<li>Frame the view, with the display and the effects you want.</li>
+<li>Press <strong>Picture…</strong>, at the top right.</li>
+<li>Choose <strong>PNG</strong> or <strong>JPEG</strong>, then the size: that of the view, twice or four times as large.</li>
+<li>Press <strong>Save…</strong>.</li>
+</ol>
+<p>The picture shows the same thing as the view, without the grid or the tools. In a PNG, <strong>Transparent background</strong> keeps what is empty
+transparent. On a black background, its brightest edges can look slightly darker. A size too large for the graphics card cannot be chosen.</p>
 <h2 id="the-picture-in-the-list">The picture in the list<a class="headerlink" href="#the-picture-in-the-list" title="Permanent link">&para;</a></h2>
 <p>Each splat gets a small picture the first time it is opened. To choose it yourself, press <strong>Thumbnail</strong>, frame the view in the square, then
 press <strong>Take the picture</strong>.</p>
+<h2 id="list-menu">Right-click in the list<a class="headerlink" href="#list-menu" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rename…</strong>, <strong>Duplicate</strong></td>
+<td>Another name, or a copy to try something</td>
+</tr>
+<tr>
+<td><strong>Go back to the original splat…</strong></td>
+<td>Forgets your changes and gives back the converted splat</td>
+</tr>
+<tr>
+<td><strong>Open the complete version</strong></td>
+<td>With the very distant points that the conversion removes by itself</td>
+</tr>
+<tr>
+<td><strong>Show in Explorer</strong></td>
+<td>Opens its folder</td>
+</tr>
+<tr>
+<td><strong>Remove from the list</strong></td>
+<td>Hides it here and deletes nothing. <strong>File &gt; Back in the list</strong> brings it back</td>
+</tr>
+<tr>
+<td><strong>Move to the recycle bin…</strong></td>
+<td>Deletes the splat, which you can still put back</td>
+</tr>
+</tbody>
+</table>
 <h2 id="your-work-is-kept">Your work is kept<a class="headerlink" href="#your-work-is-kept" title="Permanent link">&para;</a></h2>
 <p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span> saves the project next to the splat, in a <code>.gsproj</code> file. The original splat is never changed. <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-s">S</kbd></span> saves a copy under
 another name.</p>

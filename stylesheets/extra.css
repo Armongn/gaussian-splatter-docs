@@ -132,3 +132,7 @@
 .md-typeset .compare input::-webkit-slider-thumb { appearance: none; width: 2px; height: 100%; }
 .md-typeset .compare input::-moz-range-thumb { width: 2px; height: 100%; border: 0; }
 .md-typeset .compare:focus-within { outline: 2px solid var(--gs); outline-offset: 2px; }
+
+/* Japanese: the reader's own system font, at its normal weight; the theme's light titles are too thin for kanji. */
+html[lang="ja"] body, html[lang="ja"] input { --md-text-font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif; font-family: var(--md-text-font-family); }
+html[lang="ja"] .md-typeset h1, html[lang="ja"] .md-typeset h2 { font-weight: 400; }
