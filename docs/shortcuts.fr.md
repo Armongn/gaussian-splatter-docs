@@ -22,7 +22,7 @@ icon: material/keyboard-outline
 
 ## Pavé numérique { #pave }
 
-Ils marchent comme dans Blender.
+Ces raccourcis marchent comme dans Blender.
 
 | Raccourci | Effet |
 |---|---|

@@ -49,7 +49,7 @@ En attendant, n'importe quel téléphone ou appareil photo convient. L'applicati
 
 ## Les logiciels libres contenus dans easySplat
 
-Chacun garde sa licence, donnée sur la page [licence](../licence.md). Voici le code source des deux qui le demandent :
+Chaque logiciel garde sa licence, donnée sur la page [licence](../licence.md). Voici le code source des deux qui le demandent :
 
 - [LichtFeld Studio 0.4.2](https://github.com/MrNeRF/LichtFeld-Studio/tree/v0.4.2), GPL 3.0.
 - [FFmpeg 9.0.1](https://ffmpeg.org/releases/ffmpeg-9.0.1.tar.xz), GPL 3.0, [compilé par gyan.dev](https://www.gyan.dev/ffmpeg/builds/).

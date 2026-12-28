@@ -13,7 +13,7 @@ Une vidéo donne un splat. Un dossier de photos aussi, et même une seule photo.
 3. Choisissez **Basse**, **Moyenne** ou **Haute**. La durée prévue est indiquée dessous.
 4. Appuyez sur **Convertir**. L'onglet **File d'attente** indique l'avancement en pourcentage.
 
-L'image de droite se précise à mesure que la scène se calcule. La molette l'agrandit.
+L'image de droite se précise à mesure que la scène se calcule. Vous pouvez l'agrandir avec la molette.
 
 | Qualité | Pour |
 |---|---|
@@ -130,7 +130,7 @@ décochez **Réglages avancés > Poser le ciel très loin derrière la scène**.
 
 ## Retirer de la liste { #retirer }
 
-Faites un clic droit sur un splat et choisissez **Retirer de la liste**. Il n'est plus montré, mais ses fichiers restent. **Fichier >
+Faites un clic droit sur un splat et choisissez **Retirer de la liste**. Il n'est plus affiché, mais ses fichiers restent. **Fichier >
 Remettre dans la liste** le ramène.
 
 ## Fichiers acceptés

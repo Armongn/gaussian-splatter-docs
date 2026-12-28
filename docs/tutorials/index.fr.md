@@ -5,7 +5,7 @@ icon: material/school-outline
 
 # Tutoriels
 
-Chaque tutoriel réalise une seule chose, pas à pas, du début à la fin.
+Chaque tutoriel vous guide pas à pas pour faire une seule chose, du début à la fin.
 
 - [Votre premier splat](first-splat.md) : de la vidéo au fichier exporté.
 - [Ranger une scène avec les quatre vues](tidy.md) : retirer ce qui flotte sans toucher au sujet.

@@ -13,7 +13,7 @@ One video gives one splat. So does a folder of photos, and even a single photo. 
 3. Choose **Low**, **Medium** or **High**. The expected time is written under each.
 4. Press **Convert**. The **Queue** tab shows the progress as a percentage.
 
-The picture on the right becomes sharper as the scene is computed. The wheel enlarges it.
+The picture on the right becomes sharper as the scene is computed. You can enlarge it with the wheel.
 
 | Quality | For |
 |---|---|

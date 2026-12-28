@@ -22,7 +22,7 @@ icon: material/keyboard-outline
 
 ## Numeric keypad { #numpad }
 
-These work as in Blender.
+These shortcuts work as in Blender.
 
 | Shortcut | Does |
 |---|---|
