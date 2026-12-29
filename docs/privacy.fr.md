@@ -4,7 +4,7 @@ icon: material/shield-lock-outline
 
 # easySplatCamera : politique de confidentialité
 
-En vigueur depuis le 27 décembre 2026. Elle concerne **easySplatCamera**, l'application pour téléphones Android
+En vigueur depuis le 29 décembre 2026. Elle concerne **easySplatCamera**, l'application pour téléphones Android
 (`com.vincentlemoigne.splattercamera`), faite et publiée par **Vincent Le Moigne**, France.
 
 **En bref : easySplatCamera n'envoie rien à personne. Elle n'a ni accès à internet, ni compte, ni publicité, ni statistiques. Ce que vous
@@ -15,7 +15,7 @@ filmez ou photographiez reste sur votre téléphone jusqu'à ce que vous le part
 | Quoi | Quand | Pourquoi |
 |---|---|---|
 | La caméra | Tant que l'application est à l'écran. Rien n'est enregistré avant que vous appuyiez sur le bouton, pour un film ou pour une série de photos. Pendant une série, les photos se prennent toutes seules, jusqu'à ce que vous l'arrêtiez | Montrer l'image, puis filmer ou photographier |
-| Les capteurs de mouvement : accéléromètre, gyroscope, magnétomètre, gravité, orientation, pression de l'air | Seulement pendant un film ou une série de photos | Donner à la scène sa vraie taille et la redresser |
+| Les capteurs de mouvement : accéléromètre, gyroscope, magnétomètre, gravité, orientation, pression de l'air | Seulement pendant un film ou une série de photos | Raccorder les images entre elles, donner à la scène sa vraie taille et la redresser |
 | Le modèle du téléphone, la version d'Android, les caractéristiques et les réglages de la caméra, la date et l'heure | Écrits avec chaque enregistrement, avec le nom que vous lui donnez | Permettre au PC de corriger ce que l'objectif déforme |
 
 Elle n'enregistre pas le son. Elle ne lit ni votre position, ni vos contacts, ni les photos de votre téléphone, ni vos autres fichiers, et ne le demande pas.

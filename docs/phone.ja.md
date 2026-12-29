@@ -4,7 +4,7 @@ icon: material/cellphone
 
 # Android の easySplatCamera
 
-easySplatCamera は、動画や写真を撮りながら、電話のセンサーも記録します。パソコンの easySplat はその記録を使って、シーンを実際の大きさにし、まっすぐにします。
+easySplatCamera は、動画や写真を撮りながら、電話のセンサーも記録します。パソコンの easySplat はその記録を使って、画像どうしをつながりやすくし、シーンを実際の大きさにして、まっすぐにします。
 
 !!! note "Google Play で近日公開"
     ベータ版を試してみたい方は、[ご連絡ください](https://www.vincentlemoigne.com/contact)。Android 8 以降が必要です。

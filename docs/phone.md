@@ -4,8 +4,8 @@ icon: material/cellphone
 
 # easySplatCamera, on Android
 
-easySplatCamera films or takes photos, and records the phone's sensors at the same time. On the PC, easySplat uses them to give the scene
-its real size and put it upright.
+easySplatCamera films or takes photos, and records the phone's sensors at the same time. On the PC, easySplat uses them to join
+the pictures better, give the scene its real size and put it upright.
 
 !!! note "Soon on Google Play"
     [Contact me](https://www.vincentlemoigne.com/contact) if you want to be one of the beta testers. The application needs Android 8 or later.

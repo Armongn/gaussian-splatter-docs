@@ -4,8 +4,8 @@ icon: material/cellphone
 
 # easySplatCamera, sur Android
 
-easySplatCamera filme ou prend des photos, et enregistre en même temps les capteurs du téléphone. Sur le PC, easySplat s'en sert pour donner
-à la scène sa vraie taille et la redresser.
+easySplatCamera filme ou prend des photos, et enregistre en même temps les capteurs du téléphone. Sur le PC, easySplat s'en sert pour
+mieux raccorder les images, donner à la scène sa vraie taille et la redresser.
 
 !!! note "Bientôt sur Google Play"
     [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs. Il faut Android 8 ou plus récent.
