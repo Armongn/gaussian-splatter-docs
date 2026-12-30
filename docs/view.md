@@ -65,7 +65,7 @@ is.
 - If you are going to move around, take **Middle of the view**: what is in the centre is always sharp.
 
 In **Depth**, what is near is white and what is far is black. With **Automatic**, the greys adapt to what you see. Without it, you choose the two
-distances yourself, **White at** and **Black at**. Need it the other way round? **Invert** swaps black and white.
+distances yourself, **White at** and **Black at**. If you need it the other way round, **Invert** swaps black and white.
 
 ## Four views
 

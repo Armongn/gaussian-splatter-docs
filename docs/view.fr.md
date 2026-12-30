@@ -22,7 +22,7 @@ Si vous ne retenez qu'un geste aujourd'hui, que ce soit le double-clic : il choi
 | Double-clic | Tourner autour de ce point |
 | Clic, puis ++period++ ou ++f++ | S'approcher de ce qui est sous la souris et tourner autour |
 
-Un splat s'ouvre sur la partie la plus filmée de la scène. Quand vous êtes perdu, ++shift+f++ vous ramène à cette vue. Vous pouvez aussi aller voir une
+Un splat s'ouvre sur la partie la plus filmée de la scène. Quand vous ne savez plus où vous êtes, ++shift+f++ vous ramène à cette vue. Vous pouvez aussi aller voir une
 autre scène : tant que l'application reste ouverte, vous retrouvez chacune comme vous l'avez laissée.
 
 Le pavé numérique marche comme dans Blender : 1 montre la scène de face, 3 de côté et 7 de dessus, et 5 met ou retire la perspective. Les autres touches
@@ -65,7 +65,7 @@ se trouve l'endroit net.
 - Si vous comptez vous déplacer, prenez **Milieu de la vue** : ce qui est au centre est toujours net.
 
 Dans **Profondeur**, ce qui est proche est blanc et ce qui est loin est noir. Avec **Automatique**, les gris s'adaptent à ce que vous voyez. Sans, vous
-choisissez vous-même les deux distances, **Blanc à** et **Noir à**. Il vous faut le contraire ? **Inverser** échange le noir et le blanc.
+choisissez vous-même les deux distances, **Blanc à** et **Noir à**. S'il vous faut le contraire, **Inverser** échange le noir et le blanc.
 
 ## Quatre vues { #quatre-vues }
 
@@ -84,7 +84,7 @@ Appuyez sur **Caméra**, ou sur le 0 du pavé numérique, et vous voyez la scèn
 Sur la ligne de temps, la molette agrandit là où est la souris, et un double-clic montre de nouveau tout le film. Pour avancer ou reculer d'une image,
 servez-vous de **−1** et **+1**, ou des flèches ++left++ et ++right++.
 
-Vous tombez sur un passage qui manque de netteté ? **Ajouter du détail d'ici** rend plus net [ce passage du film](convert.md#passage).
+Quand vous tombez sur un passage qui manque de netteté, **Ajouter du détail d'ici** rend plus net [ce passage du film](convert.md#passage).
 
 ## Sélectionner et effacer
 

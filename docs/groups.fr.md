@@ -6,19 +6,19 @@ icon: material/select-group
 
 ![Les groupes d'un splat, à droite de la vue](images/groups.png){ .pc-shot }
 
-Un groupe réunit les points d'un même élément, comme une porte, un arbre ou un meuble. Vous pouvez le cacher, le déplacer et l'exporter à part.
+Vous voulez cacher un arbre, déplacer un meuble, ou exporter une porte sans le reste de la maison ? Mettez ses points dans un groupe, et vous pourrez faire
+tout cela à cet élément seul.
 
 ## Faire un groupe
 
 1. [Sélectionnez les points](view.md#selectionner-et-effacer), ou [un objet entier d'un seul clic](#entier).
 2. Appuyez sur ++ctrl+g++. La liste des groupes s'ouvre à droite.
 
-Un point ne peut être que dans un seul groupe. Les points qui ne sont dans aucun groupe sont dans **Le reste**.
+Il suffit maintenant de cliquer sur le groupe, dans la liste, pour sélectionner ses points. ++shift++ ajoute un autre groupe, et ++ctrl++ le retire. Si un
+groupe vous gêne, appuyez sur **l'œil** pour le cacher. Avec ++alt++, c'est tout le reste qui est caché. Ce qui est caché n'est ni sélectionné, ni effacé,
+ni exporté avec le reste.
 
-- **Un clic** sur un groupe sélectionne ses points. ++shift++ ajoute un autre groupe, et ++ctrl++ le retire.
-- **L'œil** le cache. Avec ++alt++, il cache tout le reste.
-
-Ce qui est caché n'est ni sélectionné, ni effacé, ni exporté avec le reste.
+Un point ne peut être que dans un seul groupe. Ceux qui ne sont dans aucun groupe sont dans **Le reste**.
 
 ## Clic droit sur un groupe
 
@@ -37,24 +37,29 @@ Ce qui est caché n'est ni sélectionné, ni effacé, ni exporté avec le reste.
 
 ![Un objet sélectionné d'un clic](images/whole.png)
 
+Entourer un arbre à la main demande de la patience. Il est plus rapide de cliquer dessus.
+
 1. Appuyez sur **Objet entier**, dans le groupe **Nettoyage** de la barre du bas.
 2. Cliquez sur un arbre, une maison ou quelqu'un. La vue en fait le tour, puis l'objet devient jaune.
-3. Si la sélection en prend trop, ou pas assez, changez-la avec **Partie**, **Objet** et **Ensemble**. ++shift++ + clic ajoute un autre
-   objet, et ++ctrl++ + clic le retire.
+3. Si la sélection en prend trop, ou pas assez, essayez **Partie**, **Objet** ou **Ensemble**. Vous pouvez aussi ajouter un autre objet avec ++shift++ +
+   clic, et le retirer avec ++ctrl++ + clic.
 4. Appuyez sur **Créer un groupe**.
 
 ## Déplacer, tourner, agrandir { #transformations }
 
-Sélectionnez un groupe, puis appuyez sur ++t++, ++r++ ou ++s++. Si rien n'est sélectionné, toute la scène bouge.
+Sélectionnez d'abord le groupe, car si rien n'est sélectionné, c'est toute la scène qui bouge. Appuyez ensuite sur ++t++ pour le déplacer, ++r++ pour le
+tourner ou ++s++ pour l'agrandir.
 
-La liste montre alors la position, la rotation et la taille du groupe sous son nom. Vous pouvez changer un nombre, ou l'effacer avec la
-croix pour remettre le groupe comme il était.
+La liste montre alors sa position, sa rotation et sa taille, sous son nom. Changez un nombre si vous voulez être précis, ou effacez-le avec la croix pour
+remettre le groupe comme il était.
 
-**Modifier > Appliquer les transformations…** fait du placement actuel le nouveau point de départ : les nombres reviennent à zéro et rien ne
-bouge. Dans la même fenêtre, vous pouvez aussi supprimer pour de bon les points effacés, ce qui rend le splat plus léger.
+Quand tout est à sa place, choisissez **Modifier > Appliquer les transformations…**. Le placement actuel devient le nouveau point de départ : les nombres
+reviennent à zéro et rien ne bouge. La même fenêtre peut aussi supprimer pour de bon les points effacés, ce qui rend le splat plus léger.
 
 ## Ajouter un autre splat { #importer }
 
-**Importer un splat…**, en haut de la liste ou d'un clic droit dans la vue, ajoute un autre splat à celui-ci, sous la forme d'un groupe. Un
-splat de la même scène arrive à sa place, et tout autre splat au milieu de la vue. Vous pouvez ensuite le placer avec ++t++, ++r++ et ++s++.
-Le fichier importé ne change pas.
+Vous pouvez réunir deux splats, par exemple une maison et un arbre filmé un autre jour. Appuyez sur **Importer un splat…**, en haut de la liste, ou faites
+un clic droit dans la vue.
+
+Le nouveau venu arrive sous la forme d'un groupe. S'il vient de la même scène, il est déjà à sa place. Sinon, il se trouve au milieu de la vue, et vous le
+placez avec ++t++, ++r++ et ++s++. Le fichier que vous avez importé ne change pas.

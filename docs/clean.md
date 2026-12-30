@@ -6,11 +6,11 @@ icon: material/broom
 
 ![Before cleaning](images/before.png){ .pc-shot }
 
-A fresh splat often floats in a haze of stray points. **Clean** removes them while you watch.
+Do not worry if your first splat floats in a haze of stray points: it often happens, and **Clean** removes them while you watch.
 
 1. Press **Clean**, the brush in the **Cleaning** group of the bar at the bottom.
-2. Press **Automatic**, or move the slider for what must go yourself. At 0, a slider removes nothing. The view shows the result at once.
-3. Press **Apply**.
+2. Press **Automatic**, or choose what must go yourself by moving its slider. The view shows the result at once. At 0, a slider removes nothing.
+3. Press **Apply**. Until then, nothing is removed.
 
 ![The Clean strip](images/clean.png)
 
@@ -21,24 +21,25 @@ A fresh splat often floats in a haze of stray points. **Clean** removes them whi
 | **Out of context (sky, haze)** | What floats far from everything the pictures could measure |
 | **Very blurry** | Points too large to show any detail |
 
-**Out of context** only appears for splats that kept their shots.
+If you do not see **Out of context**, this splat did not keep its shots.
 
-For each slider, **Automatic** looks for the strongest setting that leaves the scene as it was filmed. This takes a few seconds, and nothing
-is removed until you press **Apply**.
+**Automatic** takes a few seconds, because it tries to go as far as possible with each slider while leaving the scene as it was filmed.
 
 !!! tip "Look before you apply"
-    If holes appear in the ground or in a wall, move the slider down, to 0 if need be. ++ctrl+z++ brings everything back.
+    Holes in the ground or in a wall mean that too much is being removed. Move the slider down, to 0 if need be. ++ctrl+z++ brings everything back.
 
-To keep only the subject, remove everything [outside a box or a sphere](view.md#inside). Whatever is left to remove can be selected by hand,
-and the [four views](view.md#four-views) help a lot.
+If the subject is all you want to keep, there is no need to clean everything around it. Remove what is [outside a box or a sphere](view.md#inside), then
+select by hand whatever is left. The [four views](view.md#four-views) help a lot with that.
 
 ## Lighten
 
-**Lighten**, next to **Clean**, keeps fewer points, for a smaller file. The view follows the slider, and the strip says how large the file will be.
+Once the splat is clean, you may still find its file too large. **Lighten**, next to **Clean**, keeps fewer points. The view follows as you move the
+slider, and the strip says how large the file will be.
 
 ## Only a part
 
-When points are selected, **Clean** and **Lighten** only touch those. The strip then says **Remove from the selection**.
+You can also clean or lighten one part and leave the rest alone. Select its points first: **Clean** and **Lighten** then only touch those, and the strip
+says **Remove from the selection**.
 
 ## Keep one wall { #wall }
 
@@ -48,4 +49,5 @@ When points are selected, **Clean** and **Lighten** only touch those. The strip 
 2. Set **Depth kept** deep enough to include its windows and their sills.
 3. Press **In front** or **Behind** to select what is not the wall, then press ++del++.
 
-**Straight, facing** turns the whole scene so that the wall is upright and faces you in the front view.
+If you want to look at this wall straight on, press **Straight, facing**. The whole scene turns, so that the wall is upright and faces you in the front
+view.

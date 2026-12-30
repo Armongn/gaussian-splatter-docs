@@ -126,7 +126,7 @@ seulement lui dire où est la limite.
 Avec une seule photo, vous obtenez une scène en relief, juste devant vous. Vous pouvez vous y pencher, mais pas en faire le tour. De deux à neuf
 photos prises à un pas l'une de l'autre en montrent davantage. Le calcul prend environ une minute.
 
-Il manque une photo, ou il y en a une de trop ? Un clic droit sur la suite de photos permet d'en **ajouter**, même depuis un autre dossier, et d'en
+S'il manque une photo, ou s'il y en a une de trop, un clic droit sur la suite de photos permet d'en **ajouter**, même depuis un autre dossier, et d'en
 **retirer**. Les fichiers restent où ils sont. Convertissez ensuite ces photos à nouveau.
 
 Une photo vide ou abîmée n'arrête pas les autres : easySplat la laisse de côté, vous montre son nom et convertit le reste.

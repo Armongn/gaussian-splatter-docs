@@ -121,7 +121,7 @@ limit is.
 From a single photo, you get a scene with depth, right in front of you. You can lean into it, but not walk around it. Two to nine photos taken one
 step apart show more. The computing takes about a minute.
 
-Did you forget a photo, or put one too many? Right-click the set to **add pictures**, even from another folder, or to **take some out**. The files
+If you forgot a photo, or put one too many, right-click the set to **add pictures**, even from another folder, or to **take some out**. The files
 stay where they are. Then convert the set again.
 
 A photo that is empty or damaged does not stop the others: easySplat leaves it out, shows you its name and converts the rest.
