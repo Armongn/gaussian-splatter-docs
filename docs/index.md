@@ -7,28 +7,30 @@ icon: material/home-outline
 
 ![A house and its garden, filmed with a phone and shown as a splat](images/view.png){ .pc-shot }
 
-easySplat turns a video or a folder of photos into a **gaussian splat**, a 3D scene you can fly through. You can then clean it, set its real
-size and export it.
+Film a house with your phone, give the video to easySplat, and you get a **gaussian splat**, a 3D scene you can fly through. A folder of photos
+works too. You can then remove what spoils the scene, give it its real size and export it to other programs.
 
-Everything is computed on your own Windows PC. Nothing is sent to the internet.
+Everything is computed on your own Windows PC, and nothing is sent to the internet.
 
 [:material-tray-arrow-down: Download](downloads/index.md){ .md-button .md-button--primary }
 
 ## Start here
 
 1. [Install the application](install.md).
-2. [Film](film.md): walk slowly around the subject.
-3. [Make your first splat](tutorials/first-splat.md), from the video to the exported file.
+2. [Film](film.md) something, walking slowly around it.
+3. [Make your first splat](tutorials/first-splat.md), all the way to the exported file.
 
 ## Find out more
 
-- [Convert](convert.md): the qualities, the queue, adding detail.
-- [View and edit](view.md): moving around, watching the film again, the four views, selecting, saving a picture.
-- [Clean](clean.md): remove the haze and the stray points.
-- [Groups](groups.md): hide, move or export one thing on its own.
-- [Size and position](measure.md): give one real length, and the whole scene is in metres.
-- [Export](export.md): `.ply`, `.sog`, `.spz`, `.html`, a mesh with its texture in `.obj` or `.fbx`.
-- [3D objects](objects.md): look at a mesh and clean it.
+Come back to these pages when you need them.
+
+- [Convert](convert.md): choose a quality, put several videos in the queue, add detail afterwards.
+- [View and edit](view.md): move around, watch the film again, use the four views, select, save a picture.
+- [Clean](clean.md): get rid of the haze and the stray points.
+- [Groups](groups.md): put one thing aside, to hide it, move it or export it on its own.
+- [Size and position](measure.md): give one length you know, and the whole scene is in metres.
+- [Export](export.md): take the splat elsewhere in `.ply`, `.sog`, `.spz` or `.html`, or make a mesh with its texture in `.obj` or `.fbx`.
+- [3D objects](objects.md): look at that mesh and clean it.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/">
 <span class="other-app-icon"></span>

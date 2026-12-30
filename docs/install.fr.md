@@ -5,8 +5,8 @@ icon: material/tray-arrow-down
 
 # Installer
 
-La même application existe sous deux formes : l'**installateur**, qui convient à la plupart des gens, ou la **version portable**, un dossier
-que vous mettez où vous voulez.
+Pour la plupart des gens, le plus simple est l'**installateur**. Si vous préférez tout garder dans un seul dossier, que vous mettez où vous
+voulez, prenez la **version portable** : c'est la même application.
 
 ## Ce qu'il faut
 
@@ -17,37 +17,41 @@ que vous mettez où vous voulez.
 ## Avec l'installateur
 
 1. [Téléchargez](downloads/index.md) `easySplat-setup.exe` et ouvrez-le.
-2. Décochez **Ajouter un raccourci sur le Bureau** si vous n'en voulez pas. Il y en a toujours un dans le menu Démarrer.
-3. Appuyez sur **Installer**. Cela prend moins d'une minute, et aucun mot de passe administrateur n'est demandé.
+2. Vous aurez de toute façon un raccourci dans le menu Démarrer. Si vous n'en voulez pas aussi sur le Bureau, décochez **Ajouter un raccourci
+   sur le Bureau**.
+3. Appuyez sur **Installer**. Cela prend moins d'une minute, et aucun mot de passe administrateur ne vous sera demandé.
 
-Vos réglages, vos vidéos et vos splats vont dans un dossier `easySplat`, à l'intérieur de votre dossier personnel.
+Vos réglages, vos vidéos et vos splats sont désormais gardés dans un dossier `easySplat`, à l'intérieur de votre dossier personnel.
 
-- **Mettre à jour** : fermez easySplat, puis ouvrez le nouvel installateur. Il remplace l'ancienne version et garde vos fichiers.
-- **Désinstaller** : dans Windows, ouvrez **Paramètres > Applications > Applications installées** et choisissez **easySplat**. Le dossier
-  `easySplat`, avec vos splats, reste sur le PC : effacez-le vous-même si vous n'en voulez plus.
+Quand une nouvelle version sort, pas besoin d'enlever l'ancienne. Pour **mettre à jour**, fermez easySplat et ouvrez le nouvel installateur, qui
+remplace l'ancienne version et garde vos fichiers.
+
+Pour **désinstaller**, ouvrez **Paramètres > Applications > Applications installées** dans Windows et choisissez **easySplat**. Le dossier
+`easySplat` reste sur le PC avec vos splats dedans : effacez-le vous-même si vous n'en voulez plus.
 
 ## Avec la version portable
 
 1. [Téléchargez](downloads/index.md) `easySplat-windows.zip`.
 2. Faites un clic droit dessus et choisissez **Extraire tout**, sur un disque rapide si possible.
-3. Dans le dossier `easySplat`, ouvrez `easySplat.exe`.
+3. Entrez dans le dossier `easySplat` et ouvrez `easySplat.exe`.
 
-Tout reste dans ce dossier, vos splats compris.
+Tout reste dans ce dossier, vos splats compris. Pour **mettre à jour**, il suffit donc de décompresser la nouvelle version ailleurs, puis d'y
+déplacer vos dossiers `A_CONVERTIR`, `SPLATS` et `EXPORTS`.
 
-- **Mettre à jour** : décompressez la nouvelle version ailleurs, puis déplacez-y vos dossiers `A_CONVERTIR`, `SPLATS` et `EXPORTS`.
-- **Passer à la version installée** : déplacez ces mêmes dossiers dans le dossier `easySplat` de votre dossier personnel.
+Ces trois mêmes dossiers vous permettent de **passer à la version installée** plus tard : déplacez-les dans le dossier `easySplat` de votre dossier
+personnel.
 
 ## La première fois
 
-easySplat s'ouvre à la taille de votre écran.
-
-Les menus suivent la langue de Windows : français, anglais, espagnol, italien, portugais du Brésil, breton, russe, arabe, hindi ou japonais.
-Pour en choisir une autre, ouvrez **Affichage > Langue**.
+easySplat s'ouvre à la taille de votre écran, avec ses menus dans la langue de Windows. Il parle français, anglais, espagnol, italien, portugais du
+Brésil, breton, russe, arabe, hindi et japonais, et vous pouvez changer de langue dans **Affichage > Langue**.
 
 !!! note "Windows affiche « Windows a protégé votre ordinateur » ?"
-    easySplat n'est pas encore signé, donc Windows ne connaît pas son éditeur. Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
+    Vous pouvez continuer. Windows dit cela parce qu'easySplat n'est pas encore signé : il ne connaît donc pas son éditeur. Cliquez sur
+    **Informations complémentaires**, puis **Exécuter quand même**.
 
 !!! tip "Ordinateurs portables"
-    Quand un portable chauffe, sa carte graphique ralentit beaucoup. Surélevez-le ou ventilez-le, et la conversion durera bien moins longtemps.
+    Un portable qui chauffe ralentit beaucoup sa carte graphique. Surélevez-le un peu ou ventilez-le, et la conversion durera bien moins
+    longtemps.
 
-Ensuite : [bien filmer](film.md).
+Côté PC, tout est prêt. Il ne reste plus qu'à [bien filmer](film.md).

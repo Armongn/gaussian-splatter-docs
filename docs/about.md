@@ -4,9 +4,8 @@ icon: material/information-outline
 
 # About
 
-easySplat is made by **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
-
-Vincent Le Moigne is available as a freelancer for **video mapping** throughout France, Europe and the whole world.
+easySplat is made by **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com), who is available as a freelancer for
+**video mapping** throughout France, Europe and the whole world.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/">
 <span class="other-app-icon"></span>

@@ -4,9 +4,8 @@ icon: material/information-outline
 
 # À propos
 
-easySplat est fait par **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
-
-Vincent Le Moigne est disponible en freelance pour du **vidéo mapping** dans toute la France, en Europe et dans le monde entier.
+easySplat est fait par **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com), disponible en freelance pour du
+**vidéo mapping** dans toute la France, en Europe et dans le monde entier.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/fr/">
 <span class="other-app-icon"></span>

@@ -5,8 +5,8 @@ icon: material/tray-arrow-down
 
 # Install
 
-There are two ways to get the same application: the **installer**, which suits most people, or the **portable version**, a folder you put
-wherever you like.
+For most people, the **installer** is the simplest. If you would rather keep everything in one folder, which you put wherever you like, take the
+**portable version**: it is the same application.
 
 ## What it needs
 
@@ -17,37 +17,40 @@ wherever you like.
 ## With the installer
 
 1. [Download](downloads/index.md) `easySplat-setup.exe` and open it.
-2. Untick **Add a shortcut to the desktop** if you do not want one. There is always one in the Start menu.
-3. Press **Install**. It takes less than a minute and does not ask for an administrator password.
+2. There will be a shortcut in the Start menu in any case. If you do not want one on the desktop as well, untick **Add a shortcut to the
+   desktop**.
+3. Press **Install**. It takes less than a minute, and you will not be asked for an administrator password.
 
-Your settings, videos and splats go into an `easySplat` folder inside your user folder.
+From then on, your settings, your videos and your splats are kept in an `easySplat` folder, inside your user folder.
 
-- **Update**: close easySplat, then open the new installer. It replaces the older version and keeps your files.
-- **Uninstall**: in Windows, open **Settings > Apps > Installed apps** and choose **easySplat**. The `easySplat` folder, with your splats,
-  stays on the PC: delete it yourself if you no longer want it.
+When a new version comes out, you do not have to remove the old one. To **update**, close easySplat and open the new installer, which replaces
+the older version and keeps your files.
+
+To **uninstall**, open **Settings > Apps > Installed apps** in Windows and choose **easySplat**. The `easySplat` folder stays on the PC with your
+splats in it: delete it yourself if you no longer want it.
 
 ## With the portable version
 
 1. [Download](downloads/index.md) `easySplat-windows.zip`.
 2. Right-click it and choose **Extract all**, on a fast drive if you can.
-3. In the `easySplat` folder, open `easySplat.exe`.
+3. Go into the `easySplat` folder and open `easySplat.exe`.
 
-Everything stays in that folder, your splats included.
+Everything stays in that folder, your splats included. So to **update**, you unpack the new version elsewhere, then move your `A_CONVERTIR`,
+`SPLATS` and `EXPORTS` folders into it.
 
-- **Update**: unpack the new version elsewhere, then move your `A_CONVERTIR`, `SPLATS` and `EXPORTS` folders into it.
-- **Go to the installed version**: move those same folders into the `easySplat` folder of your user folder.
+Those same three folders let you **go to the installed version** later on: move them into the `easySplat` folder of your user folder.
 
 ## The first time
 
-easySplat opens at the full size of your screen.
-
-The menus follow the language of Windows: English, French, Spanish, Italian, Brazilian Portuguese, Breton, Russian, Arabic, Hindi or
-Japanese. To choose another one, open **View > Language**.
+easySplat opens at the full size of your screen, with its menus in the language of Windows. It speaks English, French, Spanish, Italian, Brazilian
+Portuguese, Breton, Russian, Arabic, Hindi and Japanese, and you can change language in **View > Language**.
 
 !!! note "Does Windows say “Windows protected your PC”?"
-    easySplat is not signed yet, so Windows does not know its publisher. Click **More info**, then **Run anyway**.
+    You can go on. Windows says this because easySplat is not signed yet, so it does not know the publisher. Click **More info**, then
+    **Run anyway**.
 
 !!! tip "Laptops"
-    When a laptop gets hot, its graphics card slows down a lot. Raise the laptop or point a fan at it, and the conversion will take much less time.
+    A laptop that gets hot slows its graphics card down a lot. Raise it a little or point a fan at it, and the conversion will take much less
+    time.
 
-Next: [film well](film.md).
+You now have everything you need on the PC. The next thing is to [film well](film.md).
