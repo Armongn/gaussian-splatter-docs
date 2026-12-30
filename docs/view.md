@@ -6,11 +6,13 @@ icon: material/rotate-orbit
 
 ![The View and edit tab](images/view.png){ .pc-shot }
 
-Fly around the scene, select what is in the way and delete it. The bar at the bottom holds the tools, in four groups: history, selection,
-placement and cleaning. On the left, the list shows a small picture of each splat. In a narrow window, the buttons at the top show only
-their icon. Leave the pointer on one to read what it does.
+This is where you fly around your scene, select what is in the way and delete it. Your splats are in the list on the left, each with a small
+picture. The tools are in the bar at the bottom, in four groups: history, selection, placement and cleaning. When the window is narrow, the buttons
+at the top show only their icon, so leave the pointer on one to read what it does.
 
 ## Move around
+
+If you only learn one gesture today, make it the double-click: it chooses the point you turn around.
 
 | Gesture | Does |
 |---|---|
@@ -20,17 +22,19 @@ their icon. Leave the pointer on one to read what it does.
 | Double-click | Orbit around this point |
 | Click, then ++period++ or ++f++ | Get close to what is under the pointer and orbit around it |
 
-**Orthographic** removes the perspective, so that lengths can be compared. It stays on when you turn.
+A splat opens on the part that was filmed the most. When you get lost, ++shift+f++ takes you back to that view. You can also go and look at another
+scene: as long as the application stays open, you find each one as you left it.
 
-The numeric keypad works as in Blender: 1 shows the scene from the front, 3 from the side and 7 from above, and 5 turns the perspective on
-or off. See [the whole list](shortcuts.md).
+The numeric keypad works as in Blender: 1 shows the scene from the front, 3 from the side and 7 from above, and 5 turns the perspective on or off. The
+other keys are in [the whole list](shortcuts.md).
 
-A splat opens on the part that was filmed the most. ++shift+f++ comes back to that view. As long as the application stays open, each scene comes
-back as you left it.
+Perspective makes it hard to compare two lengths. **Orthographic** removes it, and it stays removed when you turn.
 
 ## Change the display { #display }
 
 ![The four displays of one scene](images/display.png)
+
+The final picture does not tell you how the splat is made. To see that, change the display with ++shift+1++ to ++shift+5++, in this order:
 
 | Display | Shows |
 |---|---|
@@ -40,43 +44,47 @@ back as you left it.
 | **Outlines** | Its edge |
 | **Depth** | The distance from the camera, in black and white |
 
-++shift+1++ to ++shift+5++ switch between them, in this order.
+What is drawn can also be made larger or finer with **Size**. The slider stops at the normal size, and the button on its right goes back to it.
+**Harmonics** is about reflections: at 0 you see the plain colour, at 3 you see every reflection. You can try all this freely, because the exported
+file does not change.
 
-**Size** makes what is drawn larger or finer. The slider stops at the normal size, and the button on its right goes back to it.
-**Harmonics** goes from 0, which shows the plain colour, to 3, which shows every reflection. None of this changes the exported file.
-
-**View > Histogram of the points** and **View > Colours and position in numbers** open two panels for finer work.
+For finer work, the menu has two more panels: **View > Histogram of the points** and **View > Colours and position in numbers**.
 
 ## Blur and depth { #effects }
 
 ![The same view with the lens blur, then in depth](images/effects.png)
 
-The eye button, on the right of the view, opens the display options. The **Effects** are at the very top. They do not change the splat, and
-the grid is hidden while one of them is shown.
+Press the eye button, on the right of the view, to open the display options. The **Effects** are at the very top. They only change what you see, never
+the splat, and the grid is hidden while one of them is shown.
 
-**Lens blur** blurs what is nearer or farther than the sharp place, as in a photo. Set its **Strength**, then the sharp place:
+**Lens blur** works as in a photo: one place is sharp, and what is nearer or farther is blurred. Set its **Strength**, then say where the sharp place
+is.
 
-- **Choose in the view**: then click what has to be sharp. Dragging still turns the view.
-- **Sharp distance**: type the distance from the camera.
-- **Middle of the view**: what is in the centre is always sharp, even as you move.
+- If you can see it, press **Choose in the view** and click it. Dragging still turns the view.
+- If you know how far it is, type its distance from the camera in **Sharp distance**.
+- If you are going to move around, take **Middle of the view**: what is in the centre is always sharp.
 
-**Depth** shows what is near in white and what is far in black. With **Automatic**, the greys adapt to what you see. Without it, you choose
-the two distances, **White at** and **Black at**. **Invert** swaps black and white.
+In **Depth**, what is near is white and what is far is black. With **Automatic**, the greys adapt to what you see. Without it, you choose the two
+distances yourself, **White at** and **Black at**. Need it the other way round? **Invert** swaps black and white.
 
 ## Four views
 
 ![Top, perspective, front and side at once](images/four.png)
 
-**4 views**, or ++q++, shows the scene from the top, in perspective, from the front and from the side. The four move together, each with its
-own grid. Every tool works in the view under the pointer, which is handy for selecting what floats without touching the subject.
+Press **4 views**, or ++q++, to see the scene from the top, in perspective, from the front and from the side, all at once. The four move together,
+each with its own grid.
+
+Every tool works in the view under the pointer. So when something floats in front of the subject, you can go and select it in the view where it
+stands apart.
 
 ## See the film again { #film }
 
-**Camera**, or numpad 0, shows the scene as the camera filmed it. ++space++ plays and pauses.
+Press **Camera**, or 0 on the numeric keypad, and you see the scene as the camera filmed it. ++space++ plays and pauses.
 
-- On the timeline, the wheel zooms in where the pointer is. A double-click shows the whole film again.
-- **−1** and **+1**, or the ++left++ and ++right++ arrows, move by one picture.
-- **Add detail from here** makes [one part of the film](convert.md#part) sharper.
+On the timeline, the wheel zooms in where the pointer is, and a double-click shows the whole film again. To move by one picture, use **−1** and
+**+1**, or the ++left++ and ++right++ arrows.
+
+If you come across a part that is not sharp enough, **Add detail from here** makes [that part of the film](convert.md#part) sharper.
 
 ## Select and delete
 
@@ -84,35 +92,37 @@ own grid. Every tool works in the view under the pointer, which is handy for sel
 2. Draw around the points.
 3. Press ++del++.
 
-The **Selection mode** group, beside the tools, says what the next selection does: replace the one before, add to it, or remove from it.
-++shift++ adds and ++ctrl++ removes, just for one selection. With the last button, what is hidden behind is selected too.
+You will rarely get everything in one go. Hold ++shift++ to add to what is already selected, or ++ctrl++ to remove from it. When you have a lot to add
+or remove, choose it once in the **Selection mode** group, beside the tools, instead of holding a key: the next selection can replace the one before,
+add to it, or remove from it. With the last button of the group, what is hidden behind is selected too.
 
-- **The eyedropper** chooses a colour. **Distance from the colour** says how far to go from it: at 0, only the exact colour is taken, and
-  higher up, the colours close to it are taken too.
-- **Whole thing** takes [a tree, a house or somebody](groups.md#whole) with one click.
-- ++h++ hides the selection, and ++shift+h++ shows everything again.
+Drawing is not always the quickest way.
 
-To turn a selection into a [group](groups.md), press ++ctrl+g++.
+- To take everything of one colour, use **the eyedropper**. **Distance from the colour** says how far to go from the colour you chose: at 0, only that
+  exact colour is taken, and higher up, the colours close to it are taken too.
+- To take [a tree, a house or somebody](groups.md#whole) with one click, use **Whole thing**.
 
-**Right-click in the view**, without moving the mouse:
+If the selection hides what is behind it, press ++h++ to hide it, and ++shift+h++ to show everything again. If you will need it later, press
+++ctrl+g++ to turn it into a [group](groups.md).
 
-- **Export the selection…** writes [a file](export.md) with these points only. The splat does not change.
-- **Import a splat…** adds [another splat](groups.md#import) to this one.
+There is more under a **right-click in the view**, as long as you do not move the mouse. **Export the selection…** writes [a file](export.md) with
+these points only, without changing the splat. **Import a splat…** adds [another splat](groups.md#import) to this one.
 
-++ctrl+z++ brings back the points you have just deleted. **Edit > Bring back every deleted point** brings them all back, even much later.
+And if you deleted too much, ++ctrl+z++ brings back the points you have just deleted. Even much later, **Edit > Bring back every deleted point** brings
+them all back.
 
 ### With a box or a sphere { #inside }
 
 ![A box around the subject, with the outside chosen](images/inside.png)
 
-This is the best way to keep a subject and remove everything around it.
+To keep a subject and remove everything around it, this is the best way: you put a box around it, and delete what is outside.
 
 1. Choose **Box** or **Sphere** in the bar at the bottom.
-2. Place it: ++t++ moves it, ++r++ rotates the box and ++s++ changes its size. You can also [type or drag the numbers](shortcuts.md#numbers).
-3. Press **Inside** or **Outside**. The points on that side are selected and turn yellow. If you move the box, the selection follows.
+2. Place it: ++t++ moves it, ++r++ rotates the box and ++s++ changes its size. To be exact, you can [type or drag the numbers](shortcuts.md#numbers).
+3. Press **Inside** or **Outside**. The points on that side are selected and turn yellow. You can still move the box, and the selection follows.
 4. Press **Delete** or ++del++.
 
-To select with several boxes, choose **add** in the **Selection mode** group, then press **Inside** at each place you put the box.
+When one box is not enough, choose **add** in the **Selection mode** group, then press **Inside** at each place you put the box.
 
 ## Save a picture { #picture }
 
@@ -123,13 +133,17 @@ To select with several boxes, choose **add** in the **Selection mode** group, th
 3. Choose **PNG** or **JPEG**, then the size: that of the view, twice or four times as large.
 4. Press **Save…**.
 
-The picture shows the same thing as the view, without the grid or the tools. In a PNG, **Transparent background** keeps what is empty
-transparent. On a black background, its brightest edges can look slightly darker. A size too large for the graphics card cannot be chosen.
+You get what you see in the view, without the grid or the tools.
+
+To lay the picture over another one, choose PNG and **Transparent background**: what is empty stays transparent. On a black background, its brightest
+edges can look slightly darker.
+
+If one of the sizes cannot be chosen, it is too large for the graphics card.
 
 ## The picture in the list
 
-Each splat gets a small picture the first time it is opened. To choose it yourself, press **Thumbnail**, frame the view in the square, then
-press **Take the picture**.
+A splat gets its small picture the first time you open it. If you would rather choose it yourself, press **Thumbnail**, frame the view in the square,
+then press **Take the picture**.
 
 ## Right-click in the list { #list-menu }
 
@@ -144,9 +158,10 @@ press **Take the picture**.
 
 ## Your work is kept
 
-++ctrl+s++ saves the project next to the splat, in a `.gsproj` file. The original splat is never changed. ++ctrl+shift+s++ saves a copy under
-another name.
+Press ++ctrl+s++ to save. Your project goes next to the splat, in a `.gsproj` file, and the original splat is never changed. To try something else
+without losing this version, press ++ctrl+shift+s++: it saves a copy under another name.
 
-A deleted splat goes to the Windows recycle bin. With **File > Show the recycle bin**, or ++f8++, you can put it back or delete it for good.
+A deleted splat is not lost either, because it goes to the Windows recycle bin. Open **File > Show the recycle bin**, or press ++f8++, to put it back
+or to delete it for good.
 
-See also: [every shortcut](shortcuts.md).
+You will find [every shortcut](shortcuts.md) on a page of its own.

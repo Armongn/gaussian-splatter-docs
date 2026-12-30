@@ -6,11 +6,13 @@ icon: material/rotate-orbit
 
 ![L'onglet Voir et modifier](images/view.png){ .pc-shot }
 
-Déplacez-vous dans la scène, sélectionnez ce qui gêne et effacez-le. La barre du bas contient les outils, en quatre groupes : historique,
-sélection, placement et nettoyage. À gauche, la liste montre une petite image de chaque splat. Dans une fenêtre étroite, les boutons du haut
-ne montrent que leur icône. Laissez le pointeur sur l'un d'eux pour lire ce qu'il fait.
+C'est ici que vous vous promenez dans la scène, que vous sélectionnez ce qui gêne et que vous l'effacez. Vos splats sont dans la liste, à gauche,
+chacun avec une petite image. Les outils sont dans la barre du bas, en quatre groupes : historique, sélection, placement et nettoyage. Quand la fenêtre
+est étroite, les boutons du haut ne montrent que leur icône : laissez le pointeur sur l'un d'eux pour lire ce qu'il fait.
 
 ## Se déplacer
+
+Si vous ne retenez qu'un geste aujourd'hui, que ce soit le double-clic : il choisit le point autour duquel vous tournez.
 
 | Geste | Effet |
 |---|---|
@@ -20,17 +22,19 @@ ne montrent que leur icône. Laissez le pointeur sur l'un d'eux pour lire ce qu'
 | Double-clic | Tourner autour de ce point |
 | Clic, puis ++period++ ou ++f++ | S'approcher de ce qui est sous la souris et tourner autour |
 
-**Orthographique** retire la perspective, pour comparer les longueurs. Ce mode reste actif quand vous tournez.
+Un splat s'ouvre sur la partie la plus filmée de la scène. Quand vous êtes perdu, ++shift+f++ vous ramène à cette vue. Vous pouvez aussi aller voir une
+autre scène : tant que l'application reste ouverte, vous retrouvez chacune comme vous l'avez laissée.
 
-Le pavé numérique marche comme dans Blender : 1 montre la scène de face, 3 de côté et 7 de dessus, et 5 met ou retire la perspective. Voir
-[la liste complète](shortcuts.md).
+Le pavé numérique marche comme dans Blender : 1 montre la scène de face, 3 de côté et 7 de dessus, et 5 met ou retire la perspective. Les autres touches
+sont dans [la liste complète](shortcuts.md).
 
-Un splat s'ouvre sur la partie la plus filmée de la scène. ++shift+f++ revient à cette vue. Tant que l'application reste ouverte, vous
-retrouvez chaque scène comme vous l'avez laissée.
+Avec la perspective, il est difficile de comparer deux longueurs. **Orthographique** la retire, et elle ne revient pas quand vous tournez.
 
 ## Changer l'affichage { #affichage }
 
 ![Les quatre affichages d'une même scène](images/display.png)
+
+L'image finale ne dit pas comment le splat est fait. Pour le voir, changez d'affichage avec ++shift+1++ à ++shift+5++, dans cet ordre :
 
 | Affichage | Montre |
 |---|---|
@@ -40,44 +44,47 @@ retrouvez chaque scène comme vous l'avez laissée.
 | **Contours** | Son bord |
 | **Profondeur** | La distance à la caméra, en noir et blanc |
 
-++shift+1++ à ++shift+5++ passent de l'un à l'autre, dans cet ordre.
+Vous pouvez aussi rendre plus gros ou plus fin ce qui est dessiné, avec **Taille**. Le curseur s'arrête sur la taille normale, et le bouton à sa droite
+y revient. **Harmoniques** concerne les reflets : à 0, vous voyez la couleur seule, et à 3, tous les reflets. Essayez sans crainte, car le fichier
+exporté ne change pas.
 
-**Taille** rend plus gros ou plus fin ce qui est dessiné. Le curseur s'arrête sur la taille normale, et le bouton à sa droite y revient.
-**Harmoniques** va de 0, qui montre la couleur seule, à 3, qui montre tous les reflets. Rien de cela ne change le fichier exporté.
-
-**Affichage > Histogramme des points** et **Affichage > Couleurs et position en chiffres** ouvrent deux panneaux pour un travail plus fin.
+Pour un travail plus fin, le menu a deux autres panneaux : **Affichage > Histogramme des points** et **Affichage > Couleurs et position en chiffres**.
 
 ## Flou et profondeur { #effets }
 
 ![La même vue avec le flou d'objectif, puis en profondeur](images/effects.png)
 
-Le bouton en forme d'œil, à droite de la vue, ouvre les options d'affichage. Les **Effets** sont tout en haut. Ils ne modifient pas le splat,
-et la grille est cachée tant que l'un d'eux est affiché.
+Appuyez sur le bouton en forme d'œil, à droite de la vue, pour ouvrir les options d'affichage. Les **Effets** sont tout en haut. Ils changent seulement
+ce que vous voyez, jamais le splat, et la grille est cachée tant que l'un d'eux est affiché.
 
-**Flou d'objectif** rend flou ce qui est plus près ou plus loin que l'endroit net, comme dans une photo. Réglez sa **Force**, puis l'endroit
-net :
+**Flou d'objectif** donne le même effet que sur une photo : un endroit est net, et ce qui est plus près ou plus loin devient flou. Réglez sa **Force**, puis dites où
+se trouve l'endroit net.
 
-- **Choisir dans la vue** : cliquez ensuite sur ce qui doit être net. Glisser tourne toujours la vue.
-- **Distance nette** : tapez la distance à la caméra.
-- **Milieu de la vue** : ce qui est au centre est toujours net, même quand vous vous déplacez.
+- Si vous le voyez, appuyez sur **Choisir dans la vue** et cliquez dessus. Glisser tourne toujours la vue.
+- Si vous savez à quelle distance il est de la caméra, tapez-la dans **Distance nette**.
+- Si vous comptez vous déplacer, prenez **Milieu de la vue** : ce qui est au centre est toujours net.
 
-**Profondeur** montre ce qui est proche en blanc et ce qui est loin en noir. Avec **Automatique**, les gris s'adaptent à ce que vous voyez.
-Sans, vous choisissez les deux distances, **Blanc à** et **Noir à**. **Inverser** échange le noir et le blanc.
+Dans **Profondeur**, ce qui est proche est blanc et ce qui est loin est noir. Avec **Automatique**, les gris s'adaptent à ce que vous voyez. Sans, vous
+choisissez vous-même les deux distances, **Blanc à** et **Noir à**. Il vous faut le contraire ? **Inverser** échange le noir et le blanc.
 
 ## Quatre vues { #quatre-vues }
 
 ![Dessus, perspective, face et côté en même temps](images/four.png)
 
-**4 vues**, ou ++q++, montre la scène de dessus, en perspective, de face et de côté. Les quatre bougent ensemble, chacune avec sa grille.
-Tous les outils marchent dans la vue sous la souris, ce qui est pratique pour sélectionner ce qui flotte sans toucher au sujet.
+Appuyez sur **4 vues**, ou ++q++, pour voir la scène de dessus, en perspective, de face et de côté, tout à la fois. Les quatre bougent ensemble, chacune
+avec sa grille.
+
+Tous les outils marchent dans la vue sous la souris. Quand quelque chose flotte devant le sujet, vous pouvez donc aller le sélectionner dans la vue où il
+en est séparé.
 
 ## Revoir le film { #film }
 
-**Caméra**, ou le 0 du pavé numérique, montre la scène comme la caméra l'a filmée. ++space++ lance et arrête la lecture.
+Appuyez sur **Caméra**, ou sur le 0 du pavé numérique, et vous voyez la scène comme la caméra l'a filmée. ++space++ lance et arrête la lecture.
 
-- Sur la ligne de temps, la molette agrandit là où est la souris. Un double-clic montre de nouveau tout le film.
-- **−1** et **+1**, ou les flèches ++left++ et ++right++, avancent ou reculent d'une image.
-- **Ajouter du détail d'ici** rend plus net [un passage du film](convert.md#passage).
+Sur la ligne de temps, la molette agrandit là où est la souris, et un double-clic montre de nouveau tout le film. Pour avancer ou reculer d'une image,
+servez-vous de **−1** et **+1**, ou des flèches ++left++ et ++right++.
+
+Vous tombez sur un passage qui manque de netteté ? **Ajouter du détail d'ici** rend plus net [ce passage du film](convert.md#passage).
 
 ## Sélectionner et effacer
 
@@ -85,39 +92,41 @@ Tous les outils marchent dans la vue sous la souris, ce qui est pratique pour s�
 2. Entourez les points.
 3. Appuyez sur ++del++.
 
-Le groupe **Mode de sélection**, à côté des outils, dit ce que fait la sélection suivante : remplacer la précédente, s'y ajouter ou en
-retirer. ++shift++ ajoute et ++ctrl++ retire, le temps d'une sélection. Avec le dernier bouton, ce qui est caché derrière est sélectionné
+Il est rare de tout prendre du premier coup. Maintenez ++shift++ pour ajouter à ce qui est déjà sélectionné, ou ++ctrl++ pour en retirer. Quand il y a
+beaucoup à ajouter ou à retirer, choisissez-le une fois pour toutes dans le groupe **Mode de sélection**, à côté des outils, au lieu de tenir une touche :
+la sélection suivante peut remplacer la précédente, s'y ajouter ou en retirer. Avec le dernier bouton du groupe, ce qui est caché derrière est sélectionné
 aussi.
 
-- **La pipette** choisit une couleur. **Éloignement de la couleur** dit jusqu'où aller : à 0, seule la couleur exacte est prise, et plus
-  haut, celles qui s'en approchent le sont aussi.
-- **Objet entier** prend [un arbre, une maison ou quelqu'un](groups.md#entier) d'un seul clic.
-- ++h++ cache la sélection, et ++shift+h++ remontre tout.
+Entourer n'est pas toujours le plus rapide.
 
-Pour faire d'une sélection un [groupe](groups.md), appuyez sur ++ctrl+g++.
+- Pour prendre tout ce qui est d'une couleur, servez-vous de **la pipette**. **Éloignement de la couleur** dit jusqu'où aller à partir de la couleur
+  choisie : à 0, seule cette couleur exacte est prise, et plus haut, celles qui s'en approchent le sont aussi.
+- Pour prendre [un arbre, une maison ou quelqu'un](groups.md#entier) d'un seul clic, servez-vous d'**Objet entier**.
 
-**Clic droit dans la vue**, sans bouger la souris :
+Si la sélection vous cache ce qu'il y a derrière, ++h++ la fait disparaître, et ++shift+h++ remontre tout. Si vous devez vous en resservir plus tard,
+faites-en un [groupe](groups.md) avec ++ctrl+g++.
 
-- **Exporter la sélection…** écrit [un fichier](export.md) avec ces points seulement. Le splat ne change pas.
-- **Importer un splat…** ajoute [un autre splat](groups.md#importer) à celui-ci.
+Un **clic droit dans la vue**, sans bouger la souris, propose encore deux choses. **Exporter la sélection…** écrit [un fichier](export.md) avec ces points
+seulement, sans changer le splat. **Importer un splat…** ajoute [un autre splat](groups.md#importer) à celui-ci.
 
-++ctrl+z++ remet les points que vous venez d'effacer. **Modifier > Rétablir tous les points supprimés** les remet tous, même bien plus tard.
+Et si vous en avez trop effacé, ++ctrl+z++ remet les points que vous venez de supprimer. Même bien plus tard, **Modifier > Rétablir tous les points
+supprimés** les remet tous.
 
 ### Avec une boîte ou une sphère { #interieur }
 
 ![Une boîte autour du sujet, l'extérieur choisi](images/inside.png)
 
-C'est le plus simple pour garder un sujet et retirer tout ce qui l'entoure.
+Pour garder un sujet et retirer tout ce qui l'entoure, c'est le plus simple : vous mettez une boîte autour, et vous supprimez ce qui est dehors.
 
 1. Choisissez **Boîte** ou **Sphère** dans la barre du bas.
-2. Placez-la : ++t++ la déplace, ++r++ tourne la boîte et ++s++ change sa taille. Vous pouvez aussi [taper ou tirer les
+2. Placez-la : ++t++ la déplace, ++r++ tourne la boîte et ++s++ change sa taille. Pour être précis, vous pouvez [taper ou tirer les
    nombres](shortcuts.md#nombres).
-3. Appuyez sur **Intérieur** ou **Extérieur**. Les points de ce côté sont sélectionnés et deviennent jaunes. Si vous déplacez la boîte, la
+3. Appuyez sur **Intérieur** ou **Extérieur**. Les points de ce côté sont sélectionnés et deviennent jaunes. Vous pouvez encore déplacer la boîte, la
    sélection suit.
 4. Appuyez sur **Supprimer** ou ++del++.
 
-Pour sélectionner avec plusieurs boîtes, choisissez **ajouter** dans le groupe **Mode de sélection**, puis appuyez sur **Intérieur** à
-chaque endroit où vous placez la boîte.
+Quand une boîte ne suffit pas, choisissez **ajouter** dans le groupe **Mode de sélection**, puis appuyez sur **Intérieur** à chaque endroit où vous placez
+la boîte.
 
 ## Enregistrer une image { #image }
 
@@ -128,13 +137,17 @@ chaque endroit où vous placez la boîte.
 3. Choisissez **PNG** ou **JPEG**, puis la taille : celle de la vue, le double ou le quadruple.
 4. Appuyez sur **Enregistrer…**.
 
-L'image montre la même chose que la vue, sans la grille ni les outils. Dans un PNG, **Fond transparent** garde transparent ce qui est vide.
-Sur un fond noir, ses bords les plus clairs peuvent paraître un peu plus sombres. Une taille trop grande pour la carte graphique ne peut pas être choisie.
+Vous obtenez ce que vous voyez dans la vue, sans la grille ni les outils.
+
+Pour poser l'image sur une autre, choisissez PNG et **Fond transparent** : ce qui est vide reste transparent. Sur un fond noir, ses bords les plus clairs
+peuvent paraître un peu plus sombres.
+
+Si l'une des tailles ne peut pas être choisie, c'est qu'elle est trop grande pour la carte graphique.
 
 ## L'image dans la liste
 
-Chaque splat reçoit une petite image à sa première ouverture. Pour la choisir vous-même, appuyez sur **Vignette**, cadrez la vue dans le
-carré, puis appuyez sur **Prendre l'image**.
+Un splat reçoit sa petite image la première fois que vous l'ouvrez. Si vous préférez la choisir vous-même, appuyez sur **Vignette**, cadrez la vue dans
+le carré, puis appuyez sur **Prendre l'image**.
 
 ## Clic droit dans la liste { #list-menu }
 
@@ -149,10 +162,10 @@ carré, puis appuyez sur **Prendre l'image**.
 
 ## Votre travail est gardé
 
-++ctrl+s++ enregistre le projet à côté du splat, dans un fichier `.gsproj`. Le splat d'origine n'est jamais modifié. ++ctrl+shift+s++ enregistre une copie sous un autre
-nom.
+Appuyez sur ++ctrl+s++ pour enregistrer. Votre projet va à côté du splat, dans un fichier `.gsproj`, et le splat d'origine n'est jamais modifié. Pour
+essayer autre chose sans perdre cette version, ++ctrl+shift+s++ enregistre une copie sous un autre nom.
 
-Un splat supprimé va dans la corbeille de Windows. Avec **Fichier > Afficher la corbeille**, ou ++f8++, vous pouvez le remettre en place ou
-l'effacer pour de bon.
+Un splat supprimé n'est pas perdu non plus, car il va dans la corbeille de Windows. Ouvrez **Fichier > Afficher la corbeille**, ou appuyez sur ++f8++,
+pour le remettre en place ou l'effacer pour de bon.
 
-Voir aussi : [tous les raccourcis](shortcuts.md).
+[Tous les raccourcis](shortcuts.md) sont sur une page à eux.
