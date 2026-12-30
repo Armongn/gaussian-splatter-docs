@@ -5,15 +5,15 @@ icon: material/web
 
 # Un splat dans une page web
 
-Avant tout, [nettoyez](../clean.md) la scène, puis utilisez **Alléger**, car vos visiteurs devront la télécharger. Restez en dessous de
-quelques dizaines de mégaoctets.
+Vos visiteurs devront télécharger la scène : commencez donc par la rendre légère. [Nettoyez](../clean.md)-la, utilisez ensuite **Alléger**, et restez
+en dessous de quelques dizaines de mégaoctets.
 
 ## Dans une page de votre site { #site }
 
 1. Appuyez sur **Exporter…** et choisissez **Dossier pour un site web**.
-2. Dans **Reflets**, **Aucun, le plus petit fichier** suffit souvent.
+2. Regardez **Reflets** : **Aucun, le plus petit fichier** suffit souvent.
 3. Choisissez le dossier et le nom, puis appuyez sur **Exporter**.
-4. Appuyez sur **Copier la ligne**, en bas de la fenêtre.
+4. Quand c'est fini, appuyez sur **Copier la ligne**, en bas de la fenêtre.
 5. Mettez le dossier entier sur votre site, à côté de votre page.
 6. Collez la ligne dans la page, là où le splat doit apparaître :
 
@@ -21,16 +21,20 @@ quelques dizaines de mégaoctets.
 <iframe src="mon-splat/index.html" title="mon-splat" style="width: 100%; aspect-ratio: 16 / 9; border: 0" allow="fullscreen; xr-spatial-tracking" loading="lazy"></iframe>
 ```
 
-Le dossier contient tout : la vue 3D, le splat et `exemple.html`, une page qui le montre. Rien n'est chargé depuis un autre site. Pour
-exporter de nouveau la même scène, choisissez le même dossier : seuls les fichiers de l'export sont remplacés. Un dossier qui contient autre
-chose est refusé.
+Tout ce qu'il faut à la page est dans ce dossier : la vue 3D, le splat et `exemple.html`, une page qui le montre. Rien n'est chargé depuis un autre
+site.
+
+Quand vous modifiez la scène et l'exportez de nouveau, choisissez le même dossier. Seuls les fichiers de l'export sont remplacés. Un dossier qui
+contient autre chose est refusé.
 
 !!! note "Sur le disque, la page reste vide"
-    Un navigateur ne charge ce dossier que depuis un site. Pour l'essayer sans site, utilisez l'autre format, décrit ci-dessous.
+    C'est normal : un navigateur ne charge ce dossier que depuis un site. Si vous voulez essayer la scène sans site, prenez l'autre format, juste
+    en dessous.
 
 ## Un seul fichier à envoyer { #file }
 
 1. Appuyez sur **Exporter…** et choisissez **.html, page à ouvrir dans un navigateur**.
 2. Double-cliquez sur le fichier pour l'essayer.
 
-Ce fichier contient la scène et sa vue 3D : la personne qui l'ouvre n'a rien à installer. Il est un tiers plus lourd que le dossier.
+La scène et sa vue 3D sont toutes les deux dedans, donc la personne qui ouvre le fichier n'a rien à installer. En contrepartie, il est un tiers plus
+lourd que le dossier.

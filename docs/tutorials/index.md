@@ -5,8 +5,8 @@ icon: material/school-outline
 
 # Tutorials
 
-Each tutorial takes you through one thing, step by step, from start to finish.
+Each of these tutorials does one thing, from start to finish. Follow it with a scene of your own.
 
-- [Your first splat](first-splat.md): from the video to the exported file.
-- [Tidy a scene with the four views](tidy.md): remove what floats without touching the subject.
-- [A splat on a web page](web-page.md): one file that opens in any browser.
+- [Your first splat](first-splat.md): you have a video, and you want to go all the way to the exported file.
+- [Tidy a scene with the four views](tidy.md): something floats around the subject, and you want to remove it without touching the subject.
+- [A splat on a web page](web-page.md): you want to show your scene to anyone, in one file that opens in any browser.

@@ -10,7 +10,7 @@ hide:
 
 ## easySplat for Windows
 
-easySplat turns videos or photos into splats, on your own PC. It is free, professional use included: see the [licence](../licence.md).
+easySplat turns your videos or photos into splats, on your own PC. It is free, professional use included: see the [licence](../licence.md).
 
 <div class="app-dl" markdown>
 [:fontawesome-brands-windows: Download the installer <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-setup.exe){ .md-button .md-button--primary .app-dl-win }
@@ -22,29 +22,30 @@ easySplat turns videos or photos into splats, on your own PC. It is free, profes
 <p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
-- Windows 11, 64-bit, with an **NVIDIA** graphics card, preferably with 8 GB of memory or more.
-- **The installer** puts easySplat in the Start menu, and on the desktop if you like. A newer installer replaces the older version and keeps
-  your files.
-- **The portable version** is a folder you unpack wherever you like. Nothing is written elsewhere on the PC.
+Your PC needs Windows 11, 64-bit, and an **NVIDIA** graphics card, preferably with 8 GB of memory or more.
+
+Which one should you take? **The installer** puts easySplat in the Start menu, and on the desktop if you like. When a newer one comes out, open it:
+it replaces the older version and keeps your files. **The portable version** is a folder you unpack wherever you like, and nothing is written
+elsewhere on the PC.
 
 ## Open it the first time
 
 1. Open `easySplat-setup.exe` and press **Install**. With the portable version, right-click the `.zip`, choose **Extract all**, then open
    `easySplat.exe`.
-2. If Windows says “Windows protected your PC”, click **More info**, then **Run anyway**. easySplat is not signed yet, so Windows does not
-   know its publisher.
+2. If Windows says “Windows protected your PC”, click **More info**, then **Run anyway**. It says so because easySplat is not signed yet, and
+   Windows does not know its publisher.
 
-For the details, and to update or uninstall, see [Install](../install.md).
+[Install](../install.md) goes into more detail, and explains how to update or uninstall.
 
-New here? Start with [Your first splat](../tutorials/first-splat.md).
+If you are new here, you can go straight on to [your first splat](../tutorials/first-splat.md).
 
 ## easySplatCamera for Android
 
-[easySplatCamera](../phone.md) records the phone's sensors while it films, so that the scene comes out at its real size.
+[easySplatCamera](../phone.md) records the phone's sensors at the same time as it films. That is what gives the scene its real size.
 
 **Soon on Google Play.** [Contact me](https://www.vincentlemoigne.com/contact) if you want to be one of the beta testers.
 
-Meanwhile, any phone or camera will do. The application also has its [privacy policy](../privacy.md).
+Until then, any phone or camera will do. You can already read the application's [privacy policy](../privacy.md).
 
 ## The free software inside easySplat
 

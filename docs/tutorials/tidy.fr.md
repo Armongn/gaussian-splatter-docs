@@ -5,17 +5,20 @@ icon: material/view-grid-outline
 
 # Ranger une scène avec les quatre vues
 
-Ce qui flotte devant le sujet dans une vue se trouve à côté de lui dans une autre, et c'est là qu'il faut le sélectionner.
+Un paquet de brume flotte devant une maison. Si vous l'entourez depuis là, vous risquez de prendre un bout du mur avec. Regardez la même scène de
+dessus ou de côté : la brume se trouve maintenant à côté de la maison, et vous pouvez la sélectionner toute seule. C'est à cela que servent les
+quatre vues.
 
 ![Dessus, perspective, face et côté en même temps](../images/four.png){ .pc-shot .below }
 
 1. Dans **Voir et modifier**, appuyez sur **4 vues**, ou ++q++.
-2. Placez la souris sur une vue. La molette sert à zoomer, et le bouton du milieu à déplacer la vue.
+2. Placez la souris sur une vue. Vous zoomez avec la molette, et vous déplacez la vue avec le bouton du milieu.
 3. Dans la barre du bas, choisissez le **rectangle**.
-4. Trouvez la vue où les points perdus sont séparés du sujet, et entourez-les. Maintenez ++shift++ pour ajouter des points, ou ++ctrl++ pour
-   en retirer.
+4. Cherchez la vue où les points perdus sont séparés du sujet, et entourez-les. S'il en manque, maintenez ++shift++ pour les ajouter. S'il y en a
+   trop, maintenez ++ctrl++ pour en retirer.
 5. Vérifiez dans les trois autres vues que seul ce qui doit partir est sélectionné.
-6. Appuyez sur ++del++. En cas d'erreur, appuyez sur ++ctrl+z++.
-7. Appuyez à nouveau sur ++q++ pour revenir à une seule vue, et sur ++ctrl+s++ pour enregistrer.
+6. Appuyez sur ++del++. Si c'était une erreur, appuyez sur ++ctrl+z++.
+7. Appuyez à nouveau sur ++q++ pour revenir à une seule vue, puis sur ++ctrl+s++ pour enregistrer.
 
-Le mieux est de commencer par [Nettoyer](../clean.md), qui retire à lui seul le plus gros de la brume.
+Ne faites pas tout à la main pour autant. Commencez par [Nettoyer](../clean.md), qui retire à lui seul le plus gros de la brume, et gardez les
+quatre vues pour ce qui reste.
