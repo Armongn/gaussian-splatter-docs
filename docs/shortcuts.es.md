@@ -95,7 +95,7 @@ Estos gestos funcionan con todos los números que la aplicación permite cambiar
 | ++del++ o ++x++ | Borrar la selección |
 | ++ctrl+z++ / ++ctrl+shift+z++ | Deshacer / rehacer |
 | ++ctrl+o++ | Abrir un splat |
-| ++ctrl+s++ | Guardar el proyecto |
+| ++ctrl+s++ | Guardar el proyecto, o el objeto 3D mostrado |
 | ++ctrl+shift+s++ | Guardar una copia del proyecto |
 | ++ctrl+shift+e++ | Exportar |
 | ++f8++ | Mostrar la papelera |

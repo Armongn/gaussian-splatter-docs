@@ -95,7 +95,7 @@ These gestures work on every number the application lets you change.
 | ++del++ or ++x++ | Delete the selection |
 | ++ctrl+z++ / ++ctrl+shift+z++ | Undo / redo |
 | ++ctrl+o++ | Open a splat |
-| ++ctrl+s++ | Save the project |
+| ++ctrl+s++ | Save the project, or the 3D object shown |
 | ++ctrl+shift+s++ | Save a copy of the project |
 | ++ctrl+shift+e++ | Export |
 | ++f8++ | Show the recycle bin |

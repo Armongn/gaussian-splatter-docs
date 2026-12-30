@@ -54,4 +54,6 @@ La versión DEV tiene cuatro herramientas más, para las [fachadas](facade.md):
 
 ## Guardarlo { #save-it }
 
-**Exportar…** escribe el objeto como se muestra, con un nombre nuevo. El archivo abierto nunca se reemplaza.
+++ctrl+s++, o **Guardar**, escribe el objeto sobre su propio archivo: la versión anterior se reemplaza. ++ctrl+z++ sigue funcionando después.
+
+**Exportar…** lo escribe con un nombre nuevo y deja el archivo abierto como está.
