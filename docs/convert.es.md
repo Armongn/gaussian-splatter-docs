@@ -15,24 +15,23 @@ Un video da un splat. Una carpeta de fotos también, e incluso una sola foto. To
 
 La imagen de la derecha se vuelve más nítida a medida que se calcula la escena. Puede ampliarla con la rueda.
 
+Empiece con **Baja**: si la escena es buena, después puede [agregarle detalle](#add-detail).
+
 | Calidad | Para |
 |---|---|
 | Baja | Comprobar en unos minutos que el video sirve |
 | Media | La mayoría de las escenas |
 | Alta | Una escena grande, o una que verá muy de cerca |
 
-Empiece con **Baja**: si la escena es buena, después puede [agregarle detalle](#add-detail).
-
 ## Un objeto 3D directamente { #object }
 
 En **Convertir en**, elija **Un objeto 3D (.obj)** o **(.fbx)** en lugar de **Un splat**. La conversión termina entonces haciendo la malla y
 su textura, lo que toma de uno a tres minutos más.
 
-- **Ajustes…** abre [los ajustes del objeto](export.md#mesh).
-- **Conservar también el splat**: si esta casilla no está marcada, al final solo queda el objeto. Si el objeto no se puede hacer, el splat se
-  conserva.
+**Ajustes…** abre [los ajustes del objeto](export.md#mesh). Si la casilla **Conservar también el splat** no está marcada, al final solo queda el
+objeto. Si el objeto no se puede hacer, el splat se conserva.
 
-Vea también: [ver un objeto 3D y limpiarlo](objects.md).
+Después puede [ver el objeto 3D y limpiarlo](objects.md).
 
 ## Poner en pausa y reanudar { #pause-and-resume }
 
@@ -46,10 +45,10 @@ clic derecho en ese splat le permite **continuar** en calidad media o alta desde
 
 ## Mientras calcula { #while }
 
-Hay dos maneras de trabajar. Se elige una debajo de las calidades, y puede cambiarla cuando quiera:
+Se puede trabajar de dos maneras. Se elige una debajo de las calidades, y puede cambiarla cuando quiera.
 
-- **Ver cómo se construye el splat**: aparece una imagen nueva cada pocos segundos, y la vista 3D sigue abierta.
-- **Terminar lo más rápido posible**: toda la tarjeta gráfica se dedica al cálculo, sin imagen ni vista 3D hasta el final.
+Con **Ver cómo se construye el splat**, aparece una imagen nueva cada pocos segundos, y la vista 3D sigue abierta. Con **Terminar lo más rápido
+posible**, toda la tarjeta gráfica se dedica al cálculo, sin imagen ni vista 3D hasta el final.
 
 ## La cola { #queue }
 
@@ -58,11 +57,13 @@ Hay dos maneras de trabajar. Se elige una debajo de las calidades, y puede cambi
 La pestaña **Cola** muestra todo lo que se está calculando (conversiones, detalle que se agrega, exportaciones) y después lo que acaba de
 terminar.
 
-- Arrastre una línea para cambiar el orden, o haga clic en su cruz para quitarla.
-- La pestaña misma indica el avance de toda la cola: **62 % · 3/4** significa que va en la tercera conversión de cuatro.
-- **Convertir**, en la línea de una fuente, la pone antes que todas las demás.
-- **Cancelar la cola** quita todo lo que espera. Nada de lo ya calculado se pierde, y **Recuperar la cola**, en el
-  mensaje que aparece, la trae de regreso.
+Arrastre una línea para cambiar el orden, o haga clic en su cruz para quitarla. **Convertir**, en la línea de una fuente, la pone antes que todas las
+demás.
+
+La pestaña misma indica el avance de toda la cola: **62 % · 3/4** significa que va en la tercera conversión de cuatro.
+
+**Cancelar la cola** quita todo lo que espera. Nada de lo ya calculado se pierde, y **Recuperar la cola**, en el mensaje que aparece, la trae de
+regreso.
 
 ## Agregar detalle { #add-detail }
 
@@ -98,8 +99,10 @@ entonces el lugar de la anterior, que ++ctrl+z++ recupera.
 3. Ajuste la duración de la parte en la línea de tiempo. Un clic derecho agrega otra parte.
 4. Presione **Aplicar**.
 
-Solo recibe más detalle lo que muestra esa parte, así que bastan unos minutos. En la línea de tiempo, unas rayas señalan los momentos del video
-que no encontraron su lugar en la escena: elija una parte junto a ellas. Si falla al agregar el detalle, **Cambiar…** vuelve a abrir sus ajustes.
+Solo recibe más detalle lo que muestra esa parte, así que bastan unos minutos.
+
+En la línea de tiempo, unas rayas señalan los momentos del video que no encontraron su lugar en la escena: elija una parte junto a ellas. Si falla al
+agregar el detalle, **Cambiar…** vuelve a abrir sus ajustes.
 
 ### Quedarse dentro de lo que conservó { #stay-inside-what-you-kept }
 

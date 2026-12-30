@@ -37,11 +37,12 @@ La malla sigue el muro: cuadrados regulares, y un borde recto alrededor de cada 
 
 ## Filmar el edificio { #film-the-building }
 
-- Camine a lo largo de la fachada, de frente a ella, y luego fílmela en diagonal desde cada una de sus dos esquinas. Un muro visto desde un solo lugar
-  queda borroso.
-- Conserve siempre en la imagen buena parte de lo que ya se veía: avance despacio y no gire en el mismo lugar.
-- Un cielo nublado es mejor que el sol: no deja sombras duras en la textura y hay menos reflejos en los vidrios.
-- Lo que la cámara no vio, como la parte alta del techo cuando se filma desde el suelo, no quedará limpio.
+Camine a lo largo de la fachada, de frente a ella, y luego fílmela en diagonal desde cada una de sus dos esquinas. Un muro visto desde un solo lugar
+queda borroso. Conserve siempre en la imagen buena parte de lo que ya se veía: avance despacio y no gire en el mismo lugar.
+
+Un cielo nublado es mejor que el sol: no deja sombras duras en la textura y hay menos reflejos en los vidrios.
+
+Lo que la cámara no vio, como la parte alta del techo cuando se filma desde el suelo, no quedará limpio.
 
 Lo demás es igual que para cualquier splat: vea [Filmar bien](film.md).
 

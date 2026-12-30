@@ -10,18 +10,19 @@ Un objeto 3D es una superficie hecha de caras, con una textura: es lo que leen B
 
 ## Hacer uno { #make-one }
 
-- Desde un splat abierto: presione **Exportar…** y elija `.obj` o `.fbx`. Vea [los ajustes](export.md#mesh).
-- Directamente desde un video: elíjalo en la pestaña **Fuentes**, en **Convertir en**. Vea [Convertir](convert.md#object).
+Desde un splat abierto, presione **Exportar…** y elija `.obj` o `.fbx`. Vea [los ajustes](export.md#mesh).
+
+Directamente desde un video, elíjalo en la pestaña **Fuentes**, en **Convertir en**. Vea [Convertir](convert.md#object).
 
 ## Verlo { #look-at-it }
 
 Puede abrirlo desde la lista, donde está debajo de su splat, o con **Archivo > Abrir un splat o un objeto 3D…**. Sirve cualquier `.obj` o `.fbx`,
 incluso uno hecho con otro programa.
 
-- **Lo que se muestra** pasa del objeto al splat de donde viene, en el mismo lugar, para que pueda compararlos.
-- **Cómo se muestra el objeto** enseña su textura, su malla, ambas, o su profundidad en blanco y negro. De ++shift+1++ a ++shift+4++ se pasa de una a
-  otra.
-- El [desenfoque de objetivo](view.md#effects) y [guardar una imagen](view.md#picture) también funcionan con un objeto.
+**Lo que se muestra** pasa del objeto al splat de donde viene, en el mismo lugar, para que pueda compararlos.
+
+**Cómo se muestra el objeto** enseña su textura, su malla, ambas, o su profundidad en blanco y negro. De ++shift+1++ a ++shift+4++ se pasa de una a
+otra. El [desenfoque de objetivo](view.md#effects) y [guardar una imagen](view.md#picture) también funcionan con un objeto.
 
 ## Limpiarlo { #clean }
 

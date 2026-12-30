@@ -24,7 +24,9 @@ consejos, vea [filmar bien](../film.md).
 ## 3. Limpiar { #3-clean }
 
 1. Presione **Limpiar**, la escoba, abajo de la vista.
-2. Presione **Automático**, mire el resultado y presione **Aplicar**. Los detalles están en [Limpiar](../clean.md).
+2. Presione **Automático**, mire el resultado y presione **Aplicar**.
+
+Los detalles están en [Limpiar](../clean.md).
 
 ## 4. Exportar { #4-export }
 

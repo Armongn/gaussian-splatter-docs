@@ -22,10 +22,10 @@ easySplat convierte videos o fotos en splats, en su propia PC. Es gratuito, tamb
 <p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
-- Windows 11, 64 bits, con una tarjeta gráfica **NVIDIA**, de preferencia con 8 GB de memoria o más.
-- **El instalador** pone easySplat en el menú Inicio, y en el escritorio si usted quiere. Un instalador más reciente reemplaza la versión anterior y
-  conserva sus archivos.
-- **La versión portátil** es una carpeta que se descomprime donde usted quiera. Nada se escribe en otra parte de la PC.
+Su PC necesita Windows 11, 64 bits, y una tarjeta gráfica **NVIDIA**, de preferencia con 8 GB de memoria o más.
+
+**El instalador** pone easySplat en el menú Inicio, y en el escritorio si usted quiere. Un instalador más reciente reemplaza la versión anterior y
+conserva sus archivos. **La versión portátil** es una carpeta que se descomprime donde usted quiera. Nada se escribe en otra parte de la PC.
 
 ## Abrirlo la primera vez { #open-it-the-first-time }
 

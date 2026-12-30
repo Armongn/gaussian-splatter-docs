@@ -22,9 +22,10 @@ usted pone donde quiera.
 
 Sus ajustes, videos y splats quedan en una carpeta `easySplat`, dentro de su carpeta de usuario.
 
-- **Actualizar**: cierre easySplat y abra el nuevo instalador. Reemplaza la versión anterior y conserva sus archivos.
-- **Desinstalar**: en Windows, abra **Configuración > Aplicaciones > Aplicaciones instaladas** y elija **easySplat**. La carpeta `easySplat`,
-  con sus splats, se queda en la PC: bórrela usted mismo si ya no la quiere.
+Para **actualizar**, cierre easySplat y abra el nuevo instalador. Reemplaza la versión anterior y conserva sus archivos.
+
+Para **desinstalar**, abra **Configuración > Aplicaciones > Aplicaciones instaladas** en Windows y elija **easySplat**. La carpeta `easySplat`,
+con sus splats, se queda en la PC: bórrela usted mismo si ya no la quiere.
 
 ## Con la versión portátil { #with-the-portable-version }
 
@@ -32,10 +33,10 @@ Sus ajustes, videos y splats quedan en una carpeta `easySplat`, dentro de su car
 2. Haga clic derecho en él y elija **Extraer todo**, en un disco rápido si es posible.
 3. En la carpeta `easySplat`, abra `easySplat.exe`.
 
-Todo se queda en esa carpeta, también sus splats.
+Todo se queda en esa carpeta, también sus splats. Para **actualizar**, descomprima la nueva versión en otro lugar y mueva ahí sus carpetas
+`A_CONVERTIR`, `SPLATS` y `EXPORTS`.
 
-- **Actualizar**: descomprima la nueva versión en otro lugar y mueva ahí sus carpetas `A_CONVERTIR`, `SPLATS` y `EXPORTS`.
-- **Pasar a la versión instalada**: mueva esas mismas carpetas a la carpeta `easySplat` de su carpeta de usuario.
+Para **pasar a la versión instalada**, mueva esas mismas carpetas a la carpeta `easySplat` de su carpeta de usuario.
 
 ## La primera vez { #the-first-time }
 

@@ -13,12 +13,10 @@ Un grupo reúne los puntos de una cosa, como una puerta, un árbol o un mueble. 
 1. [Seleccione los puntos](view.md#select-and-delete), o [un objeto entero con un clic](#whole).
 2. Presione ++ctrl+g++. La lista de los grupos se abre a la derecha.
 
+**Un clic** en un grupo selecciona sus puntos. ++shift++ suma otro grupo, y ++ctrl++ lo quita. **El ojo** lo oculta y, con ++alt++, oculta todo lo
+demás. Lo que está oculto no se selecciona, ni se borra, ni se exporta con lo demás.
+
 Un punto solo puede estar en un grupo. Los puntos que no están en ninguno están en **El resto**.
-
-- **Un clic** en un grupo selecciona sus puntos. ++shift++ suma otro grupo, y ++ctrl++ lo quita.
-- **El ojo** lo oculta. Con ++alt++, oculta todo lo demás.
-
-Lo que está oculto no se selecciona, ni se borra, ni se exporta con lo demás.
 
 ## Clic derecho en un grupo { #right-click-a-group }
 

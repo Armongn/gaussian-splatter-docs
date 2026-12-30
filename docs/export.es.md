@@ -18,11 +18,12 @@ icon: material/export-variant
 | `.fbx`, cámara | Solo el movimiento de la cámara que filmó, para un programa 3D |
 
 En **Contenido**, elija todo el splat, lo que se muestra, [la selección](view.md#select-and-delete) o un solo [grupo](groups.md). Los puntos borrados
-no se exportan, pero el tamaño y la posición que usted dio se conservan. La pestaña [Cola](convert.md#queue) guarda la lista de las exportaciones, con
-su carpeta.
+no se exportan, pero el tamaño y la posición que usted dio se conservan.
 
 Si uno de los archivos de la exportación, incluso su textura, ya está en la carpeta, **Exportar** se convierte en **Reemplazar**: nada se reemplaza sin
 que usted lo sepa. Si una exportación falla o se detiene, los archivos que estaban ahí se quedan como estaban.
+
+La pestaña [Cola](convert.md#queue) guarda la lista de las exportaciones, con su carpeta.
 
 ## Una malla con su textura { #mesh }
 

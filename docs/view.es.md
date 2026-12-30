@@ -20,17 +20,19 @@ muestran su icono: deje el puntero sobre uno para leer qué hace.
 | Doble clic | Girar alrededor de ese punto |
 | Clic y luego ++period++ o ++f++ | Acercarse a lo que está bajo el puntero y girar a su alrededor |
 
-**Ortográfica** quita la perspectiva, para poder comparar longitudes. Se conserva al girar.
+Un splat se abre en la parte que más se filmó. ++shift+f++ regresa a esa vista. Mientras la aplicación siga abierta, cada escena vuelve como la
+dejó.
 
 El teclado numérico funciona como en Blender: 1 muestra la escena de frente, 3 de lado y 7 desde arriba, y 5 pone o quita la perspectiva. Vea
 [la lista completa](shortcuts.md).
 
-Un splat se abre en la parte que más se filmó. ++shift+f++ regresa a esa vista. Mientras la aplicación siga abierta, cada escena vuelve como la
-dejó.
+**Ortográfica** quita la perspectiva, para poder comparar longitudes. Se conserva al girar.
 
 ## Cambiar lo que se muestra { #display }
 
 ![Las cuatro maneras de ver una misma escena](images/display.png)
+
+De ++shift+1++ a ++shift+5++ se pasa de una a otra, en este orden:
 
 | Vista | Muestra |
 |---|---|
@@ -39,8 +41,6 @@ dejó.
 | **Líneas** | Su mayor longitud |
 | **Contornos** | Su borde |
 | **Profundidad** | La distancia a la cámara, en blanco y negro |
-
-De ++shift+1++ a ++shift+5++ se pasa de una a otra, en ese orden.
 
 **Tamaño** hace más grande o más fino lo que se dibuja. El control se detiene en el tamaño normal, y el botón a su derecha regresa a él.
 **Armónicos** va de 0, que muestra el color liso, a 3, que muestra todos los reflejos. Nada de esto cambia el archivo exportado.
@@ -75,9 +75,10 @@ cuadrícula. Todas las herramientas funcionan en la vista que está bajo el punt
 
 **Cámara**, o el 0 del teclado numérico, muestra la escena como la filmó la cámara. ++space++ reproduce y pone en pausa.
 
-- En la línea de tiempo, la rueda amplía donde está el puntero. Un doble clic muestra otra vez todo el video.
-- **−1** y **+1**, o las flechas ++left++ y ++right++, avanzan o retroceden una imagen.
-- **Agregar detalle desde aquí** vuelve más nítida [una parte del video](convert.md#part).
+En la línea de tiempo, la rueda amplía donde está el puntero, y un doble clic muestra otra vez todo el video. **−1** y **+1**, o las flechas
+++left++ y ++right++, avanzan o retroceden una imagen.
+
+**Agregar detalle desde aquí** vuelve más nítida [una parte del video](convert.md#part).
 
 ## Seleccionar y borrar { #select-and-delete }
 
@@ -91,14 +92,11 @@ puntos. ++shift++ suma y ++ctrl++ quita, solo por una selección. Con el último
 - **El cuentagotas** elige un color. **Distancia al color** dice hasta dónde alejarse de él: en 0 solo se toma el color exacto, y más arriba también
   los colores parecidos.
 - **Objeto entero** toma [un árbol, una casa o una persona](groups.md#whole) con un clic.
-- ++h++ oculta la selección, y ++shift+h++ vuelve a mostrar todo.
 
-Para convertir una selección en [grupo](groups.md), presione ++ctrl+g++.
+++h++ oculta la selección, y ++shift+h++ vuelve a mostrar todo. Para convertir una selección en [grupo](groups.md), presione ++ctrl+g++.
 
-**Clic derecho en la vista**, sin mover el mouse:
-
-- **Exportar la selección…** escribe [un archivo](export.md) solo con esos puntos. El splat no cambia.
-- **Importar un splat…** agrega [otro splat](groups.md#import) a este.
+Con un **clic derecho en la vista**, sin mover el mouse, hay dos opciones más. **Exportar la selección…** escribe [un archivo](export.md) solo con esos
+puntos, y el splat no cambia. **Importar un splat…** agrega [otro splat](groups.md#import) a este.
 
 ++ctrl+z++ recupera los puntos que acaba de borrar. **Edición > Recuperar todos los puntos borrados** los trae a todos de regreso, incluso mucho
 después.
