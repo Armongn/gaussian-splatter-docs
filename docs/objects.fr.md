@@ -6,29 +6,33 @@ icon: material/cube-outline
 
 ![Un objet 3D et sa texture](images/object.png){ .pc-shot }
 
-Un objet 3D est une surface faite de facettes, avec une texture : c'est ce que lisent Blender, Unreal et les autres logiciels 3D.
+Pour emporter votre scène dans Blender, Unreal ou un autre logiciel 3D, il vous faut un objet 3D : une surface faite de facettes, avec une texture.
 
 ## En faire un
 
-- Depuis un splat ouvert : appuyez sur **Exporter…**, puis choisissez `.obj` ou `.fbx`. Voir [les réglages](export.md#maillage).
-- Directement depuis une vidéo : choisissez-le dans l'onglet **Sources**, sous **Convertir en**. Voir [Convertir](convert.md#objet).
+Si le splat est ouvert, appuyez sur **Exporter…**, puis choisissez `.obj` ou `.fbx`. Tous [les réglages](export.md#maillage) sont expliqués à la page sur
+l'export.
+
+Si vous partez d'une vidéo, vous pouvez sauter cette étape : choisissez l'objet dans l'onglet **Sources**, sous **Convertir en**, et
+[la conversion le fabrique](convert.md#objet) à la fin.
 
 ## Le regarder
 
-Vous pouvez l'ouvrir depuis la liste, où il se trouve sous son splat, ou avec **Fichier > Ouvrir un splat ou un objet 3D…**. Tous les `.obj`
-et `.fbx` conviennent, même faits ailleurs.
+L'objet se trouve dans la liste, sous son splat. Avec **Fichier > Ouvrir un splat ou un objet 3D…**, vous pouvez aussi en ouvrir un fait ailleurs, du moment
+que c'est un `.obj` ou un `.fbx`.
 
-- **Ce qui est montré** passe de l'objet au splat dont il vient, au même endroit, pour que vous puissiez les comparer.
-- **Affichage de l'objet** montre sa texture, son maillage, les deux, ou sa profondeur en noir et blanc. ++shift+1++ à ++shift+4++ passent
-  de l'un à l'autre.
-- Le [flou d'objectif](view.md#effets) et [l'image à enregistrer](view.md#image) marchent aussi sur un objet.
+Pour voir si l'objet est proche du splat dont il vient, servez-vous de **Ce qui est montré** : vous passez de l'un à l'autre, au même endroit, ce qui permet de
+les comparer.
+
+**Affichage de l'objet** montre sa texture, son maillage, les deux, ou sa profondeur en noir et blanc. ++shift+1++ à ++shift+4++ font la même chose au
+clavier. Le [flou d'objectif](view.md#effets) et [l'image à enregistrer](view.md#image) marchent ici comme sur un splat.
 
 ## Le nettoyer { #nettoyer }
 
 ![Les outils d'un objet 3D](images/object-tools.png)
 
-Quand un objet est ouvert, la barre du bas a d'autres outils. Chaque outil montre son résultat avant que vous appuyiez sur **Appliquer**, et
-++ctrl+z++ revient en arrière.
+Quand un objet est ouvert, la barre du bas a d'autres outils. Vous pouvez tous les essayer : chacun montre son résultat avant que vous appuyiez sur
+**Appliquer**, et ++ctrl+z++ revient en arrière.
 
 | Outil | Effet |
 |---|---|
@@ -39,8 +43,8 @@ Quand un objet est ouvert, la barre du bas a d'autres outils. Chaque outil montr
 | **Noms** | Donne un nom à une partie, comme un mur, une vitre ou une porte. Les autres logiciels le retrouvent |
 | **Écart au splat** | Colore l'objet : bleu près du splat, rouge loin de lui |
 
-Un clic choisit une surface plate entière. Vous pouvez aussi entourer des facettes avec un outil de sélection, puis appuyer sur ++del++ pour
-les effacer.
+Ce que les outils ont laissé, vous pouvez l'effacer à la main. Cliquez pour choisir une surface plate entière, ou entourez des facettes avec un outil de
+sélection, puis appuyez sur ++del++.
 
 <!-- dev -->
 La version DEV a quatre outils de plus, pour les [façades](facade.md) :
@@ -55,6 +59,8 @@ La version DEV a quatre outils de plus, pour les [façades](facade.md) :
 
 ## L'enregistrer
 
-++ctrl+s++, ou **Enregistrer**, écrit l'objet à la place de son fichier : la version précédente est remplacée. ++ctrl+z++ marche encore ensuite.
+Attention à ++ctrl+s++ et à **Enregistrer** : ils écrivent l'objet à la place de son fichier, et la version précédente est remplacée. ++ctrl+z++ marche encore
+ensuite.
 
-**Exporter…** l'écrit sous un nouveau nom, et laisse le fichier ouvert comme il est.
+Si vous tenez à garder cette version précédente, choisissez plutôt **Exporter…**. L'objet est écrit sous un nouveau nom, et le fichier ouvert reste comme il
+est.

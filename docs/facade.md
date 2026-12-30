@@ -7,13 +7,13 @@ dev: true
 
 ![An exported façade, with its texture](images/dev-facade-angle.jpg)
 
-A splat of a building can become a clean 3D object, with flat walls, sharp edges and panes set back. This is the base you need for video
-mapping, or to work on the building in a 3D program.
+You have filmed a building, and you want to use it for video mapping, or work on it in a 3D program. A splat is not enough for that: you need a clean 3D
+object, with flat walls, sharp edges and panes set back. This page explains how to get one.
 
 ## What it changes
 
-Without the **Façade** box, the mesh follows every bump of the splat: the wall is wavy, and panes and plants make holes in it.
-With it, the wall is flat, and each window or door is a rectangle set back. Both objects stay in exactly the same place.
+Normally, the mesh follows every bump of the splat. The wall is wavy, and panes and plants make holes in it. Tick the **Façade** box, and the wall is flat,
+with each window or door a rectangle set back. Both objects stay in exactly the same place.
 
 Drag the line to compare:
 
@@ -25,7 +25,7 @@ Drag the line to compare:
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
 </div>
 
-The mesh follows the wall: regular squares, and a straight edge around each window.
+The mesh itself is tidier too. It follows the wall in regular squares, with a straight edge around each window.
 
 <div class="compare" style="--at: 45%">
   <img src="../images/dev-facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
@@ -37,19 +37,21 @@ The mesh follows the wall: regular squares, and a straight edge around each wind
 
 ## Film the building
 
-- Walk along the façade, facing it, then film it at an angle from each of its two corners. A wall seen from one place only stays soft.
-- Always keep in the picture a large part of what was already in it: move slowly, and do not turn on the spot.
-- A cloudy sky is better than sunshine: there are no hard shadows in the texture, and fewer reflections in the panes.
-- What the camera did not see, such as the top of the roof when you film from the ground, will not be clean.
+Walk along the façade, facing it, then film it at an angle from each of its two corners. A wall seen from one place only stays soft. Move slowly, and do not
+turn on the spot, so that a large part of what was already in the picture always stays in it.
 
-The rest is the same as for any splat: see [Film well](film.md).
+If you can choose your day, take a cloudy sky rather than sunshine: there are no hard shadows in the texture, and fewer reflections in the panes.
+
+What the camera did not see will not be clean. When you film from the ground, that is often the top of the roof.
+
+For the rest, a façade is filmed like any other subject, and [Film well](film.md) tells you how.
 
 ## Prepare the splat
 
 1. [Convert](convert.md) the video.
-2. Put the scene upright: use [**Put upright**](measure.md#put-it-upright-and-in-place), or **Align the ground or a wall** with three points
-   of the wall.
-3. Give it [its real size](measure.md#set-the-real-size): the height of a door is enough.
+2. Put the scene upright, with [**Put upright**](measure.md#put-it-upright-and-in-place), or with **Align the ground or a wall** and three points of the
+   wall.
+3. Give it [its real size](measure.md#set-the-real-size). The height of a door is enough.
 4. Keep only the building: place [a box](view.md#inside) around it, press **Outside**, then ++del++. Cut away the trees and the bushes that touch it.
 
 !!! tip "Your whole splat stays"
@@ -69,7 +71,7 @@ The rest is the same as for any splat: see [Film well](film.md).
 | **Regular faces with four sides** | Ticked, to bend the wall with a displacement map |
 | **Relief and estimated roughness** | Ticked, to find the stones again under a 3D light |
 
-In the texture, the whole façade is a single straight picture, windows included, which makes it easy to retouch in a picture editor.
+The texture shows the whole façade as a single straight picture, windows included. That makes it easy to retouch in a picture editor.
 
 ![The façade from the front, with its texture: walls, shutters and windows in a single picture](images/dev-facade-texture.jpg)
 
@@ -77,7 +79,9 @@ In the texture, the whole façade is a single straight picture, windows included
 
 ![The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers](images/dev-facade-side.jpg)
 
-- **What stands out from the wall**, such as the gutter, plants or a flower pot, becomes separate pieces in front of it. Draw around them with
+The object is not finished to the last detail. Here is what you may still have to deal with.
+
+- **What stands out from the wall**, such as the gutter, plants or a flower pot, becomes separate pieces in front of it. To remove them, draw around them with
   [a selection tool](objects.md), then press ++del++.
 - **A hole** can stay where a plant hid the wall completely.
 - **The roof** is flat, and its outline stops where the camera no longer saw it. The sides of the dormers stay rough.

@@ -4,7 +4,8 @@ icon: material/keyboard-outline
 
 # Keyboard and mouse shortcuts
 
-++f1++ shows this list in the application, and **Help > Online documentation** opens this site.
+There is no need to learn all this by heart. Press ++f1++ to see this list in the application, or come back to this site with **Help > Online
+documentation**.
 
 ## Moving
 
@@ -23,7 +24,7 @@ icon: material/keyboard-outline
 
 ## Numeric keypad { #numpad }
 
-These shortcuts work as in Blender.
+If you use Blender, you already know these shortcuts: they work in the same way.
 
 | Shortcut | Does |
 |---|---|
@@ -77,7 +78,7 @@ These shortcuts work as in Blender.
 
 ## Numbers { #numbers }
 
-These gestures work on every number the application lets you change.
+You can type a number, but it is often quicker to drag it, or to turn the wheel over it. This works on every number the application lets you change.
 
 | Gesture | Does |
 |---|---|
