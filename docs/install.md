@@ -17,8 +17,7 @@ For most people, the **installer** is the simplest. If you would rather keep eve
 ## With the installer
 
 1. [Download](downloads/index.md) `easySplat-setup.exe` and open it.
-2. There will be a shortcut in the Start menu in any case. If you do not want one on the desktop as well, untick **Add a shortcut to the
-   desktop**.
+2. There is always a shortcut in the Start menu. If that is enough for you, untick **Add a shortcut to the desktop**.
 3. Press **Install**. It takes less than a minute, and you will not be asked for an administrator password.
 
 From then on, your settings, your videos and your splats are kept in an `easySplat` folder, inside your user folder.
@@ -26,8 +25,8 @@ From then on, your settings, your videos and your splats are kept in an `easySpl
 When a new version comes out, you do not have to remove the old one. To **update**, close easySplat and open the new installer, which replaces
 the older version and keeps your files.
 
-To **uninstall**, open **Settings > Apps > Installed apps** in Windows and choose **easySplat**. The `easySplat` folder stays on the PC with your
-splats in it: delete it yourself if you no longer want it.
+To **uninstall**, open **Settings > Apps > Installed apps** in Windows and choose **easySplat**. The `easySplat` folder stays on the PC with
+your splats in it: delete it yourself if you no longer want it.
 
 ## With the portable version
 
@@ -42,11 +41,11 @@ Those same three folders let you **go to the installed version** later on: move 
 
 ## The first time
 
-easySplat opens at the full size of your screen, with its menus in the language of Windows. It speaks English, French, Spanish, Italian, Brazilian
-Portuguese, Breton, Russian, Arabic, Hindi and Japanese, and you can change language in **View > Language**.
+easySplat opens at the full size of your screen, with its menus in the language of Windows. It speaks English, French, Spanish, Italian,
+Brazilian Portuguese, Breton, Russian, Arabic, Hindi and Japanese, and you can change language in **View > Language**.
 
 !!! note "Does Windows say “Windows protected your PC”?"
-    You can go on. Windows says this because easySplat is not signed yet, so it does not know the publisher. Click **More info**, then
+    You can carry on. Windows says this because easySplat is not signed yet, so it does not know the publisher. Click **More info**, then
     **Run anyway**.
 
 !!! tip "Laptops"

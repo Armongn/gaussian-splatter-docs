@@ -11,8 +11,8 @@ From a video alone, nobody can tell a house from a model of the same house. Give
 ## Set the real size
 
 1. Press **Measure**, the ruler in the **Placement** group of the bar at the bottom.
-2. Click two points that are a known distance apart, such as the bottom and the top of a shutter or a door. You do not need to aim perfectly, because
-   the click lands on the most visible point right beside the pointer.
+2. Click two points that are a known distance apart, such as the bottom and the top of a shutter or a door. You do not need to aim perfectly,
+   because the click lands on the most visible point right beside the pointer.
 3. Type the real distance, in metres, in **Distance (m)**.
 
 From now on, the grid shows metres.
@@ -22,10 +22,11 @@ From now on, the grid shows metres.
 
 ## Put it upright and in place
 
-Does the scene lean? Press **Align the ground or a wall**, then click three points on the ground, or on a wall. The scene turns to line up with it.
+Does the scene lean? Press **Align the ground or a wall**, then click three points on the ground, or on a wall. The scene turns to line up with
+it.
 
-To place things yourself, press **Orient**: arrows and circles let you move, rotate or scale. First choose what they act on, which can be the **Whole
-scene**, the **Selection**, or the **Pivot only**, the point everything turns around.
+To place things yourself, press **Orient**: arrows and circles let you move, rotate or scale. First choose what they act on: the
+**Whole scene**, the **Selection**, or the **Pivot only**, which is the point everything turns around.
 
-In the same bar, two buttons do the usual jobs for you. **Put upright** finds the ground and lays it flat, and **Centre** brings the middle of the scene to
-the zero of the grid.
+In the same bar, two buttons do the usual jobs for you. **Put upright** finds the ground and lays it flat, and **Centre** brings the middle of
+the scene to the zero of the grid.

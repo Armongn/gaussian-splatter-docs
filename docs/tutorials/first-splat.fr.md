@@ -9,8 +9,8 @@ Pour cette première fois, restez en qualité basse. Vous passerez une fois par 
 
 ## 1. Filmer
 
-Choisissez quelque chose d'immobile, de la taille d'une chaise ou d'une voiture. Tournez autour lentement pendant une minute ou deux, et finissez
-là où vous avez commencé. Avant d'y aller, jetez un œil à [bien filmer](../film.md), où il y a d'autres conseils.
+Choisissez quelque chose d'immobile, de la taille d'une chaise ou d'une voiture. Tournez autour lentement pendant une minute ou deux, et
+finissez là où vous avez commencé. Avant de sortir, jetez un œil à [bien filmer](../film.md) : les autres conseils sont là.
 
 ## 2. Convertir
 
@@ -40,5 +40,4 @@ Et voilà : vous avez un splat à vous, dans un fichier.
 ## Ensuite
 
 La scène vous plaît ? Alors pas besoin de tout recommencer pour en avoir une meilleure. Faites un clic droit dessus dans la liste et choisissez
-**Ajouter du détail à tout le splat** : l'entraînement reprend à partir de là. Vous en saurez plus dans
-[Convertir](../convert.md#ajouter-du-detail).
+**Ajouter du détail à tout le splat** : le calcul reprend à partir de là. Vous en saurez plus dans [Convertir](../convert.md#ajouter-du-detail).

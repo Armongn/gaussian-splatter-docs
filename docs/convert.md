@@ -15,7 +15,7 @@ Give easySplat a video and you get a splat. A folder of photos works too, and so
 
 While you wait, the picture on the right becomes sharper as the scene is computed. Turn the wheel over it to see it larger.
 
-Not sure which quality to choose? Start with **Low**. If the scene is good, you can [add detail](#add-detail) to it afterwards.
+Not sure which quality to choose? Start with **Low**, then [add detail](#add-detail) if the scene is good.
 
 | Quality | For |
 |---|---|
@@ -25,19 +25,19 @@ Not sure which quality to choose? Start with **Low**. If the scene is good, you 
 
 ## A 3D object directly { #object }
 
-Perhaps what you need in the end is not a splat but a mesh, for a 3D program. You can ask for it straight away: under **Convert to**, choose
+Perhaps what you need in the end is not a splat but a mesh, for a 3D program. Ask for it straight away: under **Convert to**, choose
 **A 3D object (.obj)** or **(.fbx)** instead of **A splat**. The conversion then ends by making the mesh and its texture. Allow one to three
 minutes more.
 
 **Settings…** lets you choose [how the object is made](export.md#mesh). Tick **Keep the splat too** if you want both, because otherwise only the
 object stays at the end. And if the object cannot be made, you still have the splat.
 
-Once it is finished, you can [look at the object and clean it](objects.md).
+The next step is to [look at the object and clean it](objects.md).
 
 ## Pause and resume
 
-When you need the graphics card for something else, press **Pause**. Everything already computed is kept, and **Resume** starts again from there,
-even if you closed the application in between.
+When you need the graphics card for something else, press **Pause**. Everything already computed is kept, and **Resume** starts again from
+there, even if you closed the application in between.
 
 ## Stop earlier { #stop }
 
@@ -48,8 +48,8 @@ finishing step. It is not a final choice. Later, a right-click on this splat let
 
 Some people like to watch, others just want it done. You choose under the qualities, and you can change your mind whenever you like.
 
-With **Watch the splat being built**, a new picture appears every few seconds and the 3D view stays open. With **Finish as fast as possible**, the
-whole graphics card is used for the computing, so you have no picture and no 3D view before the end.
+With **Watch the splat being built**, a new picture appears every few seconds and the 3D view stays open. With **Finish as fast as possible**,
+the whole graphics card is used for the computing, so you have no picture and no 3D view before the end.
 
 ## The queue { #queue }
 
@@ -57,14 +57,14 @@ whole graphics card is used for the computing, so you have no picture and no 3D 
 
 Conversions, detail being added, exports: everything being computed is in the **Queue** tab, followed by what has just finished.
 
-You can change the order by dragging a line, or remove one by clicking its cross. If something cannot wait, press **Convert** on the line of that
-source, and it goes before all the others.
+Drag a line to change the order, or click its cross to remove it. When something cannot wait, press **Convert** on the line of that source, and
+it goes before all the others.
 
-There is no need to open the tab to see where things stand, because its title shows the progress of the whole queue. **62 % · 3/4** means that the
-third conversion of four is under way.
+There is no need to open the tab to see where things stand, because its title shows the progress of the whole queue. **62 % · 3/4** means that
+the third conversion of four is under way.
 
-**Cancel the queue** removes everything that is waiting, but nothing already computed is lost. If you did not mean it, press **Bring the queue
-back** in the message that appears.
+**Cancel the queue** removes everything that is waiting, but nothing already computed is lost. To undo it, press **Bring the queue back** in the
+message that appears.
 
 ## Add detail
 
@@ -73,25 +73,25 @@ A good splat can still be a little soft. You do not have to convert it again: gi
 1. Right-click it in the list.
 2. Choose **Add detail to the whole splat**, then the quality.
 
-The training goes on from this splat, with larger pictures. easySplat already knows where the camera was, so it does not work that out again. You
-get a new splat, and the first one stays in the list.
+The computing goes on from this splat, with larger pictures. easySplat already knows where the camera was, so it does not work that out again.
+You get a new splat, and the first one stays in the list.
 
 If the menu says **(from the start)**, this splat did not keep its shots, and the whole conversion has to be done again.
 
-A strip under the 3D view shows the progress. If you need the graphics card back before the end, **Stop** frees it and keeps what is done. When it
-is finished, the new splat opens by itself, seen from where you were.
+A strip under the 3D view shows the progress. Its **Stop** button frees the graphics card before the end, and keeps what is done. When it is
+finished, the new splat opens by itself, seen from where you were.
 
 ### On one group only { #group }
 
-Sometimes only one thing matters, such as a door. You can make it finer on its own, and the rest of the splat does not change.
+Sometimes only one thing matters, such as a door. Make that one finer: the rest of the splat does not change.
 
 1. Select it, with a tool or [with one click](groups.md#whole).
 2. Choose **Edit > Add detail to the selection only…**. The selection becomes a [group](groups.md). If you already have a group, right-click
    it and choose **Add detail to this group only…**.
 3. The window names the group and says how long it will take, often less than five minutes. Confirm.
 
-easySplat looks for the pictures that show this thing from close up, and goes back to the video for more when there are too few. The finer version
-then takes the place of the old one. If you liked the old one better, ++ctrl+z++ brings it back.
+easySplat looks for the pictures that show this thing from close up, and goes back to the video for more when there are too few. The finer
+version then takes the place of the old one. If you liked the old one better, ++ctrl+z++ brings it back.
 
 ### On one part of the film { #part }
 
@@ -104,38 +104,38 @@ then takes the place of the old one. If you liked the old one better, ++ctrl+z++
 
 A few minutes are enough, because only what this part shows gets more detail.
 
-You may see stripes on the timeline. They mark the moments of the film that did not find their place in the scene, so choose a part next to them.
-And if adding the detail fails, **Change…** opens its settings again.
+You may see stripes on the timeline. They mark the moments of the film that did not find their place in the scene, so choose a part next to
+them. If adding the detail fails, **Change…** opens its settings again.
 
 ### Stay inside what you kept
 
-You have deleted the background, and you do not want to see it come back with the new detail. That is what **Stay inside what I kept** is for. The
-window offers it, already ticked, when part of the splat was deleted: every point then goes into what is left. It only needs to know where the
-limit is.
+You have deleted the background, and you do not want to see it come back with the new detail. That is what **Stay inside what I kept** is for.
+When you have deleted part of the splat, the window offers it, already ticked, and every point then goes into what is left. It only needs to
+know where the limit is.
 
 - **The exact shape** follows what you deleted, and nothing grows back there.
 - **A straight box** is for you to set in the 3D view, with **Move**, **Rotate** and **Scale**. Press **Add the detail** when it is in place.
 
 ## One photo, or a few { #photos }
 
-From a single photo, you get a scene with depth, right in front of you. You can lean into it, but not walk around it. Two to nine photos taken one
-step apart show more. The computing takes about a minute.
+From a single photo, you get a scene with depth, right in front of you. You can lean into it, but not walk around it. Two to nine photos taken
+one step apart show more. The computing takes about a minute.
 
-If you forgot a photo, or put one too many, right-click the set to **add pictures**, even from another folder, or to **take some out**. The files
+For a photo you forgot, or one too many, right-click the set to **add pictures**, even from another folder, or to **take some out**. The files
 stay where they are. Then convert the set again.
 
 A photo that is empty or damaged does not stop the others: easySplat leaves it out, shows you its name and converts the rest.
 
 Photos taken here and there, on different days or with different phones, do not always fit together at first. For sets of up to 100 photos,
-easySplat then compares them more closely, so allow about 5 minutes more for 40 photos. Those that still do not fit are left out, and you see their
-names.
+easySplat then compares them more closely, so allow about 5 minutes more for 40 photos. Those that still do not fit are left out, and you see
+their names.
 
-If you want to go all around a subject, a film is the better choice.
+To go all around a subject, a film is the better choice.
 
 ## The sky { #sky }
 
-When you film outside, easySplat lays the sky far behind the scene. Otherwise it would float as a haze around the subject. If you do not want this,
-untick **Advanced settings > Lay the sky far behind the scene**.
+When you film outside, easySplat lays the sky far behind the scene. Otherwise it would float as a haze around the subject. If you do not want
+this, untick **Advanced settings > Lay the sky far behind the scene**.
 
 ## Remove from the list { #remove }
 

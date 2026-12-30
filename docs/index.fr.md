@@ -30,7 +30,8 @@ Revenez à ces pages quand vous en aurez besoin.
 - [Nettoyer](clean.md) : se débarrasser de la brume et des points perdus.
 - [Groupes](groups.md) : mettre un élément à part, pour le cacher, le déplacer ou l'exporter seul.
 - [Taille et position](measure.md) : donner une longueur que vous connaissez, et toute la scène est en mètres.
-- [Exporter](export.md) : emporter le splat ailleurs en `.ply`, `.sog`, `.spz` ou `.html`, ou en faire un maillage avec sa texture, en `.obj` ou `.fbx`.
+- [Exporter](export.md) : emporter le splat ailleurs en `.ply`, `.sog`, `.spz` ou `.html`, ou en faire un maillage avec sa texture, en `.obj` ou
+  `.fbx`.
 - [Objets 3D](objects.md) : regarder ce maillage et le nettoyer.
 
 <a class="other-app" href="https://armongn.github.io/easyosc-docs/fr/">

@@ -25,20 +25,20 @@ easySplat transforme vos vidéos ou vos photos en splats, sur votre propre PC. I
 
 Il faut un PC sous Windows 11, 64 bits, avec une carte graphique **NVIDIA**, de préférence avec 8 Go de mémoire ou plus.
 
-Lequel choisir ? **L'installateur** met easySplat dans le menu Démarrer, et sur le Bureau si vous le voulez. Quand il en sort un plus récent,
-ouvrez-le : il remplace l'ancienne version et garde vos fichiers. **La version portable** est un dossier que vous décompressez où vous voulez, et
-rien n'est écrit ailleurs sur le PC.
+Que choisir ? **L'installateur** met easySplat dans le menu Démarrer, et sur le Bureau si vous le voulez. Quand il en sort un plus récent,
+ouvrez-le : il remplace l'ancienne version et garde vos fichiers. **La version portable** est un dossier que vous décompressez où vous voulez,
+et rien n'est écrit ailleurs sur le PC.
 
 ## L'ouvrir la première fois
 
 1. Ouvrez `easySplat-setup.exe` et appuyez sur **Installer**. Avec la version portable, faites un clic droit sur le `.zip`, choisissez
    **Extraire tout**, puis ouvrez `easySplat.exe`.
-2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Il le dit
-   parce qu'easySplat n'est pas encore signé, et qu'il ne connaît pas son éditeur.
+2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. C'est
+   parce qu'easySplat n'est pas encore signé : Windows ne connaît pas son éditeur.
 
 La page [Installer](../install.md) donne plus de détails, et explique comment mettre à jour ou désinstaller.
 
-Si c'est votre première visite, vous pouvez passer directement à [votre premier splat](../tutorials/first-splat.md).
+Une fois l'application ouverte, passez directement à [votre premier splat](../tutorials/first-splat.md).
 
 ## easySplatCamera pour Android
 
@@ -46,7 +46,8 @@ Si c'est votre première visite, vous pouvez passer directement à [votre premie
 
 **Bientôt sur Google Play.** [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs.
 
-D'ici là, n'importe quel téléphone ou appareil photo convient. Vous pouvez déjà lire la [politique de confidentialité](../privacy.md) de l'application.
+D'ici là, n'importe quel téléphone ou appareil photo convient. Vous pouvez déjà lire la [politique de confidentialité](../privacy.md) de
+l'application.
 
 ## Les logiciels libres contenus dans easySplat
 

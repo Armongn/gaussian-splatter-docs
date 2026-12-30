@@ -17,8 +17,7 @@ voulez, prenez la **version portable** : c'est la même application.
 ## Avec l'installateur
 
 1. [Téléchargez](downloads/index.md) `easySplat-setup.exe` et ouvrez-le.
-2. Vous aurez de toute façon un raccourci dans le menu Démarrer. Si vous n'en voulez pas aussi sur le Bureau, décochez **Ajouter un raccourci
-   sur le Bureau**.
+2. Il y a toujours un raccourci dans le menu Démarrer. Si cela vous suffit, décochez **Ajouter un raccourci sur le Bureau**.
 3. Appuyez sur **Installer**. Cela prend moins d'une minute, et aucun mot de passe administrateur ne vous sera demandé.
 
 Vos réglages, vos vidéos et vos splats sont désormais gardés dans un dossier `easySplat`, à l'intérieur de votre dossier personnel.
@@ -38,13 +37,13 @@ Pour **désinstaller**, ouvrez **Paramètres > Applications > Applications insta
 Tout reste dans ce dossier, vos splats compris. Pour **mettre à jour**, il suffit donc de décompresser la nouvelle version ailleurs, puis d'y
 déplacer vos dossiers `A_CONVERTIR`, `SPLATS` et `EXPORTS`.
 
-Ces trois mêmes dossiers vous permettent de **passer à la version installée** plus tard : déplacez-les dans le dossier `easySplat` de votre dossier
-personnel.
+Ces trois mêmes dossiers vous permettent de **passer à la version installée** plus tard : déplacez-les dans le dossier `easySplat` de votre
+dossier personnel.
 
 ## La première fois
 
-easySplat s'ouvre à la taille de votre écran, avec ses menus dans la langue de Windows. Il parle français, anglais, espagnol, italien, portugais du
-Brésil, breton, russe, arabe, hindi et japonais, et vous pouvez changer de langue dans **Affichage > Langue**.
+easySplat s'ouvre à la taille de votre écran, avec ses menus dans la langue de Windows. Il parle français, anglais, espagnol, italien, portugais
+du Brésil, breton, russe, arabe, hindi et japonais, et vous pouvez changer de langue dans **Affichage > Langue**.
 
 !!! note "Windows affiche « Windows a protégé votre ordinateur » ?"
     Vous pouvez continuer. Windows dit cela parce qu'easySplat n'est pas encore signé : il ne connaît donc pas son éditeur. Cliquez sur

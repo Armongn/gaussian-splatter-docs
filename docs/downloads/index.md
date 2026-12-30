@@ -24,9 +24,9 @@ easySplat turns your videos or photos into splats, on your own PC. It is free, p
 
 Your PC needs Windows 11, 64-bit, and an **NVIDIA** graphics card, preferably with 8 GB of memory or more.
 
-Which one should you take? **The installer** puts easySplat in the Start menu, and on the desktop if you like. When a newer one comes out, open it:
-it replaces the older version and keeps your files. **The portable version** is a folder you unpack wherever you like, and nothing is written
-elsewhere on the PC.
+Which one should you take? **The installer** puts easySplat in the Start menu, and on the desktop if you like. When a newer one comes out, open
+it: it replaces the older version and keeps your files. **The portable version** is a folder you unpack wherever you like, and nothing is
+written elsewhere on the PC.
 
 ## Open it the first time
 
@@ -37,7 +37,7 @@ elsewhere on the PC.
 
 [Install](../install.md) goes into more detail, and explains how to update or uninstall.
 
-If you are new here, you can go straight on to [your first splat](../tutorials/first-splat.md).
+Once it is open, go straight on to [your first splat](../tutorials/first-splat.md).
 
 ## easySplatCamera for Android
 

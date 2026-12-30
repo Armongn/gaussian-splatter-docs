@@ -4,8 +4,8 @@ icon: material/keyboard-outline
 
 # Raccourcis clavier et souris
 
-Inutile d'apprendre tout cela par cœur. Appuyez sur ++f1++ pour voir cette liste dans l'application, ou revenez sur ce site avec **Aide > Documentation en
-ligne**.
+Inutile d'apprendre tout cela par cœur. Appuyez sur ++f1++ pour voir cette liste dans l'application, ou revenez sur ce site avec
+**Aide > Documentation en ligne**.
 
 ## Se déplacer
 
@@ -78,8 +78,8 @@ Si vous vous servez de Blender, vous connaissez déjà ces raccourcis : ils marc
 
 ## Les nombres { #nombres }
 
-Vous pouvez taper un nombre, mais il est souvent plus rapide de le tirer, ou de tourner la molette dessus. Cela marche sur chaque nombre que l'application vous
-laisse changer.
+Vous pouvez taper un nombre, mais il est souvent plus rapide de le tirer, ou de tourner la molette dessus. Cela marche sur chaque nombre que
+l'application vous laisse changer.
 
 | Geste | Effet |
 |---|---|

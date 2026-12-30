@@ -39,5 +39,5 @@ That is it: you have a splat of your own, in a file.
 
 ## Then
 
-Do you like the scene? Then you do not have to start again to get a better one. Right-click it in the list and choose **Add detail to the whole
-splat**: the training goes on from there. There is more about this in [Convert](../convert.md#add-detail).
+Do you like the scene? Then you do not have to start again to get a better one. Right-click it in the list and choose
+**Add detail to the whole splat**: the computing goes on from there. There is more about this in [Convert](../convert.md#add-detail).
