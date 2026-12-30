@@ -6,14 +6,17 @@ icon: material/cube-scan
 
 ![L'onglet Sources](images/convert.png){ .pc-shot }
 
-Une vidéo donne un splat. Un dossier de photos aussi, et même une seule photo. Tout commence dans l'onglet **Sources**.
+Donnez une vidéo à easySplat, et vous obtenez un splat. Un dossier de photos marche aussi, et même une seule photo. Tout commence dans l'onglet
+**Sources**.
 
-1. Déposez des vidéos, des photos ou un dossier dans le cadre de gauche.
+1. Déposez vos vidéos, vos photos ou un dossier entier dans le cadre de gauche.
 2. Cochez ce que vous voulez convertir.
-3. Choisissez **Basse**, **Moyenne** ou **Haute**. La durée prévue est indiquée dessous.
-4. Appuyez sur **Convertir**. L'onglet **File d'attente** indique l'avancement en pourcentage.
+3. Choisissez **Basse**, **Moyenne** ou **Haute**. Le temps qu'il faudra est indiqué dessous.
+4. Appuyez sur **Convertir**. L'onglet **File d'attente** vous dit où on en est, en pourcentage.
 
-L'image de droite se précise à mesure que la scène se calcule. Vous pouvez l'agrandir avec la molette.
+Pendant ce temps, l'image de droite se précise à mesure que la scène se calcule. Tournez la molette dessus pour la voir en plus grand.
+
+Vous hésitez sur la qualité ? Commencez par **Basse**. Si la scène est bonne, vous pourrez lui [ajouter du détail](#ajouter-du-detail) ensuite.
 
 | Qualité | Pour |
 |---|---|
@@ -21,118 +24,128 @@ L'image de droite se précise à mesure que la scène se calcule. Vous pouvez l'
 | Moyenne | La plupart des scènes |
 | Haute | Une grande scène, ou une scène à regarder de près |
 
-Commencez par **Basse** : si la scène est bonne, vous pourrez lui [ajouter du détail](#ajouter-du-detail).
-
 ## Un objet 3D directement { #objet }
 
-Sous **Convertir en**, choisissez **Un objet 3D (.obj)** ou **(.fbx)** au lieu d'**Un splat**. La conversion se termine alors par la
-fabrication du maillage et de sa texture, ce qui prend une à trois minutes de plus.
+Ce qu'il vous faut à la fin n'est peut-être pas un splat, mais un maillage pour un logiciel 3D. Demandez-le tout de suite : sous **Convertir en**,
+choisissez **Un objet 3D (.obj)** ou **(.fbx)** au lieu d'**Un splat**. La conversion se termine alors par la fabrication du maillage et de sa
+texture. Comptez une à trois minutes de plus.
 
-- **Réglages…** ouvre [les réglages de l'objet](export.md#maillage).
-- **Garder aussi le splat** : si cette case n'est pas cochée, seul l'objet reste à la fin. Si l'objet ne peut pas être fait, le splat est gardé.
+**Réglages…** permet de choisir [comment l'objet est fait](export.md#maillage). Cochez **Garder aussi le splat** pour avoir les deux, sinon seul
+l'objet reste à la fin. Et si l'objet ne peut pas être fait, il vous reste le splat.
 
-Voir aussi : [regarder et nettoyer un objet 3D](objects.md).
+Quand c'est fini, vous pouvez [regarder l'objet et le nettoyer](objects.md).
 
 ## Mettre en pause et reprendre
 
-**Mettre en pause** libère la carte graphique et garde tout ce qui est déjà calculé. **Reprendre** repart de là, même si vous avez fermé
-l'application entre-temps.
+Quand vous avez besoin de la carte graphique pour autre chose, appuyez sur **Mettre en pause**. Tout ce qui est déjà calculé est gardé, et
+**Reprendre** repart de là, même si vous avez fermé l'application entre-temps.
 
 ## Arrêter plus tôt { #arreter }
 
-Si le splat est déjà assez bon, **Arrêter là et garder** termine la conversion tout de suite, avec une courte finition. Plus tard, un clic
-droit sur ce splat permet de **Continuer** jusqu'à la qualité moyenne ou haute, à partir de là où il s'est arrêté.
+Il arrive que le splat vous plaise avant la fin. Dans ce cas, appuyez sur **Arrêter là et garder** : la conversion se termine tout de suite, avec une
+courte finition. Ce choix n'est pas définitif. Plus tard, un clic droit sur ce splat permet de **Continuer** jusqu'à la qualité moyenne ou haute, à
+partir de là où il s'est arrêté.
 
 ## Pendant le calcul { #pendant }
 
-Il y a deux façons de faire. Vous en choisissez une sous les qualités, et vous pouvez en changer quand vous voulez :
+Certains aiment regarder, d'autres veulent seulement que ce soit fait. Vous choisissez sous les qualités, et vous pouvez changer d'avis quand vous
+voulez.
 
-- **Voir le splat se construire** : une nouvelle image s'affiche toutes les quelques secondes, et la vue 3D reste ouverte.
-- **Finir au plus vite** : toute la carte graphique sert au calcul, sans image ni vue 3D avant la fin.
+Avec **Voir le splat se construire**, une nouvelle image s'affiche toutes les quelques secondes et la vue 3D reste ouverte. Avec **Finir au plus
+vite**, toute la carte graphique sert au calcul : vous n'avez donc ni image ni vue 3D avant la fin.
 
 ## La file d'attente { #file }
 
 ![L'onglet File d'attente](images/queue.png)
 
-L'onglet **File d'attente** montre tout ce qui est en cours de calcul (les conversions, les ajouts de détail, les exports), puis ce qui
-vient de finir.
+Conversions, ajouts de détail, exports : tout ce qui est en cours de calcul se trouve dans l'onglet **File d'attente**, suivi de ce qui vient de
+finir.
 
-- Faites glisser une ligne pour changer l'ordre, ou cliquez sur sa croix pour la retirer.
-- L'onglet lui-même montre l'avancement de toute la file : **62 % · 3/4** veut dire que la troisième conversion sur quatre est en cours.
-- **Convertir**, sur la ligne d'une source, la fait passer devant toutes les autres.
-- **Annuler la file** retire tout ce qui attend. Rien de ce qui est déjà calculé n'est perdu, et **Remettre la file**, dans le message qui
-  s'affiche, la fait revenir.
+Vous pouvez changer l'ordre en faisant glisser une ligne, ou en retirer une en cliquant sur sa croix. Si quelque chose ne peut pas attendre,
+appuyez sur **Convertir**, sur la ligne de cette source : elle passe devant toutes les autres.
+
+Pas besoin d'ouvrir l'onglet pour savoir où on en est, car son titre montre l'avancement de toute la file. **62 % · 3/4** veut dire que la troisième
+conversion sur quatre est en cours.
+
+**Annuler la file** retire tout ce qui attend, mais rien de ce qui est déjà calculé n'est perdu. Si c'était une erreur, appuyez sur **Remettre la
+file** dans le message qui s'affiche.
 
 ## Ajouter du détail { #ajouter-du-detail }
 
-1. Faites un clic droit sur un splat de la liste.
+Un bon splat peut encore manquer un peu de finesse. Inutile de le convertir à nouveau : donnez-lui plus de détail.
+
+1. Faites un clic droit dessus dans la liste.
 2. Choisissez **Ajouter du détail à tout le splat**, puis la qualité.
 
-L'entraînement continue depuis ce splat avec des images plus grandes, et les positions de caméra ne sont pas recalculées. Le premier splat
-reste dans la liste.
+L'entraînement continue depuis ce splat, avec des images plus grandes. easySplat sait déjà où était la caméra, et n'a donc pas à le chercher de
+nouveau. Vous obtenez un nouveau splat, et le premier reste dans la liste.
 
-Si le menu dit **(depuis le début)**, c'est que ce splat n'a pas gardé ses prises de vue : toute la conversion est alors refaite.
+Si le menu dit **(depuis le début)**, c'est que ce splat n'a pas gardé ses prises de vue : toute la conversion est alors à refaire.
 
-Sous la vue 3D, une bande montre l'avancement. **Arrêter** libère la carte graphique et garde ce qui est fait. À la fin, le nouveau splat
-s'ouvre automatiquement, vu de l'endroit où vous étiez.
+Une bande, sous la vue 3D, montre l'avancement. S'il vous faut la carte graphique avant la fin, **Arrêter** la libère et garde ce qui est fait.
+Quand c'est terminé, le nouveau splat s'ouvre tout seul, vu de l'endroit où vous étiez.
 
 ### Sur un groupe seulement { #groupe }
 
-Vous pouvez refaire plus finement un seul élément, comme une porte, sans changer le reste du splat.
+Parfois, un seul élément compte vraiment, comme une porte. Vous pouvez le refaire plus finement à lui seul, sans que le reste du splat change.
 
 1. Sélectionnez-le, avec un outil ou [d'un seul clic](groups.md#entier).
 2. Choisissez **Modifier > Ajouter du détail à la sélection seulement…**. La sélection devient un [groupe](groups.md). Si vous avez déjà un
    groupe, faites un clic droit dessus et choisissez **Ajouter du détail à ce groupe seulement…**.
 3. La fenêtre donne le nom du groupe et le temps qu'il faudra, souvent moins de cinq minutes. Confirmez.
 
-L'application choisit les images qui montrent cet élément de près, et en reprend d'autres dans la vidéo s'il n'y en a pas assez. La nouvelle
-version du groupe prend ensuite la place de l'ancienne, que ++ctrl+z++ permet de retrouver.
+easySplat cherche les images qui montrent cet élément de près, et retourne en prendre d'autres dans la vidéo s'il n'y en a pas assez. La version plus
+fine prend ensuite la place de l'ancienne. Si vous préfériez l'ancienne, ++ctrl+z++ la ramène.
 
 ### Sur un passage du film { #passage }
 
 ![Un passage du film choisi sur la ligne de temps](images/part.png)
 
-1. Dans **Voir et modifier**, appuyez sur **Caméra** : vous voyez la scène à travers la caméra qui l'a filmée.
+1. Dans **Voir et modifier**, appuyez sur **Caméra**. Vous voyez maintenant la scène à travers la caméra qui l'a filmée.
 2. Avancez dans le film jusqu'à l'endroit qui manque de netteté, puis appuyez sur **Ajouter du détail d'ici**.
 3. Réglez la longueur du passage sur la ligne de temps. Un clic droit ajoute un autre passage.
 4. Appuyez sur **Appliquer**.
 
-Seul ce que montre ce passage gagne en détail, donc quelques minutes suffisent. Sur la ligne de temps, des rayures marquent les moments du
-film qui n'ont pas trouvé leur place dans la scène : choisissez un passage à côté. Si l'ajout échoue, **Modifier…** rouvre ses réglages.
+Quelques minutes suffisent, car seul ce que montre ce passage gagne en détail.
+
+Vous verrez peut-être des rayures sur la ligne de temps. Elles marquent les moments du film qui n'ont pas trouvé leur place dans la scène :
+choisissez un passage à côté. Et si l'ajout échoue, **Modifier…** rouvre ses réglages.
 
 ### Rester dans ce que vous avez gardé
 
-Si vous avez effacé une partie du splat, la fenêtre propose **Rester dans ce que j'ai gardé**, qui est déjà coché. Tous les points vont
-alors dans ce qui reste, et le fond ne revient pas. Il y a deux façons de fixer la limite :
+Vous avez effacé le fond, et vous n'avez pas envie de le voir revenir avec le nouveau détail. C'est à cela que sert **Rester dans ce que j'ai
+gardé**. La fenêtre vous le propose, déjà coché, quand une partie du splat a été effacée : tous les points vont alors dans ce qui reste. Il faut
+seulement lui dire où est la limite.
 
-- **La forme exacte** : rien ne repousse là où vous avez effacé.
-- **Une boîte droite** : réglez-la dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**, puis appuyez sur **Ajouter le détail**.
+- **La forme exacte** suit ce que vous avez effacé : rien ne repousse à ces endroits.
+- **Une boîte droite** se règle dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**. Appuyez sur **Ajouter le détail** quand elle est en
+  place.
 
 ## Une photo, ou quelques-unes { #photos }
 
-Une seule photo donne une scène en relief, juste devant vous : vous pouvez vous y pencher, mais pas en faire le tour. De deux à neuf photos
-prises à un pas l'une de l'autre donnent davantage. Le calcul prend environ une minute.
+Avec une seule photo, vous obtenez une scène en relief, juste devant vous. Vous pouvez vous y pencher, mais pas en faire le tour. De deux à neuf
+photos prises à un pas l'une de l'autre en montrent davantage. Le calcul prend environ une minute.
 
-Un clic droit sur une suite de photos permet d'en **ajouter**, même depuis un autre dossier, et d'en **retirer**. Les fichiers restent où
-ils sont. Convertissez-les ensuite à nouveau.
+Il manque une photo, ou il y en a une de trop ? Un clic droit sur la suite de photos permet d'en **ajouter**, même depuis un autre dossier, et d'en
+**retirer**. Les fichiers restent où ils sont. Convertissez ensuite ces photos à nouveau.
 
-Une photo illisible, parce qu'elle est vide ou abîmée, est laissée de côté et son nom est affiché. Les autres sont converties.
+Une photo vide ou abîmée n'arrête pas les autres : easySplat la laisse de côté, vous montre son nom et convertit le reste.
 
-Des photos prises çà et là, à des jours différents ou avec plusieurs téléphones, ne se raccordent pas toujours du premier coup. Jusqu'à 100
-photos, l'application les compare alors de plus près, ce qui prend environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent
-toujours pas sont laissées de côté, et leurs noms sont affichés.
+Des photos prises çà et là, à des jours différents ou avec plusieurs téléphones, ne se raccordent pas toujours du premier coup. Jusqu'à 100 photos,
+easySplat les compare alors de plus près : comptez environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent toujours pas sont laissées
+de côté, et vous voyez leurs noms.
 
-Si vous voulez faire le tour d'un sujet, filmez-le plutôt.
+Pour faire le tour d'un sujet, mieux vaut un film.
 
 ## Le ciel { #ciel }
 
-Dans une scène filmée dehors, le ciel est posé très loin derrière, au lieu de flotter en brume autour du sujet. Si vous ne le voulez pas,
-décochez **Réglages avancés > Poser le ciel très loin derrière la scène**.
+Quand vous filmez dehors, easySplat pose le ciel très loin derrière la scène. Sans cela, il flotterait en brume autour du sujet. Si vous ne le voulez
+pas, décochez **Réglages avancés > Poser le ciel très loin derrière la scène**.
 
 ## Retirer de la liste { #retirer }
 
-Faites un clic droit sur un splat et choisissez **Retirer de la liste**. Il n'est plus affiché, mais ses fichiers restent. **Fichier >
-Remettre dans la liste** le ramène.
+Quand la liste devient longue, faites un clic droit sur un splat et choisissez **Retirer de la liste**. Vous ne le voyez plus, mais ses fichiers sont
+toujours là, et **Fichier > Remettre dans la liste** le ramène.
 
 ## Fichiers acceptés
 
