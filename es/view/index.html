@@ -1679,13 +1679,14 @@ muestran su icono: deje el puntero sobre uno para leer qué hace.</p>
 </tr>
 </tbody>
 </table>
-<p><strong>Ortográfica</strong> quita la perspectiva, para poder comparar longitudes. Se conserva al girar.</p>
-<p>El teclado numérico funciona como en Blender: 1 muestra la escena de frente, 3 de lado y 7 desde arriba, y 5 pone o quita la perspectiva. Vea
-<a href="../shortcuts/">la lista completa</a>.</p>
 <p>Un splat se abre en la parte que más se filmó. <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span> regresa a esa vista. Mientras la aplicación siga abierta, cada escena vuelve como la
 dejó.</p>
+<p>El teclado numérico funciona como en Blender: 1 muestra la escena de frente, 3 de lado y 7 desde arriba, y 5 pone o quita la perspectiva. Vea
+<a href="../shortcuts/">la lista completa</a>.</p>
+<p><strong>Ortográfica</strong> quita la perspectiva, para poder comparar longitudes. Se conserva al girar.</p>
 <h2 id="display">Cambiar lo que se muestra<a class="headerlink" href="#display" title="Permanent link">&para;</a></h2>
 <p><img alt="Las cuatro maneras de ver una misma escena" src="../images/display.png" /></p>
+<p>De <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-1">1</kbd></span> a <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-5">5</kbd></span> se pasa de una a otra, en este orden:</p>
 <table>
 <thead>
 <tr>
@@ -1716,8 +1717,7 @@ dejó.</p>
 </tr>
 </tbody>
 </table>
-<p>De <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-1">1</kbd></span> a <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-5">5</kbd></span> se pasa de una a otra, en ese orden.</p>
-<p><strong>Tamaño</strong> hace más grande o más fino lo que se dibuja. El control se detiene en el tamaño normal, y el botón a su derecha regresa a él.
+<p><strong>Tamaño</strong> hace más grande o más fino lo que se dibuja. Una marca señala el tamaño normal: el control se engancha ahí al pasar, y el botón a su derecha regresa a él.
 <strong>Armónicos</strong> va de 0, que muestra el color liso, a 3, que muestra todos los reflejos. Nada de esto cambia el archivo exportado.</p>
 <p><strong>Ver &gt; Histograma de los puntos</strong> y <strong>Ver &gt; Colores y posición en números</strong> abren dos paneles para un trabajo más fino.</p>
 <h2 id="effects">Desenfoque y profundidad<a class="headerlink" href="#effects" title="Permanent link">&para;</a></h2>
@@ -1739,11 +1739,9 @@ el lugar nítido:</p>
 cuadrícula. Todas las herramientas funcionan en la vista que está bajo el puntero, lo que ayuda a seleccionar lo que flota sin tocar el tema.</p>
 <h2 id="film">Volver a ver el video<a class="headerlink" href="#film" title="Permanent link">&para;</a></h2>
 <p><strong>Cámara</strong>, o el 0 del teclado numérico, muestra la escena como la filmó la cámara. <span class="keys"><kbd class="key-space">Space</kbd></span> reproduce y pone en pausa.</p>
-<ul>
-<li>En la línea de tiempo, la rueda amplía donde está el puntero. Un doble clic muestra otra vez todo el video.</li>
-<li><strong>−1</strong> y <strong>+1</strong>, o las flechas <span class="keys"><kbd class="key-arrow-left">Left</kbd></span> y <span class="keys"><kbd class="key-arrow-right">Right</kbd></span>, avanzan o retroceden una imagen.</li>
-<li><strong>Agregar detalle desde aquí</strong> vuelve más nítida <a href="../convert/#part">una parte del video</a>.</li>
-</ul>
+<p>En la línea de tiempo, la rueda amplía donde está el puntero, y un doble clic muestra otra vez todo el video. <strong>−1</strong> y <strong>+1</strong>, o las flechas
+<span class="keys"><kbd class="key-arrow-left">Left</kbd></span> y <span class="keys"><kbd class="key-arrow-right">Right</kbd></span>, avanzan o retroceden una imagen.</p>
+<p><strong>Agregar detalle desde aquí</strong> vuelve más nítida <a href="../convert/#part">una parte del video</a>.</p>
 <h2 id="select-and-delete">Seleccionar y borrar<a class="headerlink" href="#select-and-delete" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Elija una herramienta de selección en la barra de abajo: rectángulo, círculo, lazo, polígono, color, esfera o caja.</li>
@@ -1756,14 +1754,10 @@ puntos. <span class="keys"><kbd class="key-shift">Shift</kbd></span> suma y <spa
 <li><strong>El cuentagotas</strong> elige un color. <strong>Distancia al color</strong> dice hasta dónde alejarse de él: en 0 solo se toma el color exacto, y más arriba también
   los colores parecidos.</li>
 <li><strong>Objeto entero</strong> toma <a href="../groups/#whole">un árbol, una casa o una persona</a> con un clic.</li>
-<li><span class="keys"><kbd class="key-h">H</kbd></span> oculta la selección, y <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-h">H</kbd></span> vuelve a mostrar todo.</li>
 </ul>
-<p>Para convertir una selección en <a href="../groups/">grupo</a>, presione <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-g">G</kbd></span>.</p>
-<p><strong>Clic derecho en la vista</strong>, sin mover el mouse:</p>
-<ul>
-<li><strong>Exportar la selección…</strong> escribe <a href="../export/">un archivo</a> solo con esos puntos. El splat no cambia.</li>
-<li><strong>Importar un splat…</strong> agrega <a href="../groups/#import">otro splat</a> a este.</li>
-</ul>
+<p><span class="keys"><kbd class="key-h">H</kbd></span> oculta la selección, y <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-h">H</kbd></span> vuelve a mostrar todo. Para convertir una selección en <a href="../groups/">grupo</a>, presione <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-g">G</kbd></span>.</p>
+<p>Con un <strong>clic derecho en la vista</strong>, sin mover el mouse, hay dos opciones más. <strong>Exportar la selección…</strong> escribe <a href="../export/">un archivo</a> solo con esos
+puntos, y el splat no cambia. <strong>Importar un splat…</strong> agrega <a href="../groups/#import">otro splat</a> a este.</p>
 <p><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span> recupera los puntos que acaba de borrar. <strong>Edición &gt; Recuperar todos los puntos borrados</strong> los trae a todos de regreso, incluso mucho
 después.</p>
 <h3 id="inside">Con una caja o una esfera<a class="headerlink" href="#inside" title="Permanent link">&para;</a></h3>

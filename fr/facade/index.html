@@ -1513,11 +1513,12 @@
 <p>Ce que décrit cette page n'existe pour le moment que dans la version DEV d'easySplat : ce n'est pas dans le téléchargement.</p>
 </div>
 <p><img alt="Une façade exportée, avec sa texture" src="../../images/dev-facade-angle.jpg" /></p>
-<p>Un splat de bâtiment peut devenir un objet 3D propre, avec des murs plats, des arêtes nettes et les vitres en retrait. C'est la base qu'il
-faut pour du vidéo mapping ou pour reprendre le bâtiment dans un logiciel 3D.</p>
+<p>Vous avez filmé un bâtiment, et vous voulez vous en servir pour du vidéo mapping ou le reprendre dans un logiciel 3D. Un splat ne suffit pas
+pour cela : il vous faut un objet 3D propre, avec des murs plats, des arêtes nettes et les vitres en retrait. Cette page explique comment
+l'obtenir.</p>
 <h2 id="ce-que-ca-change">Ce que ça change<a class="headerlink" href="#ce-que-ca-change" title="Permanent link">&para;</a></h2>
-<p>Sans la case <strong>Façade</strong>, le maillage suit chaque bosse du splat : le mur ondule, et les vitres et les plantes y font des trous.
-Avec elle, le mur est plat, et chaque fenêtre ou porte est un rectangle en retrait. Les deux objets restent exactement au même endroit.</p>
+<p>D'habitude, le maillage suit chaque bosse du splat. Le mur ondule, et les vitres et les plantes y font des trous. Cochez la case <strong>Façade</strong>, et
+le mur est plat, et chaque fenêtre ou porte est un rectangle en retrait. Les deux objets restent exactement au même endroit.</p>
 <p>Faites glisser la limite pour comparer :</p>
 <div class="compare" style="--at: 50%">
   <img src="../../images/dev-facade-before.jpg" alt="Sans la case Façade : un mur qui ondule, des fenêtres trouées">
@@ -1527,7 +1528,7 @@ Avec elle, le mur est plat, et chaque fenêtre ou porte est un rectangle en retr
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Comparer sans et avec la case Façade" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
 </div>
 
-<p>Le maillage suit le mur : des carrés réguliers, et une arête droite autour de chaque fenêtre.</p>
+<p>Le maillage lui-même est plus soigné. Il suit le mur en carrés réguliers, avec une arête droite autour de chaque fenêtre.</p>
 <div class="compare" style="--at: 45%">
   <img src="../../images/dev-facade-mesh-before.jpg" alt="Le maillage de près, sans la case Façade : des facettes tordues autour des fenêtres">
   <img src="../../images/dev-facade-mesh.jpg" alt="Le maillage de près, avec la case Façade : une grille régulière et des bords droits">
@@ -1537,20 +1538,20 @@ Avec elle, le mur est plat, et chaque fenêtre ou porte est un rectangle en retr
 </div>
 
 <h2 id="filmer-le-batiment">Filmer le bâtiment<a class="headerlink" href="#filmer-le-batiment" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Marchez le long de la façade, de face, puis filmez-la de biais depuis chacun de ses deux angles. Un mur vu d'un seul endroit reste mou.</li>
-<li>Gardez toujours dans l'image une grande partie de ce qui s'y trouvait déjà : avancez doucement, sans tourner sur place.</li>
-<li>Un temps couvert vaut mieux que le soleil : il n'y a pas d'ombre dure dans la texture, et moins de reflets dans les vitres.</li>
-<li>Ce que la caméra n'a pas vu, comme le haut du toit quand vous filmez depuis le sol, ne sera pas propre.</li>
-</ul>
-<p>Le reste est comme pour n'importe quel splat : voir <a href="../film/">Bien filmer</a>.</p>
+<p>Marchez le long de la façade, de face, puis filmez-la de biais depuis chacun de ses deux angles. Un mur vu d'un seul endroit reste mou. Avancez
+doucement, sans tourner sur place, pour qu'une grande partie de ce qui était déjà dans l'image y reste toujours.</p>
+<p>Si vous pouvez choisir le jour, un temps couvert vaut mieux que le soleil : il n'y a pas d'ombre dure dans la texture, et moins de reflets dans
+les vitres.</p>
+<p>Ce que la caméra n'a pas vu ne sera pas propre. Quand vous filmez depuis le sol, c'est souvent le haut du toit.</p>
+<p>Pour le reste, une façade se filme comme n'importe quel sujet, et <a href="../film/">Bien filmer</a> vous dit comment.</p>
 <h2 id="preparer-le-splat">Préparer le splat<a class="headerlink" href="#preparer-le-splat" title="Permanent link">&para;</a></h2>
 <ol>
 <li><a href="../convert/">Convertissez</a> la vidéo.</li>
-<li>Redressez la scène : utilisez <a href="../measure/#la-redresser-et-la-placer"><strong>Remettre droit</strong></a>, ou <strong>Aligner le sol ou un mur</strong> avec trois points du mur.</li>
-<li>Donnez <a href="../measure/#donner-la-vraie-taille">sa vraie taille</a> : la hauteur d'une porte suffit.</li>
-<li>Ne gardez que le bâtiment : placez <a href="../view/#interieur">une boîte</a> autour de lui, appuyez sur <strong>Extérieur</strong>, puis <span class="keys"><kbd class="key-delete">Del</kbd></span>. Coupez les arbres et
-   les buissons qui le touchent.</li>
+<li>Redressez la scène, avec <a href="../measure/#la-redresser-et-la-placer"><strong>Remettre droit</strong></a>, ou avec <strong>Aligner le sol ou un mur</strong> et trois points du
+   mur.</li>
+<li>Donnez <a href="../measure/#donner-la-vraie-taille">sa vraie taille</a>. La hauteur d'une porte suffit.</li>
+<li>Ne gardez que le bâtiment : placez <a href="../view/#interieur">une boîte</a> autour de lui, appuyez sur <strong>Extérieur</strong>, puis <span class="keys"><kbd class="key-delete">Del</kbd></span>. Coupez les arbres
+   et les buissons qui le touchent.</li>
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Votre splat entier reste là</p>
@@ -1592,14 +1593,14 @@ Avec elle, le mur est plat, et chaque fenêtre ou porte est un rectangle en retr
 </tr>
 </tbody>
 </table>
-<p>Dans la texture, la façade entière tient en une seule image droite, fenêtres comprises, ce qui permet de la retoucher facilement dans un
-logiciel d'image.</p>
+<p>La texture montre toute la façade en une seule image droite, fenêtres comprises. Il est donc facile de la retoucher dans un logiciel d'image.</p>
 <p><img alt="La façade de face, avec sa texture : murs, volets et fenêtres dans une seule image" src="../../images/dev-facade-texture.jpg" /></p>
 <h2 id="ce-qui-reste-a-la-main">Ce qui reste à la main<a class="headerlink" href="#ce-qui-reste-a-la-main" title="Permanent link">&para;</a></h2>
 <p><img alt="La même façade sans sa texture : les morceaux à part se voient au pied du mur, à la gouttière et aux lucarnes" src="../../images/dev-facade-side.jpg" /></p>
+<p>Tout n'est pas automatique. Voici ce qu'il vous restera peut-être à reprendre.</p>
 <ul>
-<li><strong>Ce qui dépasse du mur</strong>, comme la gouttière, les plantes ou un pot de fleurs, forme des morceaux à part, posés devant. Entourez-les avec
-  <a href="../objects/">un outil de sélection</a>, puis appuyez sur <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
+<li><strong>Ce qui dépasse du mur</strong>, comme la gouttière, les plantes ou un pot de fleurs, forme des morceaux à part, posés devant. Pour les retirer,
+  entourez-les avec <a href="../objects/">un outil de sélection</a>, puis appuyez sur <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>
 <li><strong>Un trou</strong> peut rester là où une plante cachait complètement le mur.</li>
 <li><strong>Le toit</strong> est plat, et son contour s'arrête là où la caméra ne l'a plus vu. Les côtés des lucarnes restent grossiers.</li>
 <li><strong>Une façade courbe</strong>, ou très en relief, n'est pas reconnue. L'export vous le dit, et fait alors le maillage habituel.</li>

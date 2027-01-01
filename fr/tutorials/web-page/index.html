@@ -1434,32 +1434,35 @@
 
 
 <h1 id="un-splat-dans-une-page-web">Un splat dans une page web<a class="headerlink" href="#un-splat-dans-une-page-web" title="Permanent link">&para;</a></h1>
-<p>Avant tout, <a href="../../clean/">nettoyez</a> la scène, puis utilisez <strong>Alléger</strong>, car vos visiteurs devront la télécharger. Restez en dessous de
-quelques dizaines de mégaoctets.</p>
+<p>Vos visiteurs devront télécharger la scène : commencez donc par la rendre légère. <a href="../../clean/">Nettoyez-la</a>, utilisez ensuite <strong>Alléger</strong>, et
+restez en dessous de quelques dizaines de mégaoctets.</p>
 <h2 id="site">Dans une page de votre site<a class="headerlink" href="#site" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Appuyez sur <strong>Exporter…</strong> et choisissez <strong>Dossier pour un site web</strong>.</li>
-<li>Dans <strong>Reflets</strong>, <strong>Aucun, le plus petit fichier</strong> suffit souvent.</li>
+<li>Regardez <strong>Reflets</strong> : <strong>Aucun, le plus petit fichier</strong> suffit souvent.</li>
 <li>Choisissez le dossier et le nom, puis appuyez sur <strong>Exporter</strong>.</li>
-<li>Appuyez sur <strong>Copier la ligne</strong>, en bas de la fenêtre.</li>
+<li>Quand c'est fini, appuyez sur <strong>Copier la ligne</strong>, en bas de la fenêtre.</li>
 <li>Mettez le dossier entier sur votre site, à côté de votre page.</li>
 <li>Collez la ligne dans la page, là où le splat doit apparaître :</li>
 </ol>
 <div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">iframe</span> <span class="na">src</span><span class="o">=</span><span class="s">"mon-splat/index.html"</span> <span class="na">title</span><span class="o">=</span><span class="s">"mon-splat"</span> <span class="na">style</span><span class="o">=</span><span class="s">"width: 100%; aspect-ratio: 16 / 9; border: 0"</span> <span class="na">allow</span><span class="o">=</span><span class="s">"fullscreen; xr-spatial-tracking"</span> <span class="na">loading</span><span class="o">=</span><span class="s">"lazy"</span><span class="p">&gt;&lt;/</span><span class="nt">iframe</span><span class="p">&gt;</span>
 </code></pre></div>
-<p>Le dossier contient tout : la vue 3D, le splat et <code>exemple.html</code>, une page qui le montre. Rien n'est chargé depuis un autre site. Pour
-exporter de nouveau la même scène, choisissez le même dossier : seuls les fichiers de l'export sont remplacés. Un dossier qui contient autre
-chose est refusé.</p>
+<p>Tout ce qu'il faut à la page est dans ce dossier : la vue 3D, le splat et <code>exemple.html</code>, une page qui le montre. Rien n'est chargé depuis un
+autre site.</p>
+<p>Quand vous modifiez la scène et l'exportez de nouveau, choisissez le même dossier. Seuls les fichiers de l'export sont remplacés, et ceux que vous y avez
+ajoutés restent. En revanche, easySplat refuse d'écrire dans un dossier déjà rempli qu'il n'a pas fait lui-même.</p>
 <div class="admonition note">
 <p class="admonition-title">Sur le disque, la page reste vide</p>
-<p>Un navigateur ne charge ce dossier que depuis un site. Pour l'essayer sans site, utilisez l'autre format, décrit ci-dessous.</p>
+<p>C'est normal : un navigateur ne charge ce dossier que depuis un site. Pour essayer la scène sans site, prenez l'autre format, juste en
+dessous.</p>
 </div>
 <h2 id="file">Un seul fichier à envoyer<a class="headerlink" href="#file" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Appuyez sur <strong>Exporter…</strong> et choisissez <strong>.html, page à ouvrir dans un navigateur</strong>.</li>
 <li>Double-cliquez sur le fichier pour l'essayer.</li>
 </ol>
-<p>Ce fichier contient la scène et sa vue 3D : la personne qui l'ouvre n'a rien à installer. Il est un tiers plus lourd que le dossier.</p>
+<p>La scène et sa vue 3D sont dedans : la personne qui ouvre le fichier n'a rien à installer. En contrepartie, il est un tiers plus lourd que le
+dossier.</p>
 
 
 

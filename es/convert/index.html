@@ -1697,6 +1697,7 @@
 <li>Presione <strong>Convertir</strong>. La pestaña <strong>Cola</strong> muestra el avance en porcentaje.</li>
 </ol>
 <p>La imagen de la derecha se vuelve más nítida a medida que se calcula la escena. Puede ampliarla con la rueda.</p>
+<p>Empiece con <strong>Baja</strong>: si la escena es buena, después puede <a href="#add-detail">agregarle detalle</a>.</p>
 <table>
 <thead>
 <tr>
@@ -1719,16 +1720,12 @@
 </tr>
 </tbody>
 </table>
-<p>Empiece con <strong>Baja</strong>: si la escena es buena, después puede <a href="#add-detail">agregarle detalle</a>.</p>
 <h2 id="object">Un objeto 3D directamente<a class="headerlink" href="#object" title="Permanent link">&para;</a></h2>
 <p>En <strong>Convertir en</strong>, elija <strong>Un objeto 3D (.obj)</strong> o <strong>(.fbx)</strong> en lugar de <strong>Un splat</strong>. La conversión termina entonces haciendo la malla y
 su textura, lo que toma de uno a tres minutos más.</p>
-<ul>
-<li><strong>Ajustes…</strong> abre <a href="../export/#mesh">los ajustes del objeto</a>.</li>
-<li><strong>Conservar también el splat</strong>: si esta casilla no está marcada, al final solo queda el objeto. Si el objeto no se puede hacer, el splat se
-  conserva.</li>
-</ul>
-<p>Vea también: <a href="../objects/">ver un objeto 3D y limpiarlo</a>.</p>
+<p><strong>Ajustes…</strong> abre <a href="../export/#mesh">los ajustes del objeto</a>. Si la casilla <strong>Conservar también el splat</strong> no está marcada, al final solo queda el
+objeto. Si el objeto no se puede hacer, el splat se conserva.</p>
+<p>Después puede <a href="../objects/">ver el objeto 3D y limpiarlo</a>.</p>
 <h2 id="pause-and-resume">Poner en pausa y reanudar<a class="headerlink" href="#pause-and-resume" title="Permanent link">&para;</a></h2>
 <p><strong>Pausa</strong> libera la tarjeta gráfica y conserva todo lo ya calculado. <strong>Reanudar</strong> sigue desde ahí, aunque haya cerrado la aplicación entre
 tanto.</p>
@@ -1736,22 +1733,18 @@ tanto.</p>
 <p>Si el splat ya es suficientemente bueno, <strong>Terminar aquí y conservarlo</strong> acaba la conversión en ese momento, con un breve acabado. Más tarde, un
 clic derecho en ese splat le permite <strong>continuar</strong> en calidad media o alta desde donde se detuvo.</p>
 <h2 id="while">Mientras calcula<a class="headerlink" href="#while" title="Permanent link">&para;</a></h2>
-<p>Hay dos maneras de trabajar. Se elige una debajo de las calidades, y puede cambiarla cuando quiera:</p>
-<ul>
-<li><strong>Ver cómo se construye el splat</strong>: aparece una imagen nueva cada pocos segundos, y la vista 3D sigue abierta.</li>
-<li><strong>Terminar lo más rápido posible</strong>: toda la tarjeta gráfica se dedica al cálculo, sin imagen ni vista 3D hasta el final.</li>
-</ul>
+<p>Se puede trabajar de dos maneras. Se elige una debajo de las calidades, y puede cambiarla cuando quiera.</p>
+<p>Con <strong>Ver cómo se construye el splat</strong>, aparece una imagen nueva cada pocos segundos, y la vista 3D sigue abierta. Con <strong>Terminar lo más rápido
+posible</strong>, toda la tarjeta gráfica se dedica al cálculo, sin imagen ni vista 3D hasta el final.</p>
 <h2 id="queue">La cola<a class="headerlink" href="#queue" title="Permanent link">&para;</a></h2>
 <p><img alt="La pestaña Cola" src="../images/queue.png" /></p>
 <p>La pestaña <strong>Cola</strong> muestra todo lo que se está calculando (conversiones, detalle que se agrega, exportaciones) y después lo que acaba de
 terminar.</p>
-<ul>
-<li>Arrastre una línea para cambiar el orden, o haga clic en su cruz para quitarla.</li>
-<li>La pestaña misma indica el avance de toda la cola: <strong>62 % · 3/4</strong> significa que va en la tercera conversión de cuatro.</li>
-<li><strong>Convertir</strong>, en la línea de una fuente, la pone antes que todas las demás.</li>
-<li><strong>Cancelar la cola</strong> quita todo lo que espera. Nada de lo ya calculado se pierde, y <strong>Recuperar la cola</strong>, en el
-  mensaje que aparece, la trae de regreso.</li>
-</ul>
+<p>Arrastre una línea para cambiar el orden, o haga clic en su cruz para quitarla. <strong>Convertir</strong>, en la línea de una fuente, la pone antes que todas las
+demás.</p>
+<p>La pestaña misma indica el avance de toda la cola: <strong>62 % · 3/4</strong> significa que va en la tercera conversión de cuatro.</p>
+<p><strong>Cancelar la cola</strong> quita todo lo que espera. Nada de lo ya calculado se pierde, y <strong>Recuperar la cola</strong>, en el mensaje que aparece, la trae de
+regreso.</p>
 <h2 id="add-detail">Agregar detalle<a class="headerlink" href="#add-detail" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Haga clic derecho en un splat de la lista.</li>
@@ -1780,14 +1773,15 @@ entonces el lugar de la anterior, que <span class="keys"><kbd class="key-control
 <li>Ajuste la duración de la parte en la línea de tiempo. Un clic derecho agrega otra parte.</li>
 <li>Presione <strong>Aplicar</strong>.</li>
 </ol>
-<p>Solo recibe más detalle lo que muestra esa parte, así que bastan unos minutos. En la línea de tiempo, unas rayas señalan los momentos del video
-que no encontraron su lugar en la escena: elija una parte junto a ellas. Si falla al agregar el detalle, <strong>Cambiar…</strong> vuelve a abrir sus ajustes.</p>
+<p>Solo recibe más detalle lo que muestra esa parte, así que bastan unos minutos.</p>
+<p>En la línea de tiempo, unas rayas señalan los momentos del video que no encontraron su lugar en la escena: elija una parte junto a ellas. Si falla al
+agregar el detalle, <strong>Cambiar…</strong> vuelve a abrir sus ajustes.</p>
 <h3 id="stay-inside-what-you-kept">Quedarse dentro de lo que conservó<a class="headerlink" href="#stay-inside-what-you-kept" title="Permanent link">&para;</a></h3>
 <p>Si borró una parte del splat, la ventana ofrece <strong>Quedarse dentro de lo que conservé</strong>, ya marcado. Cada punto va entonces a lo que queda, y el
 fondo no regresa. Hay dos maneras de fijar el límite:</p>
 <ul>
 <li><strong>La forma exacta</strong>: nada vuelve a crecer donde usted borró.</li>
-<li><strong>Una caja recta</strong>: ajústela en la vista 3D con <strong>Mover</strong>, <strong>Girar</strong> y <strong>Cambiar el tamaño</strong>, y presione <strong>Agregar el detalle</strong>.</li>
+<li><strong>Una caja recta</strong>: ajústela en la vista 3D con <strong>Mover</strong>, <strong>Girar</strong> y <strong>Cambiar el tamaño</strong>, y presione <strong>Agregar el detalle</strong>. Lo que había borrado dentro de la caja puede volver.</li>
 </ul>
 <h2 id="photos">Una foto, o unas cuantas<a class="headerlink" href="#photos" title="Permanent link">&para;</a></h2>
 <p>Una sola foto da una escena con profundidad, justo frente a usted: puede asomarse, pero no rodearla. De dos a nueve fotos tomadas a un paso de

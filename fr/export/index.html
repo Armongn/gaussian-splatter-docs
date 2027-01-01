@@ -1416,6 +1416,7 @@
 <li>Appuyez sur <strong>Exporter…</strong>, ou <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-e">E</kbd></span>.</li>
 <li>Choisissez le format et le dossier.</li>
 </ol>
+<p>Dans le doute, gardez <code>.ply</code>, que tous les logiciels de splats lisent. Les autres ont chacun leur raison d'être :</p>
 <table>
 <thead>
 <tr>
@@ -1454,14 +1455,16 @@
 </tr>
 </tbody>
 </table>
-<p>Sous <strong>Contenu</strong>, choisissez tout le splat, ce qui est affiché, <a href="../view/#selectionner-et-effacer">la sélection</a> ou un seul
-<a href="../groups/">groupe</a>. Les points effacés ne sont pas exportés, mais la taille et la position que vous avez réglées sont gardées. L'onglet
-<a href="../convert/#file">File d'attente</a> garde la liste des exports, avec leur dossier.</p>
-<p>Si l'un des fichiers de l'export, même sa texture, est déjà dans le dossier, <strong>Exporter</strong> devient <strong>Remplacer</strong> : rien n'est remplacé sans
-que vous le sachiez. Si un export échoue ou est arrêté, les fichiers qui étaient là restent comme ils étaient.</p>
+<p>Rien ne vous oblige à tout exporter. Sous <strong>Contenu</strong>, choisissez tout le splat, ce qui est affiché,
+<a href="../view/#selectionner-et-effacer">la sélection</a> ou un seul <a href="../groups/">groupe</a>. Les points que vous avez effacés ne sont pas exportés, mais la
+taille et la position que vous avez réglées sont gardées.</p>
+<p>Vous ne risquez pas d'écraser quelque chose par accident. Quand l'un des fichiers de l'export, même sa texture, est déjà dans le dossier,
+<strong>Exporter</strong> devient <strong>Remplacer</strong>. Et si un export échoue ou est arrêté, les fichiers qui étaient là restent comme ils étaient.</p>
+<p>L'onglet <a href="../convert/#file">File d'attente</a> garde la liste des exports, avec leur dossier, pour le jour où vous ne savez plus où vous avez mis un
+fichier.</p>
 <h2 id="maillage">Un maillage avec sa texture<a class="headerlink" href="#maillage" title="Permanent link">&para;</a></h2>
-<p>Le splat devient une surface faite de facettes, avec une seule image de texture. Le calcul prend une à trois minutes, et vous pouvez
-continuer à travailler pendant ce temps.</p>
+<p>Pour un logiciel 3D, le splat doit devenir une surface faite de facettes, avec une seule image de texture. Le calcul prend une à trois minutes,
+et vous pouvez continuer à travailler pendant ce temps.</p>
 <table>
 <thead>
 <tr>
@@ -1496,9 +1499,10 @@ continuer à travailler pendant ce temps.</p>
 </tr>
 </tbody>
 </table>
-<p>Dans l'objet, l'axe Y pointe vers le haut. L'objet est en mètres une fois sa <a href="../measure/#donner-la-vraie-taille">vraie taille</a> connue, et la
-fenêtre vous prévient quand elle ne l'est pas. Le ciel et ce que la caméra n'a pas vu n'y sont pas.</p>
-<p>Ensuite : <a href="../objects/">regarder et nettoyer l'objet</a>. Vous pouvez aussi <a href="../convert/#objet">le faire directement</a> depuis une vidéo.</p>
+<p>L'objet est en mètres une fois que la scène a sa <a href="../measure/#donner-la-vraie-taille">vraie taille</a>. Tant qu'elle ne l'a pas, la fenêtre vous
+prévient. Dans l'objet, l'axe Y pointe vers le haut. N'y cherchez pas le ciel, ni ce que la caméra n'a pas vu : ils n'y sont pas.</p>
+<p>Quand il est prêt, il reste à <a href="../objects/">regarder l'objet et à le nettoyer</a>. La prochaine fois, vous préférerez peut-être
+<a href="../convert/#objet">le faire directement</a> depuis une vidéo.</p>
 
 
 

@@ -1697,6 +1697,7 @@
 <li><strong>変換</strong>を押します。<strong>待ち行列</strong>タブに進み具合がパーセントで表示されます。</li>
 </ol>
 <p>右の画像は、計算が進むにつれて鮮明になります。ホイールで拡大できます。</p>
+<p>まず<strong>低</strong>で試してください。シーンがよければ、あとから<a href="#add-detail">細部を加える</a>ことができます。</p>
 <table>
 <thead>
 <tr>
@@ -1719,33 +1720,23 @@
 </tr>
 </tbody>
 </table>
-<p>まず<strong>低</strong>で試してください。シーンがよければ、あとから<a href="#add-detail">細部を加える</a>ことができます。</p>
 <h2 id="object">直接 3D オブジェクトにする<a class="headerlink" href="#object" title="Permanent link">&para;</a></h2>
 <p><strong>変換先</strong>で、<strong>splat</strong> の代わりに <strong>3D オブジェクト（.obj）</strong>または<strong>（.fbx）</strong>を選びます。変換の最後にメッシュとテクスチャを作るので、1 分から 3 分ほど長くかかります。</p>
-<ul>
-<li><strong>設定…</strong>：<a href="../export/#mesh">オブジェクトの設定</a>を開きます。</li>
-<li><strong>splat も残す</strong>：チェックがない場合、最後に残るのはオブジェクトだけです。オブジェクトを作れなかった場合は、splat が残ります。</li>
-</ul>
-<p>関連：<a href="../objects/">3D オブジェクトを見て、きれいにする</a>。</p>
+<p><strong>設定…</strong>で<a href="../export/#mesh">オブジェクトの設定</a>が開きます。<strong>splat も残す</strong>にチェックがない場合、最後に残るのはオブジェクトだけです。オブジェクトを作れなかった場合は、splat が残ります。</p>
+<p>そのあと、<a href="../objects/">3D オブジェクトを見て、きれいにする</a>ことができます。</p>
 <h2 id="pause-and-resume">一時停止と再開<a class="headerlink" href="#pause-and-resume" title="Permanent link">&para;</a></h2>
 <p><strong>一時停止</strong>を押すと、計算済みのものをすべて残したまま、グラフィックカードが空きます。<strong>再開</strong>を押すと、途中でアプリを閉じていても、その続きから始まります。</p>
 <h2 id="stop">早めに終わらせる<a class="headerlink" href="#stop" title="Permanent link">&para;</a></h2>
 <p>splat がもう十分によければ、<strong>ここで止めて残す</strong>を押すと、短い仕上げのあと変換が終わります。あとでその splat を右クリックすると、止めたところから中画質または高画質まで続けられます。</p>
 <h2 id="while">計算中<a class="headerlink" href="#while" title="Permanent link">&para;</a></h2>
 <p>進め方は 2 つあります。画質の下で選び、いつでも変えられます。</p>
-<ul>
-<li><strong>splat ができていく様子を見る</strong>：数秒ごとに新しい画像が表示され、3D ビューも使えます。</li>
-<li><strong>できるだけ早く終わらせる</strong>：グラフィックカードをすべて計算に使います。終わるまで画像も 3D ビューも表示されません。</li>
-</ul>
+<p><strong>splat ができていく様子を見る</strong>では、数秒ごとに新しい画像が表示され、3D ビューも使えます。<strong>できるだけ早く終わらせる</strong>では、グラフィックカードをすべて計算に使います。終わるまで画像も 3D ビューも表示されません。</p>
 <h2 id="queue">待ち行列<a class="headerlink" href="#queue" title="Permanent link">&para;</a></h2>
 <p><img alt="「待ち行列」タブ" src="../images/queue.png" /></p>
 <p><strong>待ち行列</strong>タブには、計算中のもの（変換、細部の追加、書き出し）と、そのあとに終わったばかりのものが並びます。</p>
-<ul>
-<li>行をドラッグすると順番が変わり、× をクリックすると外れます。</li>
-<li>タブには待ち行列全体の進み具合が表示されます。<strong>62 % · 3/4</strong> は、4 つのうち 3 つ目の変換中という意味です。</li>
-<li>素材の行の<strong>変換</strong>を押すと、ほかのすべてより先になります。</li>
-<li><strong>待ち行列を取り消す</strong>を押すと、待っているものがすべて外れます。計算済みのものは失われません。表示されるメッセージの<strong>待ち行列を元に戻す</strong>で戻せます。</li>
-</ul>
+<p>行をドラッグすると順番が変わり、× をクリックすると外れます。素材の行の<strong>変換</strong>を押すと、ほかのすべてより先になります。</p>
+<p>タブには待ち行列全体の進み具合が表示されます。<strong>62 % · 3/4</strong> は、4 つのうち 3 つ目の変換中という意味です。</p>
+<p><strong>待ち行列を取り消す</strong>を押すと、待っているものがすべて外れます。計算済みのものは失われません。表示されるメッセージの<strong>待ち行列を元に戻す</strong>で戻せます。</p>
 <h2 id="add-detail">細部を加える<a class="headerlink" href="#add-detail" title="Permanent link">&para;</a></h2>
 <ol>
 <li>一覧の splat を右クリックします。</li>
@@ -1770,12 +1761,13 @@
 <li>タイムラインで部分の長さを決めます。右クリックすると、別の部分を加えられます。</li>
 <li><strong>適用</strong>を押します。</li>
 </ol>
-<p>細かくなるのはその部分に写っているものだけなので、数分で終わります。タイムラインの縞模様は、シーンの中で位置が見つからなかった箇所です。その隣の部分を選んでください。細部の追加に失敗したときは、<strong>変更…</strong>で設定をもう一度開けます。</p>
+<p>細かくなるのはその部分に写っているものだけなので、数分で終わります。</p>
+<p>タイムラインの縞模様は、シーンの中で位置が見つからなかった箇所です。その隣の部分を選んでください。細部の追加に失敗したときは、<strong>変更…</strong>で設定をもう一度開けます。</p>
 <h3 id="stay-inside-what-you-kept">残した範囲の中だけにする<a class="headerlink" href="#stay-inside-what-you-kept" title="Permanent link">&para;</a></h3>
-<p>splat の一部を削除してある場合、ウィンドウに<strong>残した範囲の中だけにする</strong>が表示され、最初からチェックが入っています。新しい点は残っている部分だけに入り、背景は戻りません。範囲の決め方は 2 つあります。</p>
+<p>splat の一部を削除してある場合、ウィンドウに<strong>残した範囲の中だけにする</strong>が表示され、最初からチェックが入っています。すべての点が残っている部分の中に入り、背景は戻りません。範囲の決め方は 2 つあります。</p>
 <ul>
 <li><strong>正確な形</strong>：削除したところには何も増えません。</li>
-<li><strong>まっすぐな箱</strong>：3D ビューで<strong>移動</strong>、<strong>回転</strong>、<strong>拡大縮小</strong>を使って合わせ、<strong>細部を加える</strong>を押します。</li>
+<li><strong>まっすぐな箱</strong>：3D ビューで<strong>移動</strong>、<strong>回転</strong>、<strong>拡大縮小</strong>を使って合わせ、<strong>細部を加える</strong>を押します。箱の中で削除したものは、戻ることがあります。</li>
 </ul>
 <h2 id="photos">写真 1 枚、または数枚<a class="headerlink" href="#photos" title="Permanent link">&para;</a></h2>
 <p>写真 1 枚からは、正面に奥行きのあるシーンができます。身を乗り出すように見ることはできますが、周りを回ることはできません。一歩ずつ離れて撮った 2 枚から 9 枚の写真があると、もっとよくなります。計算は 1 分ほどです。</p>
