@@ -42,7 +42,7 @@ De ++shift+1++ a ++shift+5++ se pasa de una a otra, en este orden:
 | **Contornos** | Su borde |
 | **Profundidad** | La distancia a la cámara, en blanco y negro |
 
-**Tamaño** hace más grande o más fino lo que se dibuja. El control se detiene en el tamaño normal, y el botón a su derecha regresa a él.
+**Tamaño** hace más grande o más fino lo que se dibuja. Una marca señala el tamaño normal: el control se engancha ahí al pasar, y el botón a su derecha regresa a él.
 **Armónicos** va de 0, que muestra el color liso, a 3, que muestra todos los reflejos. Nada de esto cambia el archivo exportado.
 
 **Ver > Histograma de los puntos** y **Ver > Colores y posición en números** abren dos paneles para un trabajo más fino.

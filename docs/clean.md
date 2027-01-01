@@ -26,8 +26,8 @@ Do not worry if your first splat floats in a haze of stray points: it often happ
 **Automatic** takes a few seconds, because it tries to go as far as possible with each slider while leaving the scene as it was filmed.
 
 !!! tip "Look before you apply"
-    Holes in the ground or in a wall mean that too much is being removed. Move the slider down, to 0 if need be. ++ctrl+z++ brings everything
-    back.
+    A smooth wall or a window pane can go with **Very blurry** and **Out of context**. Holes in the ground or in a wall mean that too much is
+    being removed. Move the slider down, to 0 if need be. ++ctrl+z++ brings everything back.
 
 To keep only the subject, do not bother cleaning everything around it. Remove what is [outside a box or a sphere](view.md#inside), then select
 by hand whatever is left. The [four views](view.md#four-views) help a lot with that.

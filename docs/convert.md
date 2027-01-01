@@ -115,6 +115,7 @@ know where the limit is.
 
 - **The exact shape** follows what you deleted, and nothing grows back there.
 - **A straight box** is for you to set in the 3D view, with **Move**, **Rotate** and **Scale**. Press **Add the detail** when it is in place.
+  What you had deleted inside the box may come back.
 
 ## One photo, or a few { #photos }
 

@@ -24,8 +24,8 @@ restez en dessous de quelques dizaines de mégaoctets.
 Tout ce qu'il faut à la page est dans ce dossier : la vue 3D, le splat et `exemple.html`, une page qui le montre. Rien n'est chargé depuis un
 autre site.
 
-Quand vous modifiez la scène et l'exportez de nouveau, choisissez le même dossier. Seuls les fichiers de l'export sont remplacés. Un dossier qui
-contient autre chose est refusé.
+Quand vous modifiez la scène et l'exportez de nouveau, choisissez le même dossier. Seuls les fichiers de l'export sont remplacés, et ceux que vous y avez
+ajoutés restent. En revanche, easySplat refuse d'écrire dans un dossier déjà rempli qu'il n'a pas fait lui-même.
 
 !!! note "Sur le disque, la page reste vide"
     C'est normal : un navigateur ne charge ce dossier que depuis un site. Pour essayer la scène sans site, prenez l'autre format, juste en

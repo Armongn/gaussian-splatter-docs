@@ -12,7 +12,7 @@ vraie taille et la redresser.
     [Contactez-moi](https://www.vincentlemoigne.com/fr/contact) si vous voulez faire partie des bêta-testeurs. Il faut Android 8 ou plus récent.
 
 Ne vous étonnez pas d'un peu de grain dans l'image. L'application filme en 1080p avec un temps de pose court, car une image nette compte
-davantage. L'exposition, les couleurs et le zoom restent les mêmes pendant tout le film.
+davantage. Les couleurs et le zoom restent les mêmes pendant tout le film, et la luminosité aussi dès que vous l'avez choisie.
 
 ## Filmer { #filmer }
 

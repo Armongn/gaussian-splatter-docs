@@ -32,7 +32,7 @@ La page [Nettoyer](../clean.md) explique ce que retire chaque curseur.
 
 ## 4. Exporter
 
-1. Appuyez sur **Exporter…** et gardez `.ply`, le format que la plupart des logiciels lisent.
+1. Appuyez sur **Exporter…** et gardez `.ply`, le format que tous les logiciels de splats lisent.
 2. Choisissez le dossier, puis appuyez sur **Exporter**.
 
 Et voilà : vous avez un splat à vous, dans un fichier.

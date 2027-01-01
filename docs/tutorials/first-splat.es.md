@@ -30,7 +30,7 @@ Los detalles están en [Limpiar](../clean.md).
 
 ## 4. Exportar { #4-export }
 
-1. Presione **Exportar…** y deje `.ply`, el formato que lee la mayoría de los programas.
+1. Presione **Exportar…** y deje `.ply`, el formato que leen todos los programas de splats.
 2. Elija la carpeta y presione **Exportar**.
 
 ## Después { #then }

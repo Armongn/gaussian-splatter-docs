@@ -10,8 +10,8 @@ dar a la escena su tamaño real y enderezarla.
 !!! note "Muy pronto en Google Play"
     [Escríbame](https://www.vincentlemoigne.com/contact) si quiere probarla antes de su salida. La aplicación necesita Android 8 o más reciente.
 
-Filma en 1080p con una exposición corta, porque una imagen nítida importa más que un poco de grano. La exposición, los colores y el zoom son los mismos
-durante todo el video.
+Filma en 1080p con una exposición corta, porque una imagen nítida importa más que un poco de grano. Los colores y el zoom son los mismos durante todo
+el video, y también el brillo en cuanto usted lo elige.
 
 ## Filmar { #film }
 

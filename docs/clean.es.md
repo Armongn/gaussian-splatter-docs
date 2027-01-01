@@ -28,7 +28,7 @@ Para cada control, **Automático** busca el ajuste más fuerte que deja la escen
 presiona **Aplicar**.
 
 !!! tip "Mire antes de aplicar"
-    Si aparecen agujeros en el suelo o en un muro, baje el control, hasta 0 si hace falta. ++ctrl+z++ recupera todo.
+    Un muro liso o un vidrio puede irse con **Muy borrosos** y **Fuera de contexto**. Si aparecen agujeros en el suelo o en un muro, baje el control, hasta 0 si hace falta. ++ctrl+z++ recupera todo.
 
 Para conservar solo el tema, quite todo lo que está [fuera de una caja o una esfera](view.md#inside). Lo que quede por quitar se puede seleccionar a
 mano, y las [cuatro vistas](view.md#four-views) ayudan mucho.

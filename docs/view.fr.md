@@ -44,8 +44,8 @@ L'image finale ne dit pas comment le splat est fait. Pour le voir, changez d'aff
 | **Contours** | Son bord |
 | **Profondeur** | La distance à la caméra, en noir et blanc |
 
-Ce qui est dessiné peut aussi devenir plus gros ou plus fin, avec **Taille**. Le curseur s'arrête sur la taille normale, et le bouton à sa
-droite y revient. **Harmoniques** concerne les reflets : à 0, vous voyez la couleur seule, et à 3, tous les reflets. Essayez sans crainte : le
+Ce qui est dessiné peut aussi devenir plus gros ou plus fin, avec **Taille**. Un trait marque la taille normale : le curseur s'y accroche au
+passage, et le bouton à sa droite y revient. **Harmoniques** concerne les reflets : à 0, vous voyez la couleur seule, et à 3, tous les reflets. Essayez sans crainte : le
 fichier exporté ne change pas.
 
 Pour un travail plus fin, le menu a deux autres panneaux : **Affichage > Histogramme des points** et

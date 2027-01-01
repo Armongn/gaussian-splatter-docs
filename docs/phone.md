@@ -11,7 +11,7 @@ the PC, easySplat uses them to join the pictures better, give the scene its real
     [Contact me](https://www.vincentlemoigne.com/contact) if you want to be one of the beta testers. The application needs Android 8 or later.
 
 Do not be surprised by a little grain in the picture. The application films in 1080p with a short exposure, because a sharp picture matters
-more. The exposure, the colours and the zoom stay the same for the whole film.
+more. The colours and the zoom stay the same for the whole film, and so does the brightness once you have chosen it.
 
 ## Film { #film }
 

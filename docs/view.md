@@ -44,7 +44,8 @@ The final picture does not tell you how the splat is made. To see that, change t
 | **Outlines** | Its edge |
 | **Depth** | The distance from the camera, in black and white |
 
-What is drawn can also be made larger or finer with **Size**. The slider stops at the normal size, and the button on its right goes back to it.
+What is drawn can also be made larger or finer with **Size**. A mark shows the normal size: the slider catches on it as it goes by, and the
+button on its right goes back to it.
 **Harmonics** is about reflections: at 0 you see the plain colour, at 3 you see every reflection. Try all this freely: the exported file does
 not change.
 

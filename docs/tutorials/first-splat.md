@@ -32,7 +32,7 @@ There is often a haze of stray points around a new splat. It goes away in two st
 
 ## 4. Export
 
-1. Press **Export…** and keep `.ply`, the format most programs read.
+1. Press **Export…** and keep `.ply`, the format every splat program reads.
 2. Choose the folder, then press **Export**.
 
 That is it: you have a splat of your own, in a file.

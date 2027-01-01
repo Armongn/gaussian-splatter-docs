@@ -110,7 +110,7 @@ Si borró una parte del splat, la ventana ofrece **Quedarse dentro de lo que con
 fondo no regresa. Hay dos maneras de fijar el límite:
 
 - **La forma exacta**: nada vuelve a crecer donde usted borró.
-- **Una caja recta**: ajústela en la vista 3D con **Mover**, **Girar** y **Cambiar el tamaño**, y presione **Agregar el detalle**.
+- **Una caja recta**: ajústela en la vista 3D con **Mover**, **Girar** y **Cambiar el tamaño**, y presione **Agregar el detalle**. Lo que había borrado dentro de la caja puede volver.
 
 ## Una foto, o unas cuantas { #photos }
 

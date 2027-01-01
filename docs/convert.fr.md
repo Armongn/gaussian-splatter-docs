@@ -119,7 +119,7 @@ alors dans ce qui reste. Il faut seulement lui dire où est la limite.
 
 - **La forme exacte** suit ce que vous avez effacé : rien ne repousse à ces endroits.
 - **Une boîte droite** se règle dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**. Appuyez sur **Ajouter le détail** quand elle est
-  en place.
+  en place. Ce que vous aviez effacé à l'intérieur de la boîte peut revenir.
 
 ## Une photo, ou quelques-unes { #photos }
 

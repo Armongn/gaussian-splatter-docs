@@ -28,7 +28,8 @@ Ne vous inquiétez pas si votre premier splat flotte dans une brume de points pe
 qu'elle a été filmée.
 
 !!! tip "Regardez avant d'appliquer"
-    Des trous dans le sol ou dans un mur veulent dire que vous en retirez trop. Baissez le curseur, jusqu'à 0 s'il le faut. ++ctrl+z++ remet
+    Un mur lisse ou une vitre peut partir avec **Très flous** et **Hors contexte**. Des trous dans le sol ou dans un mur veulent dire que vous
+    en retirez trop. Baissez le curseur, jusqu'à 0 s'il le faut. ++ctrl+z++ remet
     tout.
 
 Pour ne garder que le sujet, inutile de nettoyer tout ce qui l'entoure. Retirez ce qui est
