@@ -20,7 +20,7 @@ For most people, the **installer** is the simplest. If you would rather keep eve
 2. There is always a shortcut in the Start menu. If that is enough for you, untick **Add a shortcut to the desktop**.
 3. Press **Install**. It takes less than a minute, and you will not be asked for an administrator password.
 
-From then on, your settings, your videos and your splats are kept in an `splatVincent` folder, inside your user folder.
+From then on, your settings, your videos and your splats are kept in a `splatVincent` folder, inside your user folder.
 
 When a new version comes out, you do not have to remove the old one. To **update**, close splatVincent and open the new installer, which replaces
 the older version and keeps your files.
