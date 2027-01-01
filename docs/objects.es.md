@@ -42,7 +42,7 @@ Cuando hay un objeto abierto, la barra de abajo tiene otras herramientas. Cada u
 
 Un clic elige toda una superficie plana. También puede rodear caras con una herramienta de selección y presionar ++del++ para borrarlas.
 
-Hay cuatro herramientas más, para las [fachadas](facade.md):
+Con la próxima versión llegan cuatro herramientas más, para las [fachadas](facade.md):
 
 | Herramienta | Efecto |
 |---|---|
@@ -53,6 +53,4 @@ Hay cuatro herramientas más, para las [fachadas](facade.md):
 
 ## Guardarlo { #save-it }
 
-++ctrl+s++, o **Guardar**, escribe el objeto sobre su propio archivo: la versión anterior se reemplaza. ++ctrl+z++ sigue funcionando después.
-
-**Exportar…** lo escribe con un nombre nuevo y deja el archivo abierto como está.
+**Exportar…** escribe el objeto como se muestra, con un nombre nuevo. El archivo abierto nunca se reemplaza.

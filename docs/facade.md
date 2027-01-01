@@ -4,6 +4,9 @@ icon: material/office-building-outline
 
 # Façade
 
+!!! note "With the next version"
+    The tools described here are not in the version you can download yet. They come with the next one.
+
 ![An exported façade, with its texture](images/facade-angle.jpg)
 
 You have filmed a building, and you want to use it for video mapping, or work on it in a 3D program. A splat is not enough for that: you need a

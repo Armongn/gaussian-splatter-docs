@@ -44,9 +44,6 @@ there, even if you closed the application in between.
 You may find the splat good enough before the end. In that case, press **Stop here and keep it**: the conversion ends at once, with a short
 finishing step. It is not a final choice. Later, a right-click on this splat lets you **Go on** to medium or high quality from where it stopped.
 
-What is kept is the last save, and the application makes one regularly. Rest the mouse on the button: it tells you which step that is, and how soon
-the splat will be ready.
-
 ## While it computes { #while }
 
 Some people like to watch, others just want it done. You choose under the qualities, and you can change your mind whenever you like.
@@ -119,16 +116,6 @@ know where the limit is.
 - **The exact shape** follows what you deleted, and nothing grows back there.
 - **A straight box** is for you to set in the 3D view, with **Move**, **Rotate** and **Scale**. Press **Add the detail** when it is in place.
   What you had deleted inside the box may come back.
-
-## Convert again { #again }
-
-Did you start in low quality, tidy the scene, and now want medium quality? Your edits come along: what you deleted, your groups, where they are,
-their colours and the size of the scene are all there on the new splat.
-
-- **Replace** then moves the old splat to the recycle bin.
-- **Keep both** leaves it in the list, with a number.
-
-If the two splats do not line up, the old one always stays, with your edits, and the application tells you.
 
 ## One photo, or a few { #photos }
 

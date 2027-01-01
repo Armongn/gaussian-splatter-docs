@@ -4,6 +4,9 @@ icon: material/office-building-outline
 
 # Fachada
 
+!!! note "Con la próxima versión"
+    Las herramientas descritas aquí todavía no están en la versión que puede descargar. Llegan con la próxima.
+
 ![Una fachada exportada, con su textura](images/facade-angle.jpg)
 
 El splat de un edificio puede convertirse en un objeto 3D limpio, con muros planos, bordes nítidos y vidrios hundidos. Es la base que se necesita para

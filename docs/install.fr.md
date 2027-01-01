@@ -5,6 +5,9 @@ icon: material/tray-arrow-down
 
 # Installer
 
+!!! note "Encore easySplat dans le téléchargement"
+    splatVincent s'appelait easySplat. La version à télécharger porte encore ce nom ; la prochaine s'appellera splatVincent.
+
 Pour la plupart des gens, le plus simple est l'**installateur**. Si vous préférez tout garder dans un seul dossier, que vous mettez où vous
 voulez, prenez la **version portable** : c'est la même application.
 
@@ -16,28 +19,28 @@ voulez, prenez la **version portable** : c'est la même application.
 
 ## Avec l'installateur
 
-1. [Téléchargez](downloads/index.md) `splatVincent-setup.exe` et ouvrez-le.
+1. [Téléchargez](downloads/index.md) `easySplat-setup.exe` et ouvrez-le.
 2. Il y a toujours un raccourci dans le menu Démarrer. Si cela vous suffit, décochez **Ajouter un raccourci sur le Bureau**.
 3. Appuyez sur **Installer**. Cela prend moins d'une minute, et aucun mot de passe administrateur ne vous sera demandé.
 
-Vos réglages, vos vidéos et vos splats sont désormais gardés dans un dossier `splatVincent`, à l'intérieur de votre dossier personnel.
+Vos réglages, vos vidéos et vos splats sont désormais gardés dans un dossier `easySplat`, à l'intérieur de votre dossier personnel.
 
 Quand une nouvelle version sort, pas besoin d'enlever l'ancienne. Pour **mettre à jour**, fermez splatVincent et ouvrez le nouvel installateur, qui
 remplace l'ancienne version et garde vos fichiers.
 
-Pour **désinstaller**, ouvrez **Paramètres > Applications > Applications installées** dans Windows et choisissez **splatVincent**. Le dossier
-`splatVincent` reste sur le PC avec vos splats dedans : effacez-le vous-même si vous n'en voulez plus.
+Pour **désinstaller**, ouvrez **Paramètres > Applications > Applications installées** dans Windows et choisissez **easySplat**. Le dossier
+`easySplat` reste sur le PC avec vos splats dedans : effacez-le vous-même si vous n'en voulez plus.
 
 ## Avec la version portable
 
-1. [Téléchargez](downloads/index.md) `splatVincent-windows.zip`.
+1. [Téléchargez](downloads/index.md) `easySplat-windows.zip`.
 2. Faites un clic droit dessus et choisissez **Extraire tout**, sur un disque rapide si possible.
-3. Entrez dans le dossier `splatVincent` et ouvrez `splatVincent.exe`.
+3. Entrez dans le dossier `easySplat` et ouvrez `easySplat.exe`.
 
 Tout reste dans ce dossier, vos splats compris. Pour **mettre à jour**, il suffit donc de décompresser la nouvelle version ailleurs, puis d'y
 déplacer vos dossiers `A_CONVERTIR`, `SPLATS` et `EXPORTS`.
 
-Ces trois mêmes dossiers vous permettent de **passer à la version installée** plus tard : déplacez-les dans le dossier `splatVincent` de votre
+Ces trois mêmes dossiers vous permettent de **passer à la version installée** plus tard : déplacez-les dans le dossier `easySplat` de votre
 dossier personnel.
 
 ## La première fois

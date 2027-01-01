@@ -4,6 +4,9 @@ icon: material/office-building-outline
 
 # Façade
 
+!!! note "Avec la prochaine version"
+    Les outils décrits ici ne sont pas encore dans la version à télécharger. Ils arrivent avec la prochaine.
+
 ![Une façade exportée, avec sa texture](images/facade-angle.jpg)
 
 Vous avez filmé un bâtiment, et vous voulez vous en servir pour du vidéo mapping ou le reprendre dans un logiciel 3D. Un splat ne suffit pas

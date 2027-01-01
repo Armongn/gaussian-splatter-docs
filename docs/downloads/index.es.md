@@ -8,18 +8,21 @@ hide:
 
 # Descargas
 
+!!! note "La descarga todavía se llama easySplat"
+    splatVincent se llamaba antes easySplat. La versión que puede descargar conserva ese nombre; la próxima se llamará splatVincent.
+
 ## splatVincent para Windows { #splatvincent-for-windows }
 
 splatVincent convierte videos o fotos en splats, en su propia PC. Es gratuito, también para uso profesional: vea la [licencia](../licence.md).
 
 <div class="app-dl" markdown>
-[:fontawesome-brands-windows: Descargar el instalador <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/splatVincent-setup.exe){ .md-button .md-button--primary .app-dl-win }
-<p><code>splatVincent-setup.exe</code> <span class="app-dl-size"></span></p>
+[:fontawesome-brands-windows: Descargar el instalador <span class="app-dl-version"></span>](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-setup.exe){ .md-button .md-button--primary .app-dl-win }
+<p><code>easySplat-setup.exe</code> <span class="app-dl-size"></span></p>
 </div>
 
 <div class="app-dl" markdown>
-[:material-folder-zip-outline: Descargar la versión portátil](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/splatVincent-windows.zip){ .md-button .app-dl-win }
-<p><code>splatVincent-windows.zip</code> <span class="app-dl-size"></span></p>
+[:material-folder-zip-outline: Descargar la versión portátil](https://github.com/Armongn/gaussian-splatter-docs/releases/latest/download/easySplat-windows.zip){ .md-button .app-dl-win }
+<p><code>easySplat-windows.zip</code> <span class="app-dl-size"></span></p>
 </div>
 
 Su PC necesita Windows 11, 64 bits, y una tarjeta gráfica **NVIDIA**, de preferencia con 8 GB de memoria o más.
@@ -29,8 +32,8 @@ conserva sus archivos. **La versión portátil** es una carpeta que se descompri
 
 ## Abrirlo la primera vez { #open-it-the-first-time }
 
-1. Abra `splatVincent-setup.exe` y presione **Instalar**. Con la versión portátil, haga clic derecho en el `.zip`, elija **Extraer todo** y abra
-   `splatVincent.exe`.
+1. Abra `easySplat-setup.exe` y presione **Instalar**. Con la versión portátil, haga clic derecho en el `.zip`, elija **Extraer todo** y abra
+   `easySplat.exe`.
 2. Si Windows dice que protegió su PC, haga clic en **Más información** y luego en **Ejecutar de todas formas**. splatVincent todavía no está firmado, así
    que Windows no conoce a su editor.
 

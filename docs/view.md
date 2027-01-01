@@ -85,9 +85,6 @@ Press **Camera**, or 0 on the numeric keypad, and you see the scene as the camer
 On the timeline, the wheel zooms in where the pointer is, and a double-click shows the whole film again. To move by one picture, use **−1** and
 **+1**, or the ++left++ and ++right++ arrows.
 
-The **Film** slider lays the picture of the film over the splat, exactly where it was taken. At 0% you see the splat alone, at 100% the film
-alone. It is the quickest way to see what the splat is missing.
-
 When you come across [a part of the film](convert.md#part) that is not sharp enough, **Add detail from here** makes it sharper.
 
 ## Select and delete

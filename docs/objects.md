@@ -45,7 +45,7 @@ When an object is open, the bar at the bottom has other tools. Trying them is sa
 What the tools leave behind, you can erase by hand. Click to choose a whole flat surface, or draw around faces with a selection tool, then press
 ++del++.
 
-Four more tools are made for [façades](facade.md):
+Four more tools, for [façades](facade.md), come with the next version:
 
 | Tool | Does |
 |---|---|
@@ -56,7 +56,4 @@ Four more tools are made for [façades](facade.md):
 
 ## Save it
 
-Be careful with ++ctrl+s++ and **Save**: they write the object over its own file, and the previous version is replaced. ++ctrl+z++ still works
-afterwards.
-
-To keep that previous version, choose **Export…** instead. It writes the object under a new name, and leaves the open file as it is.
+**Export…** writes the object as you see it, under a new name. The open file is never replaced.

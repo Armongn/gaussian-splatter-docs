@@ -5,6 +5,9 @@ icon: material/tray-arrow-down
 
 # インストール
 
+!!! note "ダウンロード版の名前は、まだ easySplat です"
+    splatVincent は、以前は easySplat という名前でした。今ダウンロードできる版は、まだこの名前です。次の版から splatVincent になります。
+
 同じアプリを 2 つの方法で入手できます。ほとんどの方に向いている**インストーラー**と、好きな場所に置けるフォルダーの**ポータブル版**です。
 
 ## 必要なもの { #what-it-needs }
@@ -15,25 +18,25 @@ icon: material/tray-arrow-down
 
 ## インストーラーを使う { #with-the-installer }
 
-1. `splatVincent-setup.exe` を[ダウンロード](downloads/index.md)して開きます。
+1. `easySplat-setup.exe` を[ダウンロード](downloads/index.md)して開きます。
 2. デスクトップにショートカットが要らない場合は、**デスクトップにショートカットを追加**のチェックを外します。スタートメニューには必ず追加されます。
 3. **インストール**を押します。1 分もかからず、管理者のパスワードも要りません。
 
-設定、動画、splat は、ユーザーフォルダーの中の `splatVincent` フォルダーに入ります。
+設定、動画、splat は、ユーザーフォルダーの中の `easySplat` フォルダーに入ります。
 
 **更新**するには、splatVincent を閉じてから、新しいインストーラーを開きます。古い版と置き換わり、ファイルはそのまま残ります。
 
-**アンインストール**するには、Windows の**設定 > アプリ > インストールされているアプリ**で **splatVincent** を選びます。splat の入った `splatVincent` フォルダーはパソコンに残ります。不要なら、ご自分で削除してください。
+**アンインストール**するには、Windows の**設定 > アプリ > インストールされているアプリ**で **easySplat** を選びます。splat の入った `easySplat` フォルダーはパソコンに残ります。不要なら、ご自分で削除してください。
 
 ## ポータブル版を使う { #with-the-portable-version }
 
-1. `splatVincent-windows.zip` を[ダウンロード](downloads/index.md)します。
+1. `easySplat-windows.zip` を[ダウンロード](downloads/index.md)します。
 2. 右クリックして**すべて展開**を選びます。できれば速いドライブに展開してください。
-3. `splatVincent` フォルダーの中の `splatVincent.exe` を開きます。
+3. `easySplat` フォルダーの中の `easySplat.exe` を開きます。
 
 splat も含めて、すべてがこのフォルダーに残ります。**更新**するには、新しい版を別の場所に展開し、`A_CONVERTIR`、`SPLATS`、`EXPORTS` の各フォルダーをその中へ移します。
 
-**インストール版に切り替える**には、同じフォルダーを、ユーザーフォルダーの中の `splatVincent` フォルダーへ移します。
+**インストール版に切り替える**には、同じフォルダーを、ユーザーフォルダーの中の `easySplat` フォルダーへ移します。
 
 ## 初めて開くとき { #the-first-time }
 

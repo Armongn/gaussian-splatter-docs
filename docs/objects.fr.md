@@ -46,7 +46,7 @@ appuyiez sur **Appliquer**, et ++ctrl+z++ revient en arrière.
 Ce que les outils ont laissé, vous pouvez l'effacer à la main. Cliquez pour choisir une surface plate entière, ou entourez des facettes avec un
 outil de sélection, puis appuyez sur ++del++.
 
-Quatre autres outils servent aux [façades](facade.md) :
+Quatre autres outils, pour les [façades](facade.md), arrivent avec la prochaine version :
 
 | Outil | Effet |
 |---|---|
@@ -57,8 +57,4 @@ Quatre autres outils servent aux [façades](facade.md) :
 
 ## L'enregistrer
 
-Attention à ++ctrl+s++ et à **Enregistrer** : ils écrivent l'objet à la place de son fichier, et la version précédente est remplacée. ++ctrl+z++
-marche encore ensuite.
-
-Pour garder cette version précédente, choisissez plutôt **Exporter…**. L'objet est écrit sous un nouveau nom, et le fichier ouvert reste comme
-il est.
+**Exporter…** écrit l'objet tel que vous le voyez, sous un nouveau nom. Le fichier ouvert n'est jamais remplacé.

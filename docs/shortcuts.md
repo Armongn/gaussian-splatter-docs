@@ -97,7 +97,7 @@ change.
 | ++del++ or ++x++ | Delete the selection |
 | ++ctrl+z++ / ++ctrl+shift+z++ | Undo / redo |
 | ++ctrl+o++ | Open a splat |
-| ++ctrl+s++ | Save the project, or the 3D object shown |
+| ++ctrl+s++ | Save the project |
 | ++ctrl+shift+s++ | Save a copy of the project |
 | ++ctrl+shift+e++ | Export |
 | ++f8++ | Show the recycle bin |
