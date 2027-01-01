@@ -30,12 +30,12 @@
         
       
       
-      <link rel="icon" href="../../assets/easysplat-tab.png">
+      <link rel="icon" href="../../assets/splatvincent-tab.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Fachada - easySplat</title>
+        <title>Fachada - splatVincent</title>
       
     
     
@@ -98,9 +98,9 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Cabecera">
-    <a href="../" title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href="../" title="splatVincent" class="md-header__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../../assets/easysplat.png" alt="logo">
+  <img src="../../assets/splatvincent.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -111,7 +111,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            easySplat
+            splatVincent
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -364,12 +364,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../" title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href="../" title="splatVincent" class="md-nav__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../../assets/easysplat.png" alt="logo">
+  <img src="../../assets/splatvincent.png" alt="logo">
 
     </a>
-    easySplat
+    splatVincent
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -841,14 +841,6 @@
   </span>
   
   
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
-  
 
           <span class="md-nav__icon md-icon"></span>
         </label>
@@ -868,14 +860,6 @@
     
   </span>
   
-  
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
   
 
       </a>
@@ -1360,7 +1344,7 @@
   <span class="md-ellipsis">
     
   
-    easySplatCamera, en Android
+    splatVincent Camera, en Android
   
 
     
@@ -1508,11 +1492,11 @@
 
 
 <h1 id="fachada">Fachada<a class="headerlink" href="#fachada" title="Permanent link">&para;</a></h1>
-<div class="admonition dev">
-<p class="admonition-title">Versión DEV</p>
-<p>Por ahora, lo que describe esta página solo existe en la versión DEV de easySplat: no está en la descarga.</p>
+<div class="admonition note">
+<p class="admonition-title">Con la próxima versión</p>
+<p>Las herramientas descritas aquí todavía no están en la versión que puede descargar. Llegan con la próxima.</p>
 </div>
-<p><img alt="Una fachada exportada, con su textura" src="../../images/dev-facade-angle.jpg" /></p>
+<p><img alt="Una fachada exportada, con su textura" src="../../images/facade-angle.jpg" /></p>
 <p>El splat de un edificio puede convertirse en un objeto 3D limpio, con muros planos, bordes nítidos y vidrios hundidos. Es la base que se necesita para
 el video mapping, o para trabajar el edificio en un programa 3D.</p>
 <h2 id="what-it-changes">Lo que cambia<a class="headerlink" href="#what-it-changes" title="Permanent link">&para;</a></h2>
@@ -1520,8 +1504,8 @@ el video mapping, o para trabajar el edificio en un programa 3D.</p>
 es plano, y cada ventana o puerta es un rectángulo hundido. Ambos objetos quedan exactamente en el mismo lugar.</p>
 <p>Arrastre la línea para comparar:</p>
 <div class="compare" style="--at: 50%">
-  <img src="../../images/dev-facade-before.jpg" alt="Sin la casilla Fachada: un muro ondulado, ventanas con agujeros">
-  <img src="../../images/dev-facade-after.jpg" alt="Con la casilla Fachada: un muro plano y trece aberturas limpias, en el mismo lugar">
+  <img src="../../images/facade-before.jpg" alt="Sin la casilla Fachada: un muro ondulado, ventanas con agujeros">
+  <img src="../../images/facade-after.jpg" alt="Con la casilla Fachada: un muro plano y trece aberturas limpias, en el mismo lugar">
   <span class="compare-left">Sin</span>
   <span class="compare-right">Con</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Comparar sin y con la casilla Fachada" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1529,8 +1513,8 @@ es plano, y cada ventana o puerta es un rectángulo hundido. Ambos objetos queda
 
 <p>La malla sigue el muro: cuadrados regulares, y un borde recto alrededor de cada ventana.</p>
 <div class="compare" style="--at: 45%">
-  <img src="../../images/dev-facade-mesh-before.jpg" alt="La malla de cerca, sin la casilla Fachada: caras torcidas alrededor de las ventanas">
-  <img src="../../images/dev-facade-mesh.jpg" alt="La malla de cerca, con la casilla Fachada: una cuadrícula regular y bordes rectos">
+  <img src="../../images/facade-mesh-before.jpg" alt="La malla de cerca, sin la casilla Fachada: caras torcidas alrededor de las ventanas">
+  <img src="../../images/facade-mesh.jpg" alt="La malla de cerca, con la casilla Fachada: una cuadrícula regular y bordes rectos">
   <span class="compare-left">Sin</span>
   <span class="compare-right">Con</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Comparar la malla sin y con la casilla Fachada" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1591,9 +1575,9 @@ queda borroso. Conserve siempre en la imagen buena parte de lo que ya se veía: 
 </tbody>
 </table>
 <p>En la textura, toda la fachada es una sola imagen recta, con las ventanas, lo que facilita retocarla en un programa de imágenes.</p>
-<p><img alt="La fachada de frente, con su textura: muros, contraventanas y ventanas en una sola imagen" src="../../images/dev-facade-texture.jpg" /></p>
+<p><img alt="La fachada de frente, con su textura: muros, contraventanas y ventanas en una sola imagen" src="../../images/facade-texture.jpg" /></p>
 <h2 id="what-is-left-to-do-by-hand">Lo que queda por hacer a mano<a class="headerlink" href="#what-is-left-to-do-by-hand" title="Permanent link">&para;</a></h2>
-<p><img alt="La misma fachada sin su textura: los trozos sueltos se ven al pie del muro, a lo largo de la canaleta y en las buhardillas" src="../../images/dev-facade-side.jpg" /></p>
+<p><img alt="La misma fachada sin su textura: los trozos sueltos se ven al pie del muro, a lo largo de la canaleta y en las buhardillas" src="../../images/facade-side.jpg" /></p>
 <ul>
 <li><strong>Lo que sobresale del muro</strong>, como la canaleta, las plantas o una maceta, se convierte en trozos sueltos delante de él. Rodéelos con <a href="../objects/">una herramienta
   de selección</a> y presione <span class="keys"><kbd class="key-delete">Del</kbd></span>.</li>

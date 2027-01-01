@@ -30,12 +30,12 @@
         
       
       
-      <link rel="icon" href="../assets/easysplat-tab.png">
+      <link rel="icon" href="../assets/splatvincent-tab.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Façade - easySplat</title>
+        <title>Façade - splatVincent</title>
       
     
     
@@ -98,9 +98,9 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href=".." title="splatVincent" class="md-header__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../assets/easysplat.png" alt="logo">
+  <img src="../assets/splatvincent.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -111,7 +111,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            easySplat
+            splatVincent
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -364,12 +364,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href=".." title="splatVincent" class="md-nav__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../assets/easysplat.png" alt="logo">
+  <img src="../assets/splatvincent.png" alt="logo">
 
     </a>
-    easySplat
+    splatVincent
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -841,14 +841,6 @@
   </span>
   
   
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
-  
 
           <span class="md-nav__icon md-icon"></span>
         </label>
@@ -868,14 +860,6 @@
     
   </span>
   
-  
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
   
 
       </a>
@@ -1360,7 +1344,7 @@
   <span class="md-ellipsis">
     
   
-    easySplatCamera, on Android
+    splatVincent Camera, on Android
   
 
     
@@ -1508,11 +1492,11 @@
 
 
 <h1 id="facade">Façade<a class="headerlink" href="#facade" title="Permanent link">&para;</a></h1>
-<div class="admonition dev">
-<p class="admonition-title">DEV version</p>
-<p>What this page describes only exists in the DEV version of easySplat for now: it is not in the download.</p>
+<div class="admonition note">
+<p class="admonition-title">With the next version</p>
+<p>The tools described here are not in the version you can download yet. They come with the next one.</p>
 </div>
-<p><img alt="An exported façade, with its texture" src="../images/dev-facade-angle.jpg" /></p>
+<p><img alt="An exported façade, with its texture" src="../images/facade-angle.jpg" /></p>
 <p>You have filmed a building, and you want to use it for video mapping, or work on it in a 3D program. A splat is not enough for that: you need a
 clean 3D object, with flat walls, sharp edges and panes set back. This page explains how to get one.</p>
 <h2 id="what-it-changes">What it changes<a class="headerlink" href="#what-it-changes" title="Permanent link">&para;</a></h2>
@@ -1520,8 +1504,8 @@ clean 3D object, with flat walls, sharp edges and panes set back. This page expl
 wall is flat, and each window or door is a rectangle set back. Both objects stay in exactly the same place.</p>
 <p>Drag the line to compare:</p>
 <div class="compare" style="--at: 50%">
-  <img src="../images/dev-facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
-  <img src="../images/dev-facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
+  <img src="../images/facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
+  <img src="../images/facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
   <span class="compare-left">Without</span>
   <span class="compare-right">With</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1529,8 +1513,8 @@ wall is flat, and each window or door is a rectangle set back. Both objects stay
 
 <p>The mesh itself is tidier too. It follows the wall in regular squares, with a straight edge around each window.</p>
 <div class="compare" style="--at: 45%">
-  <img src="../images/dev-facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
-  <img src="../images/dev-facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
+  <img src="../images/facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
+  <img src="../images/facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
   <span class="compare-left">Without</span>
   <span class="compare-right">With</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Compare the mesh without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1593,9 +1577,9 @@ panes.</p>
 </tbody>
 </table>
 <p>The texture shows the whole façade as a single straight picture, windows included. That makes it easy to retouch in a picture editor.</p>
-<p><img alt="The façade from the front, with its texture: walls, shutters and windows in a single picture" src="../images/dev-facade-texture.jpg" /></p>
+<p><img alt="The façade from the front, with its texture: walls, shutters and windows in a single picture" src="../images/facade-texture.jpg" /></p>
 <h2 id="what-is-left-to-do-by-hand">What is left to do by hand<a class="headerlink" href="#what-is-left-to-do-by-hand" title="Permanent link">&para;</a></h2>
-<p><img alt="The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers" src="../images/dev-facade-side.jpg" /></p>
+<p><img alt="The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers" src="../images/facade-side.jpg" /></p>
 <p>Not everything is automatic. Here is what you may still have to deal with.</p>
 <ul>
 <li><strong>What stands out from the wall</strong>, such as the gutter, plants or a flower pot, becomes separate pieces in front of it. To remove them, draw

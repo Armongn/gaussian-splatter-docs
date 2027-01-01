@@ -30,12 +30,12 @@
         
       
       
-      <link rel="icon" href="../../assets/easysplat-tab.png">
+      <link rel="icon" href="../../assets/splatvincent-tab.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Façade - easySplat</title>
+        <title>Façade - splatVincent</title>
       
     
     
@@ -98,9 +98,9 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="En-tête">
-    <a href="../" title="easySplat" class="md-header__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href="../" title="splatVincent" class="md-header__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../../assets/easysplat.png" alt="logo">
+  <img src="../../assets/splatvincent.png" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -111,7 +111,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            easySplat
+            splatVincent
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -364,12 +364,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../" title="easySplat" class="md-nav__button md-logo" aria-label="easySplat" data-md-component="logo">
+    <a href="../" title="splatVincent" class="md-nav__button md-logo" aria-label="splatVincent" data-md-component="logo">
       
-  <img src="../../assets/easysplat.png" alt="logo">
+  <img src="../../assets/splatvincent.png" alt="logo">
 
     </a>
-    easySplat
+    splatVincent
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -841,14 +841,6 @@
   </span>
   
   
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
-  
 
           <span class="md-nav__icon md-icon"></span>
         </label>
@@ -868,14 +860,6 @@
     
   </span>
   
-  
-    
-  
-  
-    <span class="md-status md-status--dev" title="Only in the DEV version">
-    </span>
-  
-
   
 
       </a>
@@ -1360,7 +1344,7 @@
   <span class="md-ellipsis">
     
   
-    easySplatCamera, sur Android
+    splatVincent Camera, sur Android
   
 
     
@@ -1508,11 +1492,11 @@
 
 
 <h1 id="facade">Façade<a class="headerlink" href="#facade" title="Permanent link">&para;</a></h1>
-<div class="admonition dev">
-<p class="admonition-title">Version DEV</p>
-<p>Ce que décrit cette page n'existe pour le moment que dans la version DEV d'easySplat : ce n'est pas dans le téléchargement.</p>
+<div class="admonition note">
+<p class="admonition-title">Avec la prochaine version</p>
+<p>Les outils décrits ici ne sont pas encore dans la version à télécharger. Ils arrivent avec la prochaine.</p>
 </div>
-<p><img alt="Une façade exportée, avec sa texture" src="../../images/dev-facade-angle.jpg" /></p>
+<p><img alt="Une façade exportée, avec sa texture" src="../../images/facade-angle.jpg" /></p>
 <p>Vous avez filmé un bâtiment, et vous voulez vous en servir pour du vidéo mapping ou le reprendre dans un logiciel 3D. Un splat ne suffit pas
 pour cela : il vous faut un objet 3D propre, avec des murs plats, des arêtes nettes et les vitres en retrait. Cette page explique comment
 l'obtenir.</p>
@@ -1521,8 +1505,8 @@ l'obtenir.</p>
 le mur est plat, et chaque fenêtre ou porte est un rectangle en retrait. Les deux objets restent exactement au même endroit.</p>
 <p>Faites glisser la limite pour comparer :</p>
 <div class="compare" style="--at: 50%">
-  <img src="../../images/dev-facade-before.jpg" alt="Sans la case Façade : un mur qui ondule, des fenêtres trouées">
-  <img src="../../images/dev-facade-after.jpg" alt="Avec la case Façade : un mur plat et treize ouvertures nettes, au même endroit">
+  <img src="../../images/facade-before.jpg" alt="Sans la case Façade : un mur qui ondule, des fenêtres trouées">
+  <img src="../../images/facade-after.jpg" alt="Avec la case Façade : un mur plat et treize ouvertures nettes, au même endroit">
   <span class="compare-left">Sans</span>
   <span class="compare-right">Avec</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Comparer sans et avec la case Façade" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1530,8 +1514,8 @@ le mur est plat, et chaque fenêtre ou porte est un rectangle en retrait. Les de
 
 <p>Le maillage lui-même est plus soigné. Il suit le mur en carrés réguliers, avec une arête droite autour de chaque fenêtre.</p>
 <div class="compare" style="--at: 45%">
-  <img src="../../images/dev-facade-mesh-before.jpg" alt="Le maillage de près, sans la case Façade : des facettes tordues autour des fenêtres">
-  <img src="../../images/dev-facade-mesh.jpg" alt="Le maillage de près, avec la case Façade : une grille régulière et des bords droits">
+  <img src="../../images/facade-mesh-before.jpg" alt="Le maillage de près, sans la case Façade : des facettes tordues autour des fenêtres">
+  <img src="../../images/facade-mesh.jpg" alt="Le maillage de près, avec la case Façade : une grille régulière et des bords droits">
   <span class="compare-left">Sans</span>
   <span class="compare-right">Avec</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Comparer le maillage sans et avec la case Façade" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -1594,9 +1578,9 @@ les vitres.</p>
 </tbody>
 </table>
 <p>La texture montre toute la façade en une seule image droite, fenêtres comprises. Il est donc facile de la retoucher dans un logiciel d'image.</p>
-<p><img alt="La façade de face, avec sa texture : murs, volets et fenêtres dans une seule image" src="../../images/dev-facade-texture.jpg" /></p>
+<p><img alt="La façade de face, avec sa texture : murs, volets et fenêtres dans une seule image" src="../../images/facade-texture.jpg" /></p>
 <h2 id="ce-qui-reste-a-la-main">Ce qui reste à la main<a class="headerlink" href="#ce-qui-reste-a-la-main" title="Permanent link">&para;</a></h2>
-<p><img alt="La même façade sans sa texture : les morceaux à part se voient au pied du mur, à la gouttière et aux lucarnes" src="../../images/dev-facade-side.jpg" /></p>
+<p><img alt="La même façade sans sa texture : les morceaux à part se voient au pied du mur, à la gouttière et aux lucarnes" src="../../images/facade-side.jpg" /></p>
 <p>Tout n'est pas automatique. Voici ce qu'il vous restera peut-être à reprendre.</p>
 <ul>
 <li><strong>Ce qui dépasse du mur</strong>, comme la gouttière, les plantes ou un pot de fleurs, forme des morceaux à part, posés devant. Pour les retirer,
