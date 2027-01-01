@@ -46,9 +46,6 @@ Il arrive que le splat vous plaise avant la fin. Dans ce cas, appuyez sur **Arr�
 avec une courte finition. Ce choix n'est pas définitif. Plus tard, un clic droit sur ce splat permet de **Continuer** jusqu'à la qualité moyenne
 ou haute, à partir de là où il s'est arrêté.
 
-Ce qui est gardé, c'est la dernière sauvegarde, et l'application en fait régulièrement. Laissez la souris sur le bouton : il vous dit de
-quelle étape il s'agit, et dans combien de temps le splat sera prêt.
-
 ## Pendant le calcul { #pendant }
 
 Certains aiment regarder, d'autres veulent seulement que ce soit fait. Vous choisissez sous les qualités, et vous pouvez changer d'avis quand
@@ -123,16 +120,6 @@ alors dans ce qui reste. Il faut seulement lui dire où est la limite.
 - **La forme exacte** suit ce que vous avez effacé : rien ne repousse à ces endroits.
 - **Une boîte droite** se règle dans la vue 3D, avec **Déplacer**, **Tourner** et **Agrandir**. Appuyez sur **Ajouter le détail** quand elle est
   en place.
-
-## Convertir à nouveau { #a-nouveau }
-
-Vous avez commencé en basse qualité, rangé la scène, et vous voulez maintenant la qualité moyenne ? Vos modifications vous suivent : ce que vous
-avez effacé, vos groupes, leur place, leurs couleurs et la taille de la scène se retrouvent sur le nouveau splat.
-
-- **Remplacer** met ensuite l'ancien splat à la corbeille.
-- **Garder les deux** le laisse dans la liste, avec un numéro.
-
-Si les deux splats ne se superposent pas, l'ancien reste toujours, avec vos modifications, et l'application vous le dit.
 
 ## Une photo, ou quelques-unes { #photos }
 

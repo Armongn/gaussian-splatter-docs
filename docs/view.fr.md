@@ -85,9 +85,6 @@ Appuyez sur **Caméra**, ou sur le 0 du pavé numérique, et vous voyez la scèn
 Sur la ligne de temps, la molette agrandit là où est la souris, et un double-clic montre de nouveau tout le film. Pour avancer ou reculer d'une
 image, servez-vous de **−1** et **+1**, ou des flèches ++left++ et ++right++.
 
-Le curseur **Film** pose l'image du film par-dessus le splat, exactement là où elle a été prise. À 0 %, vous voyez le splat seul ; à 100 %, le
-film seul. C'est le moyen le plus rapide de voir ce qui manque au splat.
-
 Quand vous tombez sur [un passage du film](convert.md#passage) qui manque de netteté, **Ajouter du détail d'ici** le rend plus net.
 
 ## Sélectionner et effacer

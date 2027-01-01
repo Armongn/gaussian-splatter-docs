@@ -78,9 +78,6 @@ cuadrícula. Todas las herramientas funcionan en la vista que está bajo el punt
 En la línea de tiempo, la rueda amplía donde está el puntero, y un doble clic muestra otra vez todo el video. **−1** y **+1**, o las flechas
 ++left++ y ++right++, avanzan o retroceden una imagen.
 
-El control **Video** pone la imagen del video encima del splat, justo donde se grabó: con 0 % se ve solo el splat, y con 100 %, solo el video.
-Así se ve enseguida lo que le falta al splat.
-
 **Agregar detalle desde aquí** vuelve más nítida [una parte del video](convert.md#part).
 
 ## Seleccionar y borrar { #select-and-delete }

@@ -43,9 +43,6 @@ tanto.
 Si el splat ya es suficientemente bueno, **Terminar aquí y conservarlo** acaba la conversión en ese momento, con un breve acabado. Más tarde, un
 clic derecho en ese splat le permite **continuar** en calidad media o alta desde donde se detuvo.
 
-Se conserva lo último que la aplicación guardó; lo hace con regularidad. Deje el puntero sobre el botón: indica de qué paso se trata y cuánto
-falta para que el splat esté listo.
-
 ## Mientras calcula { #while }
 
 Se puede trabajar de dos maneras. Se elige una debajo de las calidades, y puede cambiarla cuando quiera.
@@ -114,16 +111,6 @@ fondo no regresa. Hay dos maneras de fijar el límite:
 
 - **La forma exacta**: nada vuelve a crecer donde usted borró.
 - **Una caja recta**: ajústela en la vista 3D con **Mover**, **Girar** y **Cambiar el tamaño**, y presione **Agregar el detalle**.
-
-## Convertir otra vez { #again }
-
-Si vuelve a convertir una escena en mejor calidad, sus modificaciones pasan al nuevo splat: lo que eliminó, sus grupos, su posición, sus colores y
-el tamaño de la escena.
-
-- **Reemplazar** envía después el splat anterior a la papelera.
-- **Conservar los dos** lo deja en la lista, con un número.
-
-Si los dos splats no coinciden, el anterior se conserva siempre, con sus modificaciones, y la aplicación se lo indica.
 
 ## Una foto, o unas cuantas { #photos }
 
