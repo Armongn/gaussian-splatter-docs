@@ -97,7 +97,7 @@ l'application vous laisse changer.
 | ++del++ ou ++x++ | Effacer la sélection |
 | ++ctrl+z++ / ++ctrl+shift+z++ | Annuler / rétablir |
 | ++ctrl+o++ | Ouvrir un splat |
-| ++ctrl+s++ | Enregistrer le projet, ou l'objet 3D montré |
+| ++ctrl+s++ | Enregistrer le projet |
 | ++ctrl+shift+s++ | Enregistrer une copie du projet |
 | ++ctrl+shift+e++ | Exporter |
 | ++f8++ | Afficher la corbeille |
