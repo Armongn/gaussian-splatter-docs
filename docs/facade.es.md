@@ -1,11 +1,10 @@
 ---
 icon: material/office-building-outline
-dev: true
 ---
 
 # Fachada
 
-![Una fachada exportada, con su textura](images/dev-facade-angle.jpg)
+![Una fachada exportada, con su textura](images/facade-angle.jpg)
 
 El splat de un edificio puede convertirse en un objeto 3D limpio, con muros planos, bordes nítidos y vidrios hundidos. Es la base que se necesita para
 el video mapping, o para trabajar el edificio en un programa 3D.
@@ -18,8 +17,8 @@ es plano, y cada ventana o puerta es un rectángulo hundido. Ambos objetos queda
 Arrastre la línea para comparar:
 
 <div class="compare" style="--at: 50%">
-  <img src="../../images/dev-facade-before.jpg" alt="Sin la casilla Fachada: un muro ondulado, ventanas con agujeros">
-  <img src="../../images/dev-facade-after.jpg" alt="Con la casilla Fachada: un muro plano y trece aberturas limpias, en el mismo lugar">
+  <img src="../../images/facade-before.jpg" alt="Sin la casilla Fachada: un muro ondulado, ventanas con agujeros">
+  <img src="../../images/facade-after.jpg" alt="Con la casilla Fachada: un muro plano y trece aberturas limpias, en el mismo lugar">
   <span class="compare-left">Sin</span>
   <span class="compare-right">Con</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Comparar sin y con la casilla Fachada" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -28,8 +27,8 @@ Arrastre la línea para comparar:
 La malla sigue el muro: cuadrados regulares, y un borde recto alrededor de cada ventana.
 
 <div class="compare" style="--at: 45%">
-  <img src="../../images/dev-facade-mesh-before.jpg" alt="La malla de cerca, sin la casilla Fachada: caras torcidas alrededor de las ventanas">
-  <img src="../../images/dev-facade-mesh.jpg" alt="La malla de cerca, con la casilla Fachada: una cuadrícula regular y bordes rectos">
+  <img src="../../images/facade-mesh-before.jpg" alt="La malla de cerca, sin la casilla Fachada: caras torcidas alrededor de las ventanas">
+  <img src="../../images/facade-mesh.jpg" alt="La malla de cerca, con la casilla Fachada: una cuadrícula regular y bordes rectos">
   <span class="compare-left">Sin</span>
   <span class="compare-right">Con</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Comparar la malla sin y con la casilla Fachada" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -73,11 +72,11 @@ Lo demás es igual que para cualquier splat: vea [Filmar bien](film.md).
 
 En la textura, toda la fachada es una sola imagen recta, con las ventanas, lo que facilita retocarla en un programa de imágenes.
 
-![La fachada de frente, con su textura: muros, contraventanas y ventanas en una sola imagen](images/dev-facade-texture.jpg)
+![La fachada de frente, con su textura: muros, contraventanas y ventanas en una sola imagen](images/facade-texture.jpg)
 
 ## Lo que queda por hacer a mano { #what-is-left-to-do-by-hand }
 
-![La misma fachada sin su textura: los trozos sueltos se ven al pie del muro, a lo largo de la canaleta y en las buhardillas](images/dev-facade-side.jpg)
+![La misma fachada sin su textura: los trozos sueltos se ven al pie del muro, a lo largo de la canaleta y en las buhardillas](images/facade-side.jpg)
 
 - **Lo que sobresale del muro**, como la canaleta, las plantas o una maceta, se convierte en trozos sueltos delante de él. Rodéelos con [una herramienta
   de selección](objects.md) y presione ++del++.

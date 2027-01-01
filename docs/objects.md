@@ -45,8 +45,7 @@ When an object is open, the bar at the bottom has other tools. Trying them is sa
 What the tools leave behind, you can erase by hand. Click to choose a whole flat surface, or draw around faces with a selection tool, then press
 ++del++.
 
-<!-- dev -->
-The DEV version has four more tools, for [façades](facade.md):
+Four more tools are made for [façades](facade.md):
 
 | Tool | Does |
 |---|---|
@@ -54,7 +53,6 @@ The DEV version has four more tools, for [façades](facade.md):
 | **Flatten here** | Does the same, but only to the wall you click |
 | **Sharp edges** | Makes a straight edge between two planes |
 | **Align the windows** | Makes the openings rectangular and puts them at the same level |
-<!-- /dev -->
 
 ## Save it
 

@@ -25,7 +25,7 @@ Everything the page needs is in that folder: the 3D view, the splat and `example
 site.
 
 When you change the scene and export it again, choose the same folder. Only the files of the export are replaced, and the ones you added
-there stay. easySplat will not write, however, into a folder that already holds files and that it did not make itself.
+there stay. splatVincent will not write, however, into a folder that already holds files and that it did not make itself.
 
 !!! note "On your disk, the page stays empty"
     That is normal: a browser only loads this folder from a website. To try the scene without a site, use the other format, just below.

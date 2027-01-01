@@ -1,11 +1,10 @@
 ---
 icon: material/office-building-outline
-dev: true
 ---
 
 # Façade
 
-![Une façade exportée, avec sa texture](images/dev-facade-angle.jpg)
+![Une façade exportée, avec sa texture](images/facade-angle.jpg)
 
 Vous avez filmé un bâtiment, et vous voulez vous en servir pour du vidéo mapping ou le reprendre dans un logiciel 3D. Un splat ne suffit pas
 pour cela : il vous faut un objet 3D propre, avec des murs plats, des arêtes nettes et les vitres en retrait. Cette page explique comment
@@ -19,8 +18,8 @@ le mur est plat, et chaque fenêtre ou porte est un rectangle en retrait. Les de
 Faites glisser la limite pour comparer :
 
 <div class="compare" style="--at: 50%">
-  <img src="../../images/dev-facade-before.jpg" alt="Sans la case Façade : un mur qui ondule, des fenêtres trouées">
-  <img src="../../images/dev-facade-after.jpg" alt="Avec la case Façade : un mur plat et treize ouvertures nettes, au même endroit">
+  <img src="../../images/facade-before.jpg" alt="Sans la case Façade : un mur qui ondule, des fenêtres trouées">
+  <img src="../../images/facade-after.jpg" alt="Avec la case Façade : un mur plat et treize ouvertures nettes, au même endroit">
   <span class="compare-left">Sans</span>
   <span class="compare-right">Avec</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Comparer sans et avec la case Façade" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -29,8 +28,8 @@ Faites glisser la limite pour comparer :
 Le maillage lui-même est plus soigné. Il suit le mur en carrés réguliers, avec une arête droite autour de chaque fenêtre.
 
 <div class="compare" style="--at: 45%">
-  <img src="../../images/dev-facade-mesh-before.jpg" alt="Le maillage de près, sans la case Façade : des facettes tordues autour des fenêtres">
-  <img src="../../images/dev-facade-mesh.jpg" alt="Le maillage de près, avec la case Façade : une grille régulière et des bords droits">
+  <img src="../../images/facade-mesh-before.jpg" alt="Le maillage de près, sans la case Façade : des facettes tordues autour des fenêtres">
+  <img src="../../images/facade-mesh.jpg" alt="Le maillage de près, avec la case Façade : une grille régulière et des bords droits">
   <span class="compare-left">Sans</span>
   <span class="compare-right">Avec</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Comparer le maillage sans et avec la case Façade" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -76,11 +75,11 @@ Pour le reste, une façade se filme comme n'importe quel sujet, et [Bien filmer]
 
 La texture montre toute la façade en une seule image droite, fenêtres comprises. Il est donc facile de la retoucher dans un logiciel d'image.
 
-![La façade de face, avec sa texture : murs, volets et fenêtres dans une seule image](images/dev-facade-texture.jpg)
+![La façade de face, avec sa texture : murs, volets et fenêtres dans une seule image](images/facade-texture.jpg)
 
 ## Ce qui reste à la main
 
-![La même façade sans sa texture : les morceaux à part se voient au pied du mur, à la gouttière et aux lucarnes](images/dev-facade-side.jpg)
+![La même façade sans sa texture : les morceaux à part se voient au pied du mur, à la gouttière et aux lucarnes](images/facade-side.jpg)
 
 Tout n'est pas automatique. Voici ce qu'il vous restera peut-être à reprendre.
 

@@ -3,11 +3,11 @@ icon: material/home-outline
 ---
 
 
-# easySplat
+# splatVincent
 
 ![スマートフォンで撮影し、splat として表示した家と庭](images/view.png){ .pc-shot }
 
-easySplat は、動画や写真フォルダーを **gaussian splat** に変換します。中を自由に動き回れる 3D シーンです。できあがったシーンは、掃除し、実際の大きさに合わせ、書き出すことができます。
+splatVincent は、動画や写真フォルダーを **gaussian splat** に変換します。中を自由に動き回れる 3D シーンです。できあがったシーンは、掃除し、実際の大きさに合わせ、書き出すことができます。
 
 計算はすべてお使いの Windows パソコンで行います。インターネットには何も送りません。
 

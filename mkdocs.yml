@@ -1,4 +1,4 @@
-site_name: easySplat
+site_name: splatVincent
 site_url: https://armongn.github.io/gaussian-splatter-docs/
 site_description: How to turn a video or photos into a gaussian splat, clean it, set its size and export it.
 copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Freelance video mapping: France, Europe, worldwide · <a href="/gaussian-splatter-docs/licence/">Licence</a>'
@@ -7,8 +7,8 @@ theme:
   name: material
   # The author's logo at the right of the header, the tabs' icons, the languages: the same frame as easyOSC's documentation.
   custom_dir: overrides
-  logo: assets/easysplat.png
-  favicon: assets/easysplat-tab.png
+  logo: assets/splatvincent.png
+  favicon: assets/splatvincent-tab.png
   font: false
   palette:
     - media: "(prefers-color-scheme: dark)"
@@ -66,7 +66,7 @@ plugins:
         - locale: fr
           name: Français
           build: true
-          site_name: easySplat
+          site_name: splatVincent
           site_description: Transformer une vidéo ou des photos en gaussian splat, le nettoyer, régler sa taille et l'exporter.
           copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Vidéo mapping en freelance : France, Europe, monde entier · <a href="/gaussian-splatter-docs/fr/licence/">Licence</a>'
           nav_translations:
@@ -95,7 +95,7 @@ plugins:
         - locale: es
           name: Español (México)
           build: true
-          site_name: easySplat
+          site_name: splatVincent
           site_description: Cómo convertir un video o unas fotos en un gaussian splat, limpiarlo, darle su tamaño y exportarlo.
           copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · Video mapping como freelance: Francia, Europa, todo el mundo · <a href="/gaussian-splatter-docs/es/licence/">Licencia</a>'
           nav_translations:
@@ -125,7 +125,7 @@ plugins:
         - locale: ja
           name: 日本語
           build: true
-          site_name: easySplat
+          site_name: splatVincent
           site_description: 動画や写真を gaussian splat に変換し、掃除し、大きさを合わせて書き出す方法。
           copyright: '© 2026 Vincent Le Moigne · <a href="https://www.vincentlemoigne.com">www.vincentlemoigne.com</a> · フリーランスのプロジェクションマッピング：フランス、ヨーロッパ、世界各地 · <a href="/gaussian-splatter-docs/ja/licence/">ライセンス</a>'
           nav_translations:

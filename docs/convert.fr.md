@@ -6,7 +6,7 @@ icon: material/cube-scan
 
 ![L'onglet Sources](images/convert.png){ .pc-shot }
 
-Donnez une vidéo à easySplat, et vous obtenez un splat. Un dossier de photos marche aussi, et même une seule photo. Tout commence dans l'onglet
+Donnez une vidéo à splatVincent, et vous obtenez un splat. Un dossier de photos marche aussi, et même une seule photo. Tout commence dans l'onglet
 **Sources**.
 
 1. Déposez vos vidéos, vos photos ou un dossier entier dans le cadre de gauche.
@@ -80,7 +80,7 @@ Un bon splat peut encore manquer un peu de finesse. Inutile de le convertir à n
 1. Faites un clic droit dessus dans la liste.
 2. Choisissez **Ajouter du détail à tout le splat**, puis la qualité.
 
-Le calcul reprend à partir de ce splat, avec des images plus grandes. easySplat sait déjà où était la caméra, et n'a donc pas à le chercher de
+Le calcul reprend à partir de ce splat, avec des images plus grandes. splatVincent sait déjà où était la caméra, et n'a donc pas à le chercher de
 nouveau. Vous obtenez un nouveau splat, et le premier reste dans la liste.
 
 Si le menu dit **(depuis le début)**, c'est que ce splat n'a pas gardé ses prises de vue : toute la conversion est alors à refaire.
@@ -97,7 +97,7 @@ Parfois, un seul élément compte vraiment, comme une porte. Refaites celui-là 
    groupe, faites un clic droit dessus et choisissez **Ajouter du détail à ce groupe seulement…**.
 3. La fenêtre donne le nom du groupe et le temps qu'il faudra, souvent moins de cinq minutes. Confirmez.
 
-easySplat cherche les images qui montrent cet élément de près, et retourne en prendre d'autres dans la vidéo s'il n'y en a pas assez. La version
+splatVincent cherche les images qui montrent cet élément de près, et retourne en prendre d'autres dans la vidéo s'il n'y en a pas assez. La version
 plus fine prend ensuite la place de l'ancienne. Si vous préfériez l'ancienne, ++ctrl+z++ la ramène.
 
 ### Sur un passage du film { #passage }
@@ -142,17 +142,17 @@ photos prises à un pas l'une de l'autre en montrent davantage. Le calcul prend 
 Pour une photo oubliée, ou une photo de trop, un clic droit sur la suite de photos permet d'en **ajouter**, même depuis un autre dossier, et
 d'en **retirer**. Les fichiers restent où ils sont. Convertissez ensuite ces photos à nouveau.
 
-Une photo vide ou abîmée n'arrête pas les autres : easySplat la laisse de côté, vous montre son nom et convertit le reste.
+Une photo vide ou abîmée n'arrête pas les autres : splatVincent la laisse de côté, vous montre son nom et convertit le reste.
 
 Des photos prises çà et là, à des jours différents ou avec plusieurs téléphones, ne se raccordent pas toujours du premier coup. Jusqu'à 100
-photos, easySplat les compare alors de plus près : comptez environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent toujours pas
+photos, splatVincent les compare alors de plus près : comptez environ 5 minutes de plus pour 40 photos. Celles qui ne se raccordent toujours pas
 sont laissées de côté, et vous voyez leurs noms.
 
 Pour faire le tour d'un sujet, mieux vaut un film.
 
 ## Le ciel { #ciel }
 
-Quand vous filmez dehors, easySplat pose le ciel très loin derrière la scène. Sans cela, il flotterait en brume autour du sujet. Si vous ne le
+Quand vous filmez dehors, splatVincent pose le ciel très loin derrière la scène. Sans cela, il flotterait en brume autour du sujet. Si vous ne le
 voulez pas, décochez **Réglages avancés > Poser le ciel très loin derrière la scène**.
 
 ## Retirer de la liste { #retirer }
@@ -164,4 +164,4 @@ sont toujours là, et **Fichier > Remettre dans la liste** le ramène.
 
 - Vidéos : `.mp4`, `.mov`, `.m4v`, `.mkv`, `.avi`, `.webm`, `.mts`, `.m2ts`, `.insv`, `.wmv`, `.3gp`.
 - Photos : `.jpg`, `.png`, `.heic`, `.webp`, `.tif`, `.bmp`, `.avif`.
-- Les paquets `.zip` de [easySplatCamera](phone.md).
+- Les paquets `.zip` de [splatVincent Camera](phone.md).

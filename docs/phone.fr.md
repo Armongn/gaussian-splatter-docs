@@ -2,10 +2,10 @@
 icon: material/cellphone
 ---
 
-# easySplatCamera, sur Android
+# splatVincent Camera, sur Android
 
-Vous pouvez faire un splat avec n'importe quel téléphone. Ce qu'easySplatCamera apporte en plus, ce sont les capteurs du téléphone : elle les
-enregistre pendant qu'elle filme ou prend des photos, et sur le PC, easySplat s'en sert pour mieux raccorder les images, donner à la scène sa
+Vous pouvez faire un splat avec n'importe quel téléphone. Ce que splatVincent Camera apporte en plus, ce sont les capteurs du téléphone : elle les
+enregistre pendant qu'elle filme ou prend des photos, et sur le PC, splatVincent s'en sert pour mieux raccorder les images, donner à la scène sa
 vraie taille et la redresser.
 
 !!! note "Bientôt sur Google Play"

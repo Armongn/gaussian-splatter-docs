@@ -42,8 +42,7 @@ Cuando hay un objeto abierto, la barra de abajo tiene otras herramientas. Cada u
 
 Un clic elige toda una superficie plana. También puede rodear caras con una herramienta de selección y presionar ++del++ para borrarlas.
 
-<!-- dev -->
-La versión DEV tiene cuatro herramientas más, para las [fachadas](facade.md):
+Hay cuatro herramientas más, para las [fachadas](facade.md):
 
 | Herramienta | Efecto |
 |---|---|
@@ -51,7 +50,6 @@ La versión DEV tiene cuatro herramientas más, para las [fachadas](facade.md):
 | **Aplanar aquí** | Hace lo mismo, pero solo en el muro donde usted hace clic |
 | **Aristas nítidas** | Hace una arista recta entre dos planos |
 | **Alinear las ventanas** | Vuelve rectangulares las aberturas y las pone a la misma altura |
-<!-- /dev -->
 
 ## Guardarlo { #save-it }
 

@@ -11,5 +11,5 @@ Tres etapas lo llevan de cero a su primer splat.
 2. [Filmar bien](../film.md): casi toda la calidad se decide aquí.
 3. [Su primer splat](../tutorials/first-splat.md): haga cada etapa una vez, en calidad baja.
 
-Sirve cualquier teléfono o cámara. En Android, [easySplatCamera](../phone.md) también registra los sensores del teléfono, que dan a la
+Sirve cualquier teléfono o cámara. En Android, [splatVincent Camera](../phone.md) también registra los sensores del teléfono, que dan a la
 escena su tamaño real.

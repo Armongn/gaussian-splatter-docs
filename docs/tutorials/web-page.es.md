@@ -21,7 +21,7 @@ Primero [limpie](../clean.md) la escena y después use **Aligerar**, porque sus 
 ```
 
 La carpeta lo contiene todo: la vista 3D, el splat y una página de ejemplo que lo muestra. Nada se carga desde otro sitio. Para exportar otra vez la misma
-escena, elija la misma carpeta: solo se reemplazan los archivos de la exportación, y los que usted agregó se quedan. En cambio, easySplat no escribe en una carpeta con archivos que no haya creado él mismo.
+escena, elija la misma carpeta: solo se reemplazan los archivos de la exportación, y los que usted agregó se quedan. En cambio, splatVincent no escribe en una carpeta con archivos que no haya creado él mismo.
 
 !!! note "En su disco, la página queda vacía"
     Un navegador solo carga esta carpeta desde un sitio web. Para probarla sin un sitio, use el otro formato, que se describe abajo.

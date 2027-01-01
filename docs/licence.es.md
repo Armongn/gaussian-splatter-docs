@@ -6,7 +6,7 @@ icon: material/scale-balance
 
 © 2026 Vincent Le Moigne.
 
-easySplat es gratuito. Usted obtiene el derecho de usarlo: el programa mismo sigue siendo propiedad de Vincent Le Moigne.
+splatVincent es gratuito. Usted obtiene el derecho de usarlo: el programa mismo sigue siendo propiedad de Vincent Le Moigne.
 
 Puede instalarlo y usarlo en sus computadoras, también con fines profesionales. Los splats que haga con él son suyos. No puede copiarlo, revenderlo,
 distribuirlo, modificarlo ni descompilarlo, salvo donde la ley lo permita. Se entrega «tal cual», sin garantía.
@@ -15,7 +15,7 @@ Todos los derechos reservados. Estos límites no se aplican a los programas libr
 
 ## Programas libres utilizados { #free-software-used }
 
-easySplat se apoya en el trabajo de otras personas. Cada parte es un programa o una biblioteca aparte y conserva su propia licencia. Los textos completos
+splatVincent se apoya en el trabajo de otras personas. Cada parte es un programa o una biblioteca aparte y conserva su propia licencia. Los textos completos
 están en la carpeta de la aplicación.
 
 | Programa | Uso | Licencia |

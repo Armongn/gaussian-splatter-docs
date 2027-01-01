@@ -1,4 +1,4 @@
-"""The flag "dev": what only exists in the DEV version of easySplat, taken out of the whole site with one switch.
+"""The flag "dev": what only exists in the DEV version of splatVincent, taken out of the whole site with one switch.
 
     mkdocs.yml      extra: {dev: true}     flagged things are shown, with a DEV label
                     extra: {dev: false}    they are gone: pages, passages, menu, search, pictures
@@ -16,10 +16,10 @@ from pathlib import Path
 
 PASSAGE = re.compile(r"^<!-- dev -->[ \t]*\n(.*?)^<!-- /dev -->[ \t]*\n?", re.M | re.S)
 TAG = '<span class="dev-tag">DEV</span>'
-NOTE = {"en": '!!! dev "DEV version"\n    What this page describes only exists in the DEV version of easySplat for now: it is not in the download.\n\n',
-        "fr": '!!! dev "Version DEV"\n    Ce que décrit cette page n\'existe pour le moment que dans la version DEV d\'easySplat : ce n\'est pas dans le téléchargement.\n\n',
-        "es": '!!! dev "Versión DEV"\n    Por ahora, lo que describe esta página solo existe en la versión DEV de easySplat: no está en la descarga.\n\n',
-        "ja": '!!! dev "DEV 版"\n    このページの内容は、今のところ easySplat の DEV 版だけのものです。ダウンロード版には入っていません。\n\n'}
+NOTE = {"en": '!!! dev "DEV version"\n    What this page describes only exists in the DEV version of splatVincent for now: it is not in the download.\n\n',
+        "fr": '!!! dev "Version DEV"\n    Ce que décrit cette page n\'existe pour le moment que dans la version DEV de splatVincent : ce n\'est pas dans le téléchargement.\n\n',
+        "es": '!!! dev "Versión DEV"\n    Por ahora, lo que describe esta página solo existe en la versión DEV de splatVincent: no está en la descarga.\n\n',
+        "ja": '!!! dev "DEV 版"\n    このページの内容は、今のところ splatVincent の DEV 版だけのものです。ダウンロード版には入っていません。\n\n'}
 
 
 def flagged(text):

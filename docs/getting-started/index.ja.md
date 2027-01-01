@@ -11,4 +11,4 @@ icon: material/rocket-launch-outline
 2. [上手に撮影する](../film.md)：品質のほとんどはここで決まります。
 3. [最初の splat](../tutorials/first-splat.md)：低画質で、すべての段階を一度試します。
 
-スマートフォンでもカメラでも撮影できます。Android では、[easySplatCamera](../phone.md) が電話のセンサーも記録するので、シーンが実際の大きさになります。
+スマートフォンでもカメラでも撮影できます。Android では、[splatVincent Camera](../phone.md) が電話のセンサーも記録するので、シーンが実際の大きさになります。

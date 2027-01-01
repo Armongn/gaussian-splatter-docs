@@ -18,7 +18,7 @@ From a video alone, nobody can tell a house from a model of the same house. Give
 From now on, the grid shows metres.
 
 !!! tip
-    If you filmed with [easySplatCamera](phone.md), the size is found for you, from the phone's sensors.
+    If you filmed with [splatVincent Camera](phone.md), the size is found for you, from the phone's sensors.
 
 ## Put it upright and in place
 

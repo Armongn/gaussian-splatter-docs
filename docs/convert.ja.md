@@ -133,4 +133,4 @@ splat を右クリックして**一覧から外す**を選びます。表示さ�
 
 - 動画：`.mp4`、`.mov`、`.m4v`、`.mkv`、`.avi`、`.webm`、`.mts`、`.m2ts`、`.insv`、`.wmv`、`.3gp`。
 - 写真：`.jpg`、`.png`、`.heic`、`.webp`、`.tif`、`.bmp`、`.avif`。
-- [easySplatCamera](phone.md) の `.zip` パッケージ。
+- [splatVincent Camera](phone.md) の `.zip` パッケージ。

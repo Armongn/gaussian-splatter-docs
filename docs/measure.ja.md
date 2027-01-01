@@ -17,7 +17,7 @@ icon: material/ruler
 グリッドがメートル単位になります。
 
 !!! tip
-    [easySplatCamera](phone.md) で撮影した動画なら、電話のセンサーから大きさがわかります。
+    [splatVincent Camera](phone.md) で撮影した動画なら、電話のセンサーから大きさがわかります。
 
 ## まっすぐにして配置する { #put-it-upright-and-in-place }
 

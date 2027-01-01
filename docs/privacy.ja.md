@@ -2,11 +2,11 @@
 icon: material/shield-lock-outline
 ---
 
-# easySplatCamera：プライバシーポリシー
+# splatVincent Camera：プライバシーポリシー
 
-2026 年 12 月 29 日から有効です。Android スマートフォン用アプリ **easySplatCamera**（`com.vincentlemoigne.splattercamera`）が対象です。作成と公開は、フランスの **Vincent Le Moigne** が行っています。
+2026 年 12 月 29 日から有効です。Android スマートフォン用アプリ **splatVincent Camera**（`com.vincentlemoigne.splattercamera`）が対象です。作成と公開は、フランスの **Vincent Le Moigne** が行っています。
 
-**要点：easySplatCamera は、誰にも何も送りません。インターネットへのアクセスも、アカウントも、広告も、統計もありません。撮影した動画や写真は、ご自分で共有するまで電話の中に残ります。**
+**要点：splatVincent Camera は、誰にも何も送りません。インターネットへのアクセスも、アカウントも、広告も、統計もありません。撮影した動画や写真は、ご自分で共有するまで電話の中に残ります。**
 
 ## 使うものと、その理由 { #what-it-uses-and-why }
 

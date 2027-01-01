@@ -3,11 +3,11 @@ icon: material/home-outline
 ---
 
 
-# easySplat
+# splatVincent
 
 ![Una casa y su jardín, filmados con un teléfono y mostrados como splat](images/view.png){ .pc-shot }
 
-easySplat convierte un video o una carpeta de fotos en un **gaussian splat**, una escena 3D que se puede recorrer. Después puede limpiarla,
+splatVincent convierte un video o una carpeta de fotos en un **gaussian splat**, una escena 3D que se puede recorrer. Después puede limpiarla,
 darle su tamaño real y exportarla.
 
 Todo se calcula en su propia PC con Windows. Nada se envía a internet.

@@ -2,9 +2,9 @@
 icon: material/cellphone
 ---
 
-# easySplatCamera, en Android
+# splatVincent Camera, en Android
 
-easySplatCamera filma o toma fotos, y registra al mismo tiempo los sensores del teléfono. En la PC, easySplat los usa para unir mejor las imágenes,
+splatVincent Camera filma o toma fotos, y registra al mismo tiempo los sensores del teléfono. En la PC, splatVincent los usa para unir mejor las imágenes,
 dar a la escena su tamaño real y enderezarla.
 
 !!! note "Muy pronto en Google Play"

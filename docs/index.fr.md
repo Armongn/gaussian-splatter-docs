@@ -3,11 +3,11 @@ icon: material/home-outline
 ---
 
 
-# easySplat
+# splatVincent
 
 ![Une maison et son jardin, filmés au téléphone et affichés en splat](images/view.png){ .pc-shot }
 
-Filmez une maison avec votre téléphone, donnez la vidéo à easySplat, et vous obtenez un **gaussian splat**, une scène 3D dans laquelle on se
+Filmez une maison avec votre téléphone, donnez la vidéo à splatVincent, et vous obtenez un **gaussian splat**, une scène 3D dans laquelle on se
 déplace. Un dossier de photos marche aussi. Il vous reste à retirer ce qui gâche la scène, à lui donner sa vraie taille et à l'exporter vers
 d'autres logiciels.
 

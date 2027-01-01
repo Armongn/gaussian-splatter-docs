@@ -46,8 +46,7 @@ appuyiez sur **Appliquer**, et ++ctrl+z++ revient en arrière.
 Ce que les outils ont laissé, vous pouvez l'effacer à la main. Cliquez pour choisir une surface plate entière, ou entourez des facettes avec un
 outil de sélection, puis appuyez sur ++del++.
 
-<!-- dev -->
-La version DEV a quatre outils de plus, pour les [façades](facade.md) :
+Quatre autres outils servent aux [façades](facade.md) :
 
 | Outil | Effet |
 |---|---|
@@ -55,7 +54,6 @@ La version DEV a quatre outils de plus, pour les [façades](facade.md) :
 | **Aplatir ici** | Fait la même chose, mais seulement sur le mur cliqué |
 | **Arêtes nettes** | Fait une arête droite entre deux plans |
 | **Aligner les fenêtres** | Rend les ouvertures rectangulaires et les met au même niveau |
-<!-- /dev -->
 
 ## L'enregistrer
 

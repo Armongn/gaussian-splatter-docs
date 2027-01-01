@@ -18,13 +18,13 @@ The quality of a splat is decided while you film, so take your time at this stag
 
 ## A plain side, or two sides that look alike { #plain }
 
-To know where the camera was, easySplat follows the film picture after picture. A plain wall or the bare side of a car gives it little to go by,
+To know where the camera was, splatVincent follows the film picture after picture. A plain wall or the bare side of a car gives it little to go by,
 so it takes more pictures from that part of the film. You can help it: keep an edge, a window or a piece of the ground in the picture, go past
 slowly, and do not cut the film.
 
 You may also wonder about details that exist twice, such as the number plates at the front and the rear of a car. They do not mislead it if the
-film goes all the way round without stopping. With photos, take one at every step: when they are too far apart, easySplat can still mix up the
+film goes all the way round without stopping. With photos, take one at every step: when they are too far apart, splatVincent can still mix up the
 two sides.
 
-On Android, [easySplatCamera](phone.md) records the phone's sensors while it films. The pictures join up better, and the scene comes out at its
+On Android, [splatVincent Camera](phone.md) records the phone's sensors while it films. The pictures join up better, and the scene comes out at its
 real size.

@@ -2,12 +2,12 @@
 icon: material/shield-lock-outline
 ---
 
-# easySplatCamera : politique de confidentialité
+# splatVincent Camera : politique de confidentialité
 
-En vigueur depuis le 29 décembre 2026. Elle concerne **easySplatCamera**, l'application pour téléphones Android
+En vigueur depuis le 29 décembre 2026. Elle concerne **splatVincent Camera**, l'application pour téléphones Android
 (`com.vincentlemoigne.splattercamera`), faite et publiée par **Vincent Le Moigne**, France.
 
-**En bref : easySplatCamera n'envoie rien à personne. Elle n'a ni accès à internet, ni compte, ni publicité, ni statistiques. Ce que vous
+**En bref : splatVincent Camera n'envoie rien à personne. Elle n'a ni accès à internet, ni compte, ni publicité, ni statistiques. Ce que vous
 filmez ou photographiez reste sur votre téléphone jusqu'à ce que vous le partagiez vous-même.**
 
 ## Ce qu'elle utilise, et pourquoi

@@ -1,11 +1,10 @@
 ---
 icon: material/office-building-outline
-dev: true
 ---
 
 # Façade
 
-![An exported façade, with its texture](images/dev-facade-angle.jpg)
+![An exported façade, with its texture](images/facade-angle.jpg)
 
 You have filmed a building, and you want to use it for video mapping, or work on it in a 3D program. A splat is not enough for that: you need a
 clean 3D object, with flat walls, sharp edges and panes set back. This page explains how to get one.
@@ -18,8 +17,8 @@ wall is flat, and each window or door is a rectangle set back. Both objects stay
 Drag the line to compare:
 
 <div class="compare" style="--at: 50%">
-  <img src="../images/dev-facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
-  <img src="../images/dev-facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
+  <img src="../images/facade-before.jpg" alt="Without the Façade box: a wavy wall, windows with holes">
+  <img src="../images/facade-after.jpg" alt="With the Façade box: a flat wall and thirteen clean openings, in the same place">
   <span class="compare-left">Without</span>
   <span class="compare-right">With</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -28,8 +27,8 @@ Drag the line to compare:
 The mesh itself is tidier too. It follows the wall in regular squares, with a straight edge around each window.
 
 <div class="compare" style="--at: 45%">
-  <img src="../images/dev-facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
-  <img src="../images/dev-facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
+  <img src="../images/facade-mesh-before.jpg" alt="The mesh from close up, without the Façade box: twisted faces around the windows">
+  <img src="../images/facade-mesh.jpg" alt="The mesh from close up, with the Façade box: a regular grid and straight edges">
   <span class="compare-left">Without</span>
   <span class="compare-right">With</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="Compare the mesh without and with the Façade box" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -75,11 +74,11 @@ For the rest, a façade is filmed like any other subject, and [Film well](film.m
 
 The texture shows the whole façade as a single straight picture, windows included. That makes it easy to retouch in a picture editor.
 
-![The façade from the front, with its texture: walls, shutters and windows in a single picture](images/dev-facade-texture.jpg)
+![The façade from the front, with its texture: walls, shutters and windows in a single picture](images/facade-texture.jpg)
 
 ## What is left to do by hand
 
-![The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers](images/dev-facade-side.jpg)
+![The same façade without its texture: the separate pieces show at the foot of the wall, along the gutter and on the dormers](images/facade-side.jpg)
 
 Not everything is automatic. Here is what you may still have to deal with.
 

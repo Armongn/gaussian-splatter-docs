@@ -4,7 +4,7 @@ icon: material/information-outline
 
 # このアプリについて
 
-easySplat は **Vincent Le Moigne** が作りました - [www.vincentlemoigne.com](https://www.vincentlemoigne.com)。
+splatVincent は **Vincent Le Moigne** が作りました - [www.vincentlemoigne.com](https://www.vincentlemoigne.com)。
 
 Vincent Le Moigne はフリーランスとして、フランス、ヨーロッパ、そして世界各地で**プロジェクションマッピング**の仕事をお受けしています。
 

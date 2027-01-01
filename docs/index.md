@@ -3,11 +3,11 @@ icon: material/home-outline
 ---
 
 
-# easySplat
+# splatVincent
 
 ![A house and its garden, filmed with a phone and shown as a splat](images/view.png){ .pc-shot }
 
-Film a house with your phone, give the video to easySplat, and you get a **gaussian splat**, a 3D scene you can fly through. A folder of photos
+Film a house with your phone, give the video to splatVincent, and you get a **gaussian splat**, a 3D scene you can fly through. A folder of photos
 works too. You can then remove what spoils the scene, give it its real size and export it to other programs.
 
 Everything is computed on your own Windows PC, and nothing is sent to the internet.

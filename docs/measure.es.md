@@ -18,7 +18,7 @@ Un video no dice de qué tamaño son las cosas. Dé una longitud real, y toda la
 La cuadrícula muestra ahora metros.
 
 !!! tip
-    Con un video hecho con [easySplatCamera](phone.md), el tamaño se obtiene de los sensores del teléfono.
+    Con un video hecho con [splatVincent Camera](phone.md), el tamaño se obtiene de los sensores del teléfono.
 
 ## Enderezar y colocar { #put-it-upright-and-in-place }
 

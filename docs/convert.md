@@ -6,7 +6,7 @@ icon: material/cube-scan
 
 ![The Sources tab](images/convert.png){ .pc-shot }
 
-Give easySplat a video and you get a splat. A folder of photos works too, and so does a single photo. It all starts in the **Sources** tab.
+Give splatVincent a video and you get a splat. A folder of photos works too, and so does a single photo. It all starts in the **Sources** tab.
 
 1. Drop your videos, your photos or a whole folder into the frame on the left.
 2. Tick what you want to convert.
@@ -76,7 +76,7 @@ A good splat can still be a little soft. You do not have to convert it again: gi
 1. Right-click it in the list.
 2. Choose **Add detail to the whole splat**, then the quality.
 
-The computing goes on from this splat, with larger pictures. easySplat already knows where the camera was, so it does not work that out again.
+The computing goes on from this splat, with larger pictures. splatVincent already knows where the camera was, so it does not work that out again.
 You get a new splat, and the first one stays in the list.
 
 If the menu says **(from the start)**, this splat did not keep its shots, and the whole conversion has to be done again.
@@ -93,7 +93,7 @@ Sometimes only one thing matters, such as a door. Make that one finer: the rest 
    it and choose **Add detail to this group only…**.
 3. The window names the group and says how long it will take, often less than five minutes. Confirm.
 
-easySplat looks for the pictures that show this thing from close up, and goes back to the video for more when there are too few. The finer
+splatVincent looks for the pictures that show this thing from close up, and goes back to the video for more when there are too few. The finer
 version then takes the place of the old one. If you liked the old one better, ++ctrl+z++ brings it back.
 
 ### On one part of the film { #part }
@@ -138,17 +138,17 @@ one step apart show more. The computing takes about a minute.
 For a photo you forgot, or one too many, right-click the set to **add pictures**, even from another folder, or to **take some out**. The files
 stay where they are. Then convert the set again.
 
-A photo that is empty or damaged does not stop the others: easySplat leaves it out, shows you its name and converts the rest.
+A photo that is empty or damaged does not stop the others: splatVincent leaves it out, shows you its name and converts the rest.
 
 Photos taken here and there, on different days or with different phones, do not always fit together at first. For sets of up to 100 photos,
-easySplat then compares them more closely, so allow about 5 minutes more for 40 photos. Those that still do not fit are left out, and you see
+splatVincent then compares them more closely, so allow about 5 minutes more for 40 photos. Those that still do not fit are left out, and you see
 their names.
 
 To go all around a subject, a film is the better choice.
 
 ## The sky { #sky }
 
-When you film outside, easySplat lays the sky far behind the scene. Otherwise it would float as a haze around the subject. If you do not want
+When you film outside, splatVincent lays the sky far behind the scene. Otherwise it would float as a haze around the subject. If you do not want
 this, untick **Advanced settings > Lay the sky far behind the scene**.
 
 ## Remove from the list { #remove }
@@ -160,4 +160,4 @@ When the list gets long, right-click a splat and choose **Remove from the list**
 
 - Videos: `.mp4`, `.mov`, `.m4v`, `.mkv`, `.avi`, `.webm`, `.mts`, `.m2ts`, `.insv`, `.wmv`, `.3gp`.
 - Photos: `.jpg`, `.png`, `.heic`, `.webp`, `.tif`, `.bmp`, `.avif`.
-- The `.zip` packets of [easySplatCamera](phone.md).
+- The `.zip` packets of [splatVincent Camera](phone.md).

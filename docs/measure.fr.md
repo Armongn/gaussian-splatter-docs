@@ -19,7 +19,7 @@ l'échelle.
 À partir de là, la grille montre des mètres.
 
 !!! tip
-    Si vous avez filmé avec [easySplatCamera](phone.md), la taille est trouvée pour vous, grâce aux capteurs du téléphone.
+    Si vous avez filmé avec [splatVincent Camera](phone.md), la taille est trouvée pour vous, grâce aux capteurs du téléphone.
 
 ## La redresser et la placer
 

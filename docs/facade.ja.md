@@ -1,11 +1,10 @@
 ---
 icon: material/office-building-outline
-dev: true
 ---
 
 # 建物正面
 
-![書き出した建物正面とそのテクスチャ](images/dev-facade-angle.jpg)
+![書き出した建物正面とそのテクスチャ](images/facade-angle.jpg)
 
 建物の splat は、平らな壁、はっきりした角、奥に入った窓をもつ、きれいな 3D オブジェクトにできます。プロジェクションマッピングや、3D ソフトで建物を扱うときの土台になります。
 
@@ -16,8 +15,8 @@ dev: true
 線をドラッグして比べてください。
 
 <div class="compare" style="--at: 50%">
-  <img src="../../images/dev-facade-before.jpg" alt="建物正面のチェックなし：波打つ壁、穴のあいた窓">
-  <img src="../../images/dev-facade-after.jpg" alt="建物正面のチェックあり：平らな壁と 13 のきれいな開口部、位置は同じ">
+  <img src="../../images/facade-before.jpg" alt="建物正面のチェックなし：波打つ壁、穴のあいた窓">
+  <img src="../../images/facade-after.jpg" alt="建物正面のチェックあり：平らな壁と 13 のきれいな開口部、位置は同じ">
   <span class="compare-left">なし</span>
   <span class="compare-right">あり</span>
   <input type="range" min="0" max="100" value="50" step="0.5" aria-label="建物正面のチェックなしとありを比べる" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -26,8 +25,8 @@ dev: true
 メッシュは壁に沿います。そろった四角形になり、どの窓の周りもまっすぐな縁になります。
 
 <div class="compare" style="--at: 45%">
-  <img src="../../images/dev-facade-mesh-before.jpg" alt="メッシュの拡大、建物正面のチェックなし：窓の周りのゆがんだ面">
-  <img src="../../images/dev-facade-mesh.jpg" alt="メッシュの拡大、建物正面のチェックあり：そろった格子とまっすぐな縁">
+  <img src="../../images/facade-mesh-before.jpg" alt="メッシュの拡大、建物正面のチェックなし：窓の周りのゆがんだ面">
+  <img src="../../images/facade-mesh.jpg" alt="メッシュの拡大、建物正面のチェックあり：そろった格子とまっすぐな縁">
   <span class="compare-left">なし</span>
   <span class="compare-right">あり</span>
   <input type="range" min="0" max="100" value="45" step="0.5" aria-label="建物正面のチェックなしとありのメッシュを比べる" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
@@ -69,11 +68,11 @@ dev: true
 
 テクスチャの中では、窓も含めた建物正面全体が 1 枚のまっすぐな画像になるので、画像編集ソフトで簡単に手直しできます。
 
-![テクスチャのついた建物正面を前から見たところ：壁、雨戸、窓が 1 枚の画像に入っています](images/dev-facade-texture.jpg)
+![テクスチャのついた建物正面を前から見たところ：壁、雨戸、窓が 1 枚の画像に入っています](images/facade-texture.jpg)
 
 ## 手作業で残ること { #what-is-left-to-do-by-hand }
 
-![同じ建物正面のテクスチャなし：壁の足元、雨どい、屋根窓に、離れたかけらが見えます](images/dev-facade-side.jpg)
+![同じ建物正面のテクスチャなし：壁の足元、雨どい、屋根窓に、離れたかけらが見えます](images/facade-side.jpg)
 
 - **壁から出ているもの**：雨どい、植物、植木鉢などは、壁の前の離れたかけらになります。[選択ツール](objects.md)で囲み、++del++ を押します。
 - **穴**：植物が壁を完全に隠していたところに残ることがあります。

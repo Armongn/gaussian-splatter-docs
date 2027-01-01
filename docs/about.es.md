@@ -4,7 +4,7 @@ icon: material/information-outline
 
 # Acerca de
 
-easySplat es obra de **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
+splatVincent es obra de **Vincent Le Moigne** - [www.vincentlemoigne.com](https://www.vincentlemoigne.com).
 
 Vincent Le Moigne ofrece sus servicios como freelance en **video mapping** en Francia, en Europa y en todo el mundo.
 
