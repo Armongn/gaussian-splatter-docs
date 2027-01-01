@@ -58,4 +58,7 @@ The DEV version has four more tools, for [façades](facade.md):
 
 ## Save it
 
-**Export…** writes the object as you see it, under a new name. The open file is never replaced.
+Be careful with ++ctrl+s++ and **Save**: they write the object over its own file, and the previous version is replaced. ++ctrl+z++ still works
+afterwards.
+
+To keep that previous version, choose **Export…** instead. It writes the object under a new name, and leaves the open file as it is.

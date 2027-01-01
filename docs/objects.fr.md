@@ -59,4 +59,8 @@ La version DEV a quatre outils de plus, pour les [façades](facade.md) :
 
 ## L'enregistrer
 
-**Exporter…** écrit l'objet tel que vous le voyez, sous un nouveau nom. Le fichier ouvert n'est jamais remplacé.
+Attention à ++ctrl+s++ et à **Enregistrer** : ils écrivent l'objet à la place de son fichier, et la version précédente est remplacée. ++ctrl+z++
+marche encore ensuite.
+
+Pour garder cette version précédente, choisissez plutôt **Exporter…**. L'objet est écrit sous un nouveau nom, et le fichier ouvert reste comme
+il est.
